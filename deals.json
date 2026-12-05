@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T11:57:29.576Z",
+  "lastUpdated": "2026-12-05T12:04:04.830Z",
   "count": 2,
   "deals": [
     {
@@ -15,13 +15,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Heritage%20High%20Protein%20Paneer",
-      "updatedAt": "2026-12-05T11:55:30.519Z"
+      "updatedAt": "2026-12-05T12:02:19.257Z"
     },
     {
       "name": "Heritage High Protein Paneer (240 g)",
       "aisle": "High Protein Paneer",
       "minDiscount": 50,
-      "city": "Gurgaon (S1)",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
       "mrp": 160,
       "sell": 79,
@@ -30,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Heritage%20High%20Protein%20Paneer",
-      "updatedAt": "2026-12-05T11:56:08.062Z"
+      "updatedAt": "2026-12-05T12:03:22.488Z"
     }
   ]
 }
