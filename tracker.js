@@ -2,26 +2,27 @@ import { chromium } from 'playwright';
 import fs from 'fs';
 
 // ==========================================
-// 1. CONFIGURATION
+// 1. SNIPER CONTROL PANEL
 // ==========================================
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
-const MIN_DISCOUNT = 60;
+const MIN_DISCOUNT = 50; // Fires alerts for 50% OFF or higher
 
-// Ready for Upgrade 2: We will drop Delhi, Mumbai, Bengaluru, Hyderabad & Pune right here!
-const CITIES = [
-  {
-    name: "Gurugram",
-    storeId: "1402609",
-    secondaryStoreId: "1398454",
-  },
+// Your 4 exact Instamart Dark Stores
+const STORES = [
+  { name: "Aya Nagar", storeId: "1404592", secondaryStoreId: "1404592" },
+  { name: "Nawada", storeId: "1405027", secondaryStoreId: "1405027" },
+  { name: "Gurgaon (S1)", storeId: "1402609", secondaryStoreId: "1395428" },
+  { name: "Gurgaon (S2)", storeId: "1395428", secondaryStoreId: "1402609" },
 ];
 
-const CATEGORIES = [
-  { name: "Protein & Sports", layoutId: "31731" },
-  { name: "Electronics & Cables", layoutId: "32826" },
-  { name: "Skincare & Grooming", layoutId: "38952" },
-  { name: "Home & Kitchen", layoutId: "38444" },
+// Add or remove exact search terms here anytime!
+const KEYWORDS = [
+  "High Protein Paneer",
+  "Greek Yogurt",
+  // Add more whenever you want:
+  // "Protein Bar",
+  // "Whey Protein",
 ];
 
 const SEEN_FILE = 'seen_deals.json';
@@ -44,8 +45,8 @@ async function sendTelegramAlert(deal) {
   const searchUrl = `https://www.swiggy.com/instamart/search?custom_back=true&query=${encodeURIComponent(cleanQuery)}`;
 
   const text =
-    `🚨 <b>${deal.disc}% PRICE DROP — ${escapeHtml(deal.city.toUpperCase())} (${escapeHtml(deal.platform)})</b>\n` +
-    `🏷️ <b>Aisle:</b> ${escapeHtml(deal.aisle)}\n\n` +
+    `🎯 <b>${deal.disc}% SNIPER HIT — ${escapeHtml(deal.city.toUpperCase())} (${escapeHtml(deal.platform)})</b>\n` +
+    `🔎 <b>Keyword:</b> ${escapeHtml(deal.aisle)}\n\n` +
     `📦 <b>Product:</b> ${escapeHtml(deal.name)}\n` +
     `❌ <b>MRP:</b> <s>₹${deal.mrp}</s>  👉  ✅ <b>NOW: ₹${deal.sell}</b>\n` +
     `💰 <b>You Save:</b> ₹${deal.saved}\n` +
@@ -69,7 +70,7 @@ async function sendTelegramAlert(deal) {
 }
 
 async function run() {
-  console.log("🚀 Launching stealth Chromium...");
+  console.log("🚀 Launching stealth Chromium for Keyword Sniper...");
   const browser = await chromium.launch({
     headless: true,
     args: [
@@ -89,7 +90,7 @@ async function run() {
     viewport: { width: 1366, height: 768 },
     locale: 'en-IN',
     timezoneId: 'Asia/Kolkata',
-    geolocation: { latitude: 28.42210381778555, longitude: 77.0718319276474 },
+    geolocation: { latitude: 28.4744, longitude: 77.1297 }, // Aya Nagar, New Delhi
     permissions: ['geolocation'],
     userAgent: cleanUA,
   });
@@ -100,11 +101,11 @@ async function run() {
 
   const encodedLocation = encodeURIComponent(
     JSON.stringify({
-      address: "Block F, Sector 57, Gurugram, Haryana 122011, India",
-      lat: 28.42210381778555,
-      lng: 77.0718319276474,
+      address: "Aya Nagar, New Delhi, Delhi 110047, India",
+      lat: 28.4744,
+      lng: 77.1297,
       id: "",
-      annotation: "Block F, Sector 57, Gurugram, Haryana 122011, India",
+      annotation: "Aya Nagar, New Delhi, Delhi 110047, India",
       name: "",
     })
   );
@@ -119,27 +120,40 @@ async function run() {
 
   const page = await context.newPage();
 
-  console.log("🌐 Opening Instamart and waiting for security pass...");
+  console.log("🌐 Opening Instamart to arm session...");
   try {
     await page.goto('https://www.swiggy.com/instamart', {
       waitUntil: 'networkidle',
       timeout: 35000,
     });
   } catch {
-    // Analytics scripts can keep network active; safe to continue
+    // Safe to continue if background trackers keep firing
   }
-  await page.waitForTimeout(5000);
+  await page.waitForTimeout(4500);
 
   const allLiveDeals = [];
 
-  for (const city of CITIES) {
-    console.log(`\n📍 Scanning City: ${city.name} (Store #${city.storeId})`);
+  for (const store of STORES) {
+    console.log(`\n📍 Scanning Store: ${store.name} (#${store.storeId})`);
 
-    for (const cat of CATEGORIES) {
-      console.log(`   🔎 Aisle: ${cat.name} (layoutId: ${cat.layoutId})...`);
+    for (const keyword of KEYWORDS) {
+      const result = await page.evaluate(
+        async ({ store, keyword, MIN_DISCOUNT }) => {
+          const normalize = (s) =>
+            String(s || '')
+              .toLowerCase()
+              .replace(/yoghurt/g, 'yogurt')
+              .replace(/[^a-z0-9\s]/g, ' ')
+              .replace(/\s+/g, ' ')
+              .trim();
 
-      const aisleDeals = await page.evaluate(
-        async ({ city, cat, MIN_DISCOUNT }) => {
+          // Ensures every word in your keyword actually exists in the product title
+          const matchesKeyword = (productName, kw) => {
+            const normName = normalize(productName);
+            const tokens = normalize(kw).split(' ').filter(Boolean);
+            return tokens.every((t) => normName.includes(t));
+          };
+
           const extractNum = (val) => {
             if (typeof val === 'number') return val;
             if (typeof val === 'string') return parseFloat(val.replace(/[^0-9.]/g, '')) || 0;
@@ -151,14 +165,27 @@ async function run() {
             return 0;
           };
 
-          const found = [];
-          const logs = [];
+          const q = encodeURIComponent(keyword);
+          const endpoints = [
+            {
+              method: 'POST',
+              url: `${window.location.origin}/api/instamart/search?pageNumber=0&searchResultsOffset=0&limit=40&query=${q}&ageConsent=false&pageType=INSTAMART_SEARCH_PAGE&storeId=${store.storeId}&primaryStoreId=${store.storeId}&secondaryStoreId=${store.secondaryStoreId}`,
+              body: JSON.stringify({ facets: {}, sortAttribute: '' }),
+            },
+            {
+              method: 'GET',
+              url: `${window.location.origin}/api/instamart/search/v2?offset=0&ageConsent=false&voiceSearchTrackingId=&storeId=${store.storeId}&primaryStoreId=${store.storeId}&secondaryStoreId=${store.secondaryStoreId}&query=${q}`,
+              body: null,
+            },
+          ];
 
-          for (const offset of [0, 1]) {
-            const url = `${window.location.origin}/api/instamart/campaign/mxn/v2?layoutId=${cat.layoutId}&offset=${offset}&customerPage=STORES_MxN_46&metaInfo=&storeId=${city.storeId}&primaryStoreId=${city.storeId}&secondaryStoreId=${city.secondaryStoreId || city.storeId}`;
+          let raw = null;
+          let statusLog = '';
+
+          for (const ep of endpoints) {
             try {
-              const res = await fetch(url, {
-                method: 'GET',
+              const opts = {
+                method: ep.method,
                 cache: 'no-store',
                 credentials: 'include',
                 headers: {
@@ -166,82 +193,84 @@ async function run() {
                   'content-type': 'application/json',
                   'x-build-version': '2.393.0',
                 },
-              });
+              };
+              if (ep.body) opts.body = ep.body;
 
-              const rawText = await res.text();
-              if (res.status !== 200 || !rawText || rawText.trim().length === 0) {
-                logs.push(`offset=${offset} -> HTTP ${res.status} (${rawText.length}b)`);
-                continue;
+              const res = await fetch(ep.url, opts);
+              const txt = await res.text();
+              statusLog += `[${ep.method} -> HTTP ${res.status} (${txt.length}b)] `;
+
+              if (res.status === 200 && txt.trim().length > 50) {
+                raw = JSON.parse(txt);
+                break;
               }
+            } catch (e) {
+              statusLog += `[${ep.method} -> ERR: ${e.message}] `;
+            }
+          }
 
-              let raw;
-              try {
-                raw = JSON.parse(rawText);
-              } catch {
-                logs.push(`offset=${offset} -> NOT JSON`);
-                continue;
-              }
+          if (!raw) return { found: [], totalMatchedProducts: 0, statusLog };
 
-              logs.push(`offset=${offset} -> 200 OK`);
+          const found = [];
+          let totalMatchedProducts = 0;
 
-              const hunt = (node) => {
-                if (!node || typeof node !== 'object') return;
-                if (Array.isArray(node.variations)) {
-                  const baseName = node.displayName || node.display_name || node.name || 'Unknown';
-                  for (const v of node.variations) {
-                    if (!v || typeof v !== 'object') continue;
-                    const p = v.price || v;
-                    const mrp = extractNum(p.mrp);
-                    const sell = extractNum(p.offerPrice ?? p.offer_price ?? p.storePrice ?? p.store_price ?? p.price);
-                    const qty = v.skuQuantityWithCombo || v.sku_quantity_with_combo || v.quantityDescription || v.quantity || '';
-                    const name = `${v.displayName || v.display_name || baseName} (${qty})`.replace(/\(\s*\)/g, '').trim();
-                    const inStock = v.inventory ? (v.inventory.inStock ?? v.inventory.in_stock ?? true) : true;
-                    const stockQty = v.inventory?.total ?? 'Available';
-                    const imgId = Array.isArray(v.images) && v.images[0] ? v.images[0] : '';
+          const hunt = (node) => {
+            if (!node || typeof node !== 'object') return;
+            if (Array.isArray(node.variations)) {
+              const baseName = node.displayName || node.display_name || node.name || 'Unknown';
+              for (const v of node.variations) {
+                if (!v || typeof v !== 'object') continue;
+                const p = v.price || v;
+                const mrp = extractNum(p.mrp);
+                const sell = extractNum(p.offerPrice ?? p.offer_price ?? p.storePrice ?? p.store_price ?? p.price);
+                const qty = v.skuQuantityWithCombo || v.sku_quantity_with_combo || v.quantityDescription || v.quantity || '';
+                const name = `${v.displayName || v.display_name || baseName} (${qty})`.replace(/\(\s*\)/g, '').trim();
+                const inStock = v.inventory ? (v.inventory.inStock ?? v.inventory.in_stock ?? true) : true;
+                const stockQty = v.inventory?.total ?? 'Available';
+                const imgId = Array.isArray(v.images) && v.images[0] ? v.images[0] : '';
 
-                    if (mrp > 0 && sell > 0 && sell < mrp && inStock) {
-                      const disc = Math.round(((mrp - sell) / mrp) * 1000) / 10;
-                      if (disc >= MIN_DISCOUNT) {
-                        found.push({
-                          name,
-                          aisle: cat.name,
-                          city: city.name,
-                          platform: 'Swiggy Instamart',
-                          mrp,
-                          sell,
-                          disc,
-                          saved: mrp - sell,
-                          stock: stockQty,
-                          image: imgId ? `https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_400/${imgId}` : '',
-                          updatedAt: new Date().toISOString(),
-                        });
-                      }
+                if (inStock && matchesKeyword(name, keyword)) {
+                  totalMatchedProducts++;
+                  if (mrp > 0 && sell > 0 && sell < mrp) {
+                    const disc = Math.round(((mrp - sell) / mrp) * 1000) / 10;
+                    if (disc >= MIN_DISCOUNT) {
+                      found.push({
+                        name,
+                        aisle: keyword,
+                        city: store.name,
+                        platform: 'Swiggy Instamart',
+                        mrp,
+                        sell,
+                        disc,
+                        saved: mrp - sell,
+                        stock: stockQty,
+                        image: imgId ? `https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_400/${imgId}` : '',
+                        updatedAt: new Date().toISOString(),
+                      });
                     }
                   }
-                  return;
                 }
-                for (const key of Object.keys(node)) hunt(node[key]);
-              };
-
-              hunt(raw);
-            } catch (err) {
-              logs.push(`offset=${offset} -> ERR: ${err.message}`);
+              }
+              return;
             }
-            await new Promise((r) => setTimeout(r, 1500));
-          }
-          return { found, logs };
+            for (const key of Object.keys(node)) hunt(node[key]);
+          };
+
+          hunt(raw);
+          return { found, totalMatchedProducts, statusLog };
         },
-        { city, cat, MIN_DISCOUNT }
+        { store, keyword, MIN_DISCOUNT }
       );
 
-      console.log(`      ↳ ${aisleDeals.logs.join(' | ')} | Deals: ${aisleDeals.found.length}`);
-      allLiveDeals.push(...aisleDeals.found);
+      console.log(`   🔎 "${keyword}" -> ${result.statusLog}| Matched SKUs: ${result.totalMatchedProducts} | >=${MIN_DISCOUNT}% Hits: ${result.found.length}`);
+      allLiveDeals.push(...result.found);
+      await page.waitForTimeout(1200);
     }
   }
 
   await browser.close();
 
-  // Deduplicate per city + product for the website
+  // Deduplicate per store + product
   const uniqueMap = new Map();
   for (const d of allLiveDeals) {
     const key = `${d.city}__${d.name}`;
@@ -260,12 +289,12 @@ async function run() {
     }
   }
 
-  // Deduplicate Telegram alerts by product name so city-wide drops don't spam 5x
   let alertsSent = 0;
   for (const deal of finalDeals) {
-    if (!seenMemory[deal.name] || deal.sell < seenMemory[deal.name]) {
+    const memKey = `${deal.city}__${deal.name}`;
+    if (!seenMemory[memKey] || deal.sell < seenMemory[memKey]) {
       await sendTelegramAlert(deal);
-      seenMemory[deal.name] = deal.sell;
+      seenMemory[memKey] = deal.sell;
       alertsSent++;
       await new Promise((r) => setTimeout(r, 600));
     }
@@ -277,7 +306,7 @@ async function run() {
     JSON.stringify({ lastUpdated: new Date().toISOString(), count: finalDeals.length, deals: finalDeals }, null, 2)
   );
 
-  console.log(`\n✅ Done! Total live 60%+ deals: ${finalDeals.length} | New Telegram alerts fired: ${alertsSent}`);
+  console.log(`\n✅ Sniper Sweep Complete! Total >=${MIN_DISCOUNT}% hits: ${finalDeals.length} | New Telegram alerts: ${alertsSent}`);
 }
 
 run().catch((err) => {
