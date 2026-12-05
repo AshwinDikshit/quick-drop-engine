@@ -23,7 +23,8 @@ const AYA_NAGAR_GPS = {
 };
 
 const INSTAMART_STORES = [
-  { name: "Aya Nagar", storeId: "1404592", secondaryStoreId: "1404592" },
+  // Only scans between 12:00 AM (0) and 6:00 AM (6) IST!
+  { name: "Aya Nagar", storeId: "1404592", secondaryStoreId: "1404592", onlyHoursIST: [0, 6] },
   { name: "Nawada", storeId: "1405027", secondaryStoreId: "1405027" },
   { name: "Gurgaon (S1)", storeId: "1402609", secondaryStoreId: "1395428" },
   { name: "Gurgaon (S2)", storeId: "1395428", secondaryStoreId: "1402609" },
@@ -149,6 +150,13 @@ async function createStealthContext(browser, cleanUA, useProxy = false) {
 // 3. PLATFORM 1: SWIGGY INSTAMART (22s Safe Pace)
 // ==========================================
 async function scanInstamart(browser, cleanUA) {
+  const istHour = Number(
+      new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Kolkata', hour: 'numeric', hour12: false }).format(new Date())
+    ) % 24;
+    if (store.onlyHoursIST && (istHour < store.onlyHoursIST[0] || istHour >= store.onlyHoursIST[1])) {
+      console.log(`   🌙 Skipping ${store.name} (Closed right now — IST hour: ${istHour}:00, active ${store.onlyHoursIST[0]}:00–${store.onlyHoursIST[1]}:00)`);
+      continue;
+    }
   console.log("\n🟠 === PLATFORM 1: SWIGGY INSTAMART ===");
   const deals = [];
   const context = await createStealthContext(browser, cleanUA, false);
