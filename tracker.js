@@ -12,8 +12,11 @@ const INDIA_PROXY_URL = process.env.INDIA_PROXY_URL || '';
 
 // Set your keywords and custom minimum discount % here:
 const TARGETS = [
-  { keyword: "High Protein Paneer", minDiscount: 50 },
-  { keyword: "Greek Yogurt", minDiscount: 50 },
+  { keyword: "High Protein Paneer", minDiscount: 45 },
+  { keyword: "Greek Yogurt", minDiscount: 35 },
+  { keyword: "Protein Bar", minDiscount: 45 },
+  { keyword: "Whey Protein", minDiscount: 35 },
+  { keyword: "Peanut Butter", minDiscount: 45 },
 ];
 
 const AYA_NAGAR_GPS = {
