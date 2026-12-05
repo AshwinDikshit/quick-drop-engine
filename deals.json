@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T01:38:01.514Z",
-  "count": 106,
+  "lastUpdated": "2026-12-05T09:06:44.990Z",
+  "count": 107,
   "deals": [
     {
       "name": "PrettyKrafts Square Chair Cushion With Ties Soft & Comfortable Seat Pad Microfiber Filler (Grey, Medium) (1 Piece)",
@@ -13,7 +13,7 @@
       "saved": 1300,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Hammer Drop Bluetooth Speaker With Mic, 5W, 32 Hrs Playtime (Green) (1 unit)",
@@ -26,7 +26,7 @@
       "saved": 3000,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:47.641Z"
+      "updatedAt": "2026-12-05T09:06:04.166Z"
     },
     {
       "name": "Story@Home Nappa Leather Bath Mat (Cute Panda Design, White) (1 Piece)",
@@ -39,7 +39,7 @@
       "saved": 1260,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Festivora 3D Solar System Crystal Ball Night LED Lamp (For Gifting, Home Decor, Warm White) (1 Piece)",
@@ -52,59 +52,7 @@
       "saved": 840,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
-    },
-    {
-      "name": "boAt Airdopes 311 Pro TWS Earbuds W/ Mic, 50H Playback, Dual Mic ENx, IPX4,v5.3(Active Black) (1 unit)",
-      "aisle": "Electronics & Cables",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 4990,
-      "sell": 799,
-      "disc": 84,
-      "saved": 4191,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
-    },
-    {
-      "name": "boAt Airdopes 311 Pro TWS Earbuds W/ Mic, 50H Playback, Dual Mic ENx, IPX4,v5.3(Dusk Blue) (1 pack)",
-      "aisle": "Electronics & Cables",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 4990,
-      "sell": 799,
-      "disc": 84,
-      "saved": 4191,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
-    },
-    {
-      "name": "boAt Airdopes 311 Pro TWS Earbuds W/ Mic, 50H Playback, Dual Mic ENx, IPX4,v5.3(Space Grey) (1 unit)",
-      "aisle": "Electronics & Cables",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 4990,
-      "sell": 799,
-      "disc": 84,
-      "saved": 4191,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
-    },
-    {
-      "name": "boAt Airdopes Joy TWS Earbuds W/ mic, 35H Playback,2 Mics Enx Tech, IWP, IPX5(Jet Black) (1 pack)",
-      "aisle": "Electronics & Cables",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 4999,
-      "sell": 799,
-      "disc": 84,
-      "saved": 4200,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Lifelong Plastic Cricket Bat (28-Inch, Black/Red, Ages 8-12) (1 Piece)",
@@ -117,7 +65,59 @@
       "saved": 1250,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:45.726Z"
+      "updatedAt": "2026-12-05T09:06:01.443Z"
+    },
+    {
+      "name": "boAt Airdopes 311 Pro TWS Earbuds W/ Mic, 50H Playback, Dual Mic ENx, IPX4,v5.3(Active Black) (1 unit)",
+      "aisle": "Electronics & Cables",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 4990,
+      "sell": 849,
+      "disc": 83,
+      "saved": 4141,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:06.860Z"
+    },
+    {
+      "name": "boAt Airdopes 311 Pro TWS Earbuds W/ Mic, 50H Playback, Dual Mic ENx, IPX4,v5.3(Dusk Blue) (1 pack)",
+      "aisle": "Electronics & Cables",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 4990,
+      "sell": 849,
+      "disc": 83,
+      "saved": 4141,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:06.860Z"
+    },
+    {
+      "name": "boAt Airdopes 311 Pro TWS Earbuds W/ Mic, 50H Playback, Dual Mic ENx, IPX4,v5.3(Space Grey) (1 unit)",
+      "aisle": "Electronics & Cables",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 4990,
+      "sell": 849,
+      "disc": 83,
+      "saved": 4141,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:06.860Z"
+    },
+    {
+      "name": "boAt Airdopes Joy TWS Earbuds W/ mic, 35H Playback,2 Mics Enx Tech, IWP, IPX5(Jet Black) (1 pack)",
+      "aisle": "Electronics & Cables",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 4999,
+      "sell": 849,
+      "disc": 83,
+      "saved": 4150,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
       "name": "Festivora Rechargeable Color Changing Cute Panda Silicon Led Lamp (For Gifting, Home Decor, Assorted Designs) (1 Piece)",
@@ -130,7 +130,7 @@
       "saved": 1660,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Slovic Natural Rubber Light Pull-Up Assist Resistance Band (3-7 Kg, Yellow) (1 Piece)",
@@ -143,7 +143,7 @@
       "saved": 900,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:43.245Z"
+      "updatedAt": "2026-12-05T09:05:59.501Z"
     },
     {
       "name": "Metro Living Microwave Oven Top Cover (Brown) (1 Piece)",
@@ -156,7 +156,7 @@
       "saved": 408,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Nu Republic Soundbar 20 (20W, 12 Hrs Playtime), Wireless Bluetooth Soundbar with Mic v5.3 (Black) (1 unit)",
@@ -164,12 +164,12 @@
       "city": "Gurugram",
       "platform": "Swiggy Instamart",
       "mrp": 4499,
-      "sell": 849,
-      "disc": 81.1,
-      "saved": 3650,
+      "sell": 844,
+      "disc": 81.2,
+      "saved": 3655,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:47.641Z"
+      "updatedAt": "2026-12-05T09:06:04.166Z"
     },
     {
       "name": "DesiDiya Universe Crystal Ball Night Light LED Lamp (2 inch with Wooden Base for Living Room, Bedroom Decoration) (1 Piece)",
@@ -182,7 +182,7 @@
       "saved": 810,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Lifelong Yoga Block (EVA, Sea Green) (1 Piece)",
@@ -195,7 +195,7 @@
       "saved": 1130,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:45.726Z"
+      "updatedAt": "2026-12-05T09:06:01.443Z"
     },
     {
       "name": "Lifelong Anti-Burst Fitness & Yoga Gym Ball (75cm, Black) (2 pieces)",
@@ -208,7 +208,7 @@
       "saved": 1843,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:45.726Z"
+      "updatedAt": "2026-12-05T09:06:01.443Z"
     },
     {
       "name": "boAt Airdopes Primo TWS Earbuds w/ Mic, 45H Playtime, ENx Tech, IPX4, v5.3(Active Black) (1 pack)",
@@ -221,33 +221,7 @@
       "saved": 3591,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
-    },
-    {
-      "name": "boAt Airdopes Plus 311 TWS Earbuds W/ mic, 50H Playback,ENx Tech, IPX4, v5.3(Charcoal Black) (1 unit)",
-      "aisle": "Electronics & Cables",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 3990,
-      "sell": 799,
-      "disc": 80,
-      "saved": 3191,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
-    },
-    {
-      "name": "boAt Airdopes 141 Gen 2 TWS Earbuds w/mic, 48H Playtime, ENC, IPX4, v5.4(Active Black) (1 Piece)",
-      "aisle": "Electronics & Cables",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 3990,
-      "sell": 799,
-      "disc": 80,
-      "saved": 3191,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
       "name": "Lifelong Anti-Slip Yoga Mat with Carry Bag (5 mm, TPE, Maroon) (1 Piece)",
@@ -260,7 +234,7 @@
       "saved": 2630,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:43.245Z"
+      "updatedAt": "2026-12-05T09:05:59.501Z"
     },
     {
       "name": "Lifelong Anti-Slip Yoga Mat with Carry Bag (5 mm, TPE, Olive Green) (1 Piece)",
@@ -273,7 +247,7 @@
       "saved": 2620,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:43.245Z"
+      "updatedAt": "2026-12-05T09:05:59.501Z"
     },
     {
       "name": "Festivora Ocean Wave LED Projection Night Lamp with Remote Control (For Gifting, Home Decor, Multicolor) (1 Piece)",
@@ -286,7 +260,7 @@
       "saved": 1190,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Metro Living Dustproof Full Microwave Cover with Zip (30L, Convection OTG Oven and Accessories Kitchen Decor, Checkered - Brown) (1 Piece)",
@@ -299,7 +273,7 @@
       "saved": 1030,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "boAt Bassheads 95 Wired Headphones with in line mic, 3.5mm jack, 10mm drivers(Bold Black) (1 pack)",
@@ -312,7 +286,7 @@
       "saved": 950,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
       "name": "Birch & Co. Airtight Metal Kitchen Container Set (1 L, Tea Coffee Sugar, Compact, Stackable) (3 pieces)",
@@ -325,7 +299,33 @@
       "saved": 1186,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
+    },
+    {
+      "name": "boAt Airdopes Plus 311 TWS Earbuds W/ mic, 50H Playback,ENx Tech, IPX4, v5.3(Charcoal Black) (1 unit)",
+      "aisle": "Electronics & Cables",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 3990,
+      "sell": 849,
+      "disc": 78.7,
+      "saved": 3141,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:06.860Z"
+    },
+    {
+      "name": "boAt Airdopes 141 Gen 2 TWS Earbuds w/mic, 48H Playtime, ENC, IPX4, v5.4(Active Black) (1 Piece)",
+      "aisle": "Electronics & Cables",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 3990,
+      "sell": 849,
+      "disc": 78.7,
+      "saved": 3141,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
       "name": "ExclusiveLane 'Rabbit & Grove' Rectangular Table Lamp In Mango Wood (36.8 Cm, Without Bulb, Handcrafted) (1 Piece)",
@@ -338,7 +338,7 @@
       "saved": 2356,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "boAt Airdopes 121 Pro Plus TWS Earbuds with Microphone, 100H Playtime, IPX5, v5.3 (Blue) (1 unit)",
@@ -351,7 +351,7 @@
       "saved": 3891,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
       "name": "CORTINA Polyester Window Curtains (5 feet, Solid, Green) (2 pieces)",
@@ -364,7 +364,7 @@
       "saved": 1949,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "boAt Airdopes 219 TWS Earbuds W/ Mic, 40Hr Playback, ENx Tech, IPX4, v5.4(Carbon Black) (1 Piece)",
@@ -377,7 +377,7 @@
       "saved": 3091,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
       "name": "Lifelong Automatic Rebound Ab Roller with Digital Display & Knee Pad (Blue) (1 pack)",
@@ -390,20 +390,7 @@
       "saved": 4640,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:45.726Z"
-    },
-    {
-      "name": "boAt Airdopes Ace TWS Earbuds W/ mic, 35H Playback, 2 Mics ENx, IPX5, v5.3(Active Black) (1 Piece)",
-      "aisle": "Electronics & Cables",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 3490,
-      "sell": 799,
-      "disc": 77.1,
-      "saved": 2691,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:01.443Z"
     },
     {
       "name": "HASHWOW Pear Shape LED Night Light (Multicolor) (1 Piece)",
@@ -416,7 +403,33 @@
       "saved": 1520,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
+    },
+    {
+      "name": "boAt Airdopes Ace TWS Earbuds W/ mic, 35H Playback, 2 Mics ENx, IPX5, v5.3(Active Black) (1 Piece)",
+      "aisle": "Electronics & Cables",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 3490,
+      "sell": 849,
+      "disc": 75.7,
+      "saved": 2641,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:06.860Z"
+    },
+    {
+      "name": "Lenovo 65W Standard USB Type-C 20V 3.25A AC Universal Charger-Black (1 Piece)",
+      "aisle": "Electronics & Cables",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 6218,
+      "sell": 1550,
+      "disc": 75.1,
+      "saved": 4668,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:04.166Z"
     },
     {
       "name": "boAt Rockerz 255 Pro Plus w/ 60H battery, IPX7, ASAP charge (Active Black) (1 unit)",
@@ -429,7 +442,7 @@
       "saved": 2991,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
       "name": "boAt Rockerz 255 Pro Plus w/ 60H battery, IPX7, ASAP charge (Navy Blue) (1 Piece)",
@@ -437,12 +450,25 @@
       "city": "Gurugram",
       "platform": "Swiggy Instamart",
       "mrp": 3999,
-      "sell": 999,
+      "sell": 998,
       "disc": 75,
-      "saved": 3000,
+      "saved": 3001,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:06.860Z"
+    },
+    {
+      "name": "Lifelong LLIMR02 Immersion Rod Water Heater ,1500W, Shock Proof(Black & Silver) (1 unit)",
+      "aisle": "Electronics & Cables",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 1500,
+      "sell": 380,
+      "disc": 74.7,
+      "saved": 1120,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:04.166Z"
     },
     {
       "name": "CORTINA Polyester Door Curtains (7 feet, Solid, Peach) (2 pieces)",
@@ -455,7 +481,7 @@
       "saved": 1849,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Quace Crystal Ball Galaxy Lamp (1 Piece)",
@@ -468,20 +494,33 @@
       "saved": 590,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
-      "name": "Lenovo 65W Standard USB Type-C 20V 3.25A AC Universal Charger-Black (1 Piece)",
-      "aisle": "Electronics & Cables",
+      "name": "Furnofy Reversible Comforter Double Bed (200GSM, 200x220cm, Floral, Microfiber, Brown) (1 Piece)",
+      "aisle": "Home & Kitchen",
       "city": "Gurugram",
       "platform": "Swiggy Instamart",
-      "mrp": 6218,
-      "sell": 1647,
-      "disc": 73.5,
-      "saved": 4571,
+      "mrp": 2499,
+      "sell": 659,
+      "disc": 73.6,
+      "saved": 1840,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:47.641Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
+    },
+    {
+      "name": "Furnofy Reversible Comforter Double Bed (200GSM, 200x220cm, Floral, Microfiber, Cream) (1 Piece)",
+      "aisle": "Home & Kitchen",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 2499,
+      "sell": 659,
+      "disc": 73.6,
+      "saved": 1840,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "boAt Aavante Bar 485 Soundbar Speakers w/ Mic, 10W , 7hr play time, v5.3(Premium Black) (1 pack)",
@@ -494,46 +533,33 @@
       "saved": 2566,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
-      "name": "Lifelong LLIMR02 Immersion Rod Water Heater ,1500W, Shock Proof(Black & Silver) (1 unit)",
+      "name": "Dr Physio USA Rechargeable Dynamo Massager Gun 1034 (1 unit)",
       "aisle": "Electronics & Cables",
       "city": "Gurugram",
       "platform": "Swiggy Instamart",
-      "mrp": 1500,
-      "sell": 409,
-      "disc": 72.7,
-      "saved": 1091,
+      "mrp": 3749,
+      "sell": 999,
+      "disc": 73.4,
+      "saved": 2750,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:47.641Z"
+      "updatedAt": "2026-12-05T09:06:04.166Z"
     },
     {
-      "name": "Furnofy Reversible Comforter Double Bed (200GSM, 200x220cm, Floral, Microfiber, Brown) (1 Piece)",
+      "name": "CORTINA Polyester Door Curtains (7 feet, Solid, Beige) (2 pieces)",
       "aisle": "Home & Kitchen",
       "city": "Gurugram",
       "platform": "Swiggy Instamart",
-      "mrp": 2499,
+      "mrp": 2498,
       "sell": 699,
       "disc": 72,
-      "saved": 1800,
+      "saved": 1799,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:56.999Z"
-    },
-    {
-      "name": "Furnofy Reversible Comforter Double Bed (200GSM, 200x220cm, Floral, Microfiber, Cream) (1 Piece)",
-      "aisle": "Home & Kitchen",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 2499,
-      "sell": 699,
-      "disc": 72,
-      "saved": 1800,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:56.999Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "HASHWOW Lying Panda Night Light (Soft Silicone, 3-Level Dimmable LED Touch Lamp with Timer Function for Bedroom & Office) (1 Piece)",
@@ -546,7 +572,7 @@
       "saved": 1080,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Raymond Double Flat Bedsheet with 2 Pillow Covers (144TC, 105GSM, Floral, Microfibre, Navy Blue) (1 pack)",
@@ -559,46 +585,20 @@
       "saved": 1070,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
-      "name": "Dr Physio USA Rechargeable Dynamo Massager Gun 1034 (1 unit)",
-      "aisle": "Electronics & Cables",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 3749,
-      "sell": 1099,
-      "disc": 70.7,
-      "saved": 2650,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:47.641Z"
-    },
-    {
-      "name": "Raymond Double Flat Bedsheet with 2 Pillow Covers (144TC, 105GSM, Leaves Print, Microfibre) (1 pack)",
+      "name": "Bianca Cotton Flat Double Bedsheet with 2 Pillow Covers (210TC, 130GSM, White) (1 pack)",
       "aisle": "Home & Kitchen",
       "city": "Gurugram",
       "platform": "Swiggy Instamart",
-      "mrp": 1499,
-      "sell": 439,
-      "disc": 70.7,
-      "saved": 1060,
+      "mrp": 4799,
+      "sell": 1399,
+      "disc": 70.8,
+      "saved": 3400,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
-    },
-    {
-      "name": "Raymond Home Blue Floral Polyester 105 GSM Double Bedsheet with 2 pillow Cover (1 pack)",
-      "aisle": "Home & Kitchen",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 1499,
-      "sell": 439,
-      "disc": 70.7,
-      "saved": 1060,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Raymond Home White Floral Polyester 105 GSM Double Bedsheet with 2 pillow Cover (1 pack)",
@@ -611,7 +611,7 @@
       "saved": 1060,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "Raymond Home Supersoft Microfibre Double Flat Bedsheet with 2 Pillow Covers (144TC, Assorted) (1 pack)",
@@ -624,7 +624,7 @@
       "saved": 1060,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "La Opala Novo Opalware Dinner Set (21 Pieces, Blue Florets) (21 pieces)",
@@ -637,7 +637,7 @@
       "saved": 2316,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "Clazkit Plastic Reusable Ice Pop Makers (6 Pieces, 11.4 x 11.9 x 14.1 cm, Multicolor) (6 pieces)",
@@ -650,7 +650,7 @@
       "saved": 210,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "boAt Rockerz 371 w/50 Hours playback,40mm Drivers with boAt signature sound,Bluetooth Headphones (Black Sabre) (1 Piece)",
@@ -663,7 +663,7 @@
       "saved": 2100,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
       "name": "boAt Rockerz 371 w/50 Hours playback,40mm Drivers with boAt signature sound,Bluetooth Headphones (Sage Green) (1 Piece)",
@@ -676,7 +676,7 @@
       "saved": 2100,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
       "name": "CULT Folding Open Half Finger Gym Gloves with Leather Grip (Black) (1 Pair)",
@@ -689,7 +689,7 @@
       "saved": 1043,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:43.245Z"
+      "updatedAt": "2026-12-05T09:05:59.501Z"
     },
     {
       "name": "Anwaliya Edesia Ceramic Coffee Mug (280ml, Black) (1 Piece)",
@@ -702,33 +702,20 @@
       "saved": 273,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
-      "name": "Anwaliya Aitne Series Ceramic Ariel Coffee Mug (310ml, Blue) (1 Piece)",
+      "name": "Story@Home Polyester Helio Cushion Covers (Multicolor Animal Print) (5 pieces)",
       "aisle": "Home & Kitchen",
       "city": "Gurugram",
       "platform": "Swiggy Instamart",
-      "mrp": 392,
-      "sell": 119,
-      "disc": 69.6,
-      "saved": 273,
+      "mrp": 1199,
+      "sell": 369,
+      "disc": 69.2,
+      "saved": 830,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
-    },
-    {
-      "name": "Yogabar Unflavoured Plant Protein, 28g Per Serve, Soy and Lactose Free, Pea Protein (500 g)",
-      "aisle": "Protein & Sports",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 1555,
-      "sell": 476,
-      "disc": 69.4,
-      "saved": 1079,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:43.245Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "CORTINA Polyester Window Curtains (5 feet, Solid, Dark Blue) (2 pieces)",
@@ -741,7 +728,20 @@
       "saved": 1589,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
+    },
+    {
+      "name": "Furnofy Reversible Comforter Double Bed (200GSM, 200x220cm, Floral, Microfiber, Blue) (1 Piece)",
+      "aisle": "Home & Kitchen",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 2499,
+      "sell": 779,
+      "disc": 68.8,
+      "saved": 1720,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "Jaypee Plus Zen 650 SS 304 Grade Vacuum Insulated Hot and Cold Water Bottle (650, A. Grey, ISI Certified) (1 Piece)",
@@ -754,20 +754,46 @@
       "saved": 1031,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:56.999Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
-      "name": "Furnofy Reversible Comforter Double Bed (200GSM, 200x220cm, Floral, Microfiber, Blue) (1 Piece)",
+      "name": "Signature Microfiber Double Bed Comforter (Floral, Ivory & Green) (1 Piece)",
       "aisle": "Home & Kitchen",
       "city": "Gurugram",
       "platform": "Swiggy Instamart",
-      "mrp": 2499,
-      "sell": 794,
-      "disc": 68.2,
-      "saved": 1705,
+      "mrp": 2999,
+      "sell": 939,
+      "disc": 68.7,
+      "saved": 2060,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:56.999Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
+    },
+    {
+      "name": "Signature Microfiber Double Bed Comforter (Motifs, Ivory & Grey) (1 Piece)",
+      "aisle": "Home & Kitchen",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 2999,
+      "sell": 939,
+      "disc": 68.7,
+      "saved": 2060,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:13.788Z"
+    },
+    {
+      "name": "Yogabar Unflavoured Plant Protein, 28g Per Serve, Soy and Lactose Free, Pea Protein (500 g)",
+      "aisle": "Protein & Sports",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 1555,
+      "sell": 498,
+      "disc": 68,
+      "saved": 1057,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:05:59.501Z"
     },
     {
       "name": "boAt Stone 352 Pro Bluetooth Speaker w/ mic, 14W Sound, 12Hr Playtime, v5.3(Raging Black) (1 unit)",
@@ -780,7 +806,7 @@
       "saved": 3391,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:47.641Z"
+      "updatedAt": "2026-12-05T09:06:04.166Z"
     },
     {
       "name": "Nutripro Nutri Blender 500 Watts With 2 Jars, Silver (1 pack)",
@@ -793,7 +819,7 @@
       "saved": 3401,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:47.641Z"
+      "updatedAt": "2026-12-05T09:06:04.166Z"
     },
     {
       "name": "boAt Rockerz 112 Bluetooth Wireless Earphones With 40 Hours Of Playtime And 60Ms Low Latency ( Active Black) (1 Piece)",
@@ -801,25 +827,12 @@
       "city": "Gurugram",
       "platform": "Swiggy Instamart",
       "mrp": 2490,
-      "sell": 799,
-      "disc": 67.9,
-      "saved": 1691,
+      "sell": 809,
+      "disc": 67.5,
+      "saved": 1681,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
-    },
-    {
-      "name": "Story@Home Polyester Helio Cushion Covers (Multicolor Animal Print) (5 pieces)",
-      "aisle": "Home & Kitchen",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 1199,
-      "sell": 389,
-      "disc": 67.6,
-      "saved": 810,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
       "name": "Lifelong Stainless Steel Boston Cocktail Shaker Set with Hawthorne Strainer and Japanese Jigger (Pack of 3, Professional Weighted Bar Shaker Set, Exclusive Recipes Bonus) (1 pack)",
@@ -832,7 +845,7 @@
       "saved": 3021,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.789Z"
     },
     {
       "name": "Tupperware Glassware Snack Set (305ml, 4 Pieces, Transparent, Tup Celebration) (4 pieces)",
@@ -845,46 +858,7 @@
       "saved": 400,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
-    },
-    {
-      "name": "CORTINA Polyester Door Curtains (7 feet, Solid, Beige) (2 pieces)",
-      "aisle": "Home & Kitchen",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 2498,
-      "sell": 829,
-      "disc": 66.8,
-      "saved": 1669,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
-    },
-    {
-      "name": "Signature Microfiber Double Bed Comforter (Floral, Ivory & Green) (1 Piece)",
-      "aisle": "Home & Kitchen",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 2999,
-      "sell": 999,
-      "disc": 66.7,
-      "saved": 2000,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:56.999Z"
-    },
-    {
-      "name": "Signature Microfiber Double Bed Comforter (Motifs, Ivory & Grey) (1 Piece)",
-      "aisle": "Home & Kitchen",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 2999,
-      "sell": 999,
-      "disc": 66.7,
-      "saved": 2000,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:56.999Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "CORTINA Dining Slip-On Chair Cover (6 Pieces, Grey, Light Blue, Hexagon) (6 pieces)",
@@ -897,7 +871,7 @@
       "saved": 1989,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Tupperware Whiskey Glass Set (330ml, 4 Pieces, Transparent, Tup Celebration) (4 pieces)",
@@ -910,7 +884,20 @@
       "saved": 660,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.789Z"
+    },
+    {
+      "name": "Signature Flannel Double Bed Blanket (Floral, Grey) (1 Piece)",
+      "aisle": "Home & Kitchen",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 2499,
+      "sell": 849,
+      "disc": 66,
+      "saved": 1650,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "Birch & Co. Rectangular Gift Combo Pack Serving Tray with 4 Coasters & Modak candles (The Royal Mayur) (1 pack)",
@@ -923,7 +910,7 @@
       "saved": 990,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "Huesland Eyelet Cotton Door Curtain (7 feet, Leaf Floral, Green) (1 Piece)",
@@ -936,7 +923,7 @@
       "saved": 1183,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Bergner Tripro Triply Stainless Steel Induction Bottom Cookware Set (3 Pieces) (3 pieces)",
@@ -949,20 +936,20 @@
       "saved": 3351,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
-      "name": "Bianca Cotton Flat Double Bedsheet with 2 Pillow Covers (210TC, 130GSM, White) (1 pack)",
+      "name": "CORTINA Memory Foam Kitchen Mat (400 GSM, Solid, Multicolour, L-SHAPE-006) (2 pieces)",
       "aisle": "Home & Kitchen",
       "city": "Gurugram",
       "platform": "Swiggy Instamart",
-      "mrp": 4799,
-      "sell": 1649,
+      "mrp": 1598,
+      "sell": 549,
       "disc": 65.6,
-      "saved": 3150,
+      "saved": 1049,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Bergner Tripro Triply Stainless Steel Induction Bottom Cookware Set With Lid (4 Pieces) (4 pieces)",
@@ -975,7 +962,7 @@
       "saved": 3596,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "boAt Bassheads 100 Wired Earphones with In line Mic, 3.5mm Jack, 10mm driver(Black) (1 unit)",
@@ -988,7 +975,7 @@
       "saved": 650,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:49.888Z"
+      "updatedAt": "2026-12-05T09:06:06.860Z"
     },
     {
       "name": "Furnofy Premium Single Bedsheet with 1 Pillow cover (120GSM, White & Grey) (1 pack)",
@@ -1001,7 +988,7 @@
       "saved": 650,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Furnofy Premium Single Bedsheet with 1 Pillow cover (120GSM, Multicolor Waves) (1 pack)",
@@ -1014,7 +1001,7 @@
       "saved": 650,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Lifelong Adjustable Doorway Pull-Up Bar for Home Gym (65-75cm, 150kg Max) (1 Piece)",
@@ -1027,7 +1014,7 @@
       "saved": 2600,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:45.726Z"
+      "updatedAt": "2026-12-05T09:06:01.443Z"
     },
     {
       "name": "Lifelong Plastic Cricket Stumps Set (1 pack)",
@@ -1040,7 +1027,20 @@
       "saved": 1551,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:45.726Z"
+      "updatedAt": "2026-12-05T09:06:01.443Z"
+    },
+    {
+      "name": "Story@Home Single Flat Bedsheet (160TC, Microfiber, 1 Pillow Cover, Abstract, Grey & Cream) (1 pack)",
+      "aisle": "Home & Kitchen",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 899,
+      "sell": 319,
+      "disc": 64.5,
+      "saved": 580,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Cult Neo Pu Boxing Gloves Punching Bag Gloves For Boxing, Training, Kickboxing, Muay Thai (1 Pair)",
@@ -1053,7 +1053,7 @@
       "saved": 1094,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:43.245Z"
+      "updatedAt": "2026-12-05T09:05:59.501Z"
     },
     {
       "name": "Clazkit Flexible Silicone Honeycomb Ice Cube Tray (37 Cavity) (1 Piece)",
@@ -1066,20 +1066,7 @@
       "saved": 160,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
-    },
-    {
-      "name": "Signature Flannel Double Bed Blanket (Floral, Grey) (1 Piece)",
-      "aisle": "Home & Kitchen",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 2499,
-      "sell": 899,
-      "disc": 64,
-      "saved": 1600,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:56.999Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "FOVERA Memory Foam Cervical Pillow (Standard, Grey) (1 Piece)",
@@ -1092,7 +1079,7 @@
       "saved": 1210,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Jaypee Plus Vault Vacuum Insulated Stainless Steel Hot & Cold Flask with Cup Lid (1L, Black) (1 Piece)",
@@ -1105,7 +1092,20 @@
       "saved": 890,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:56.999Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
+    },
+    {
+      "name": "Story@Home Blackout Window Curtain (5 feet, Grey) (1 Piece)",
+      "aisle": "Home & Kitchen",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 1599,
+      "sell": 589,
+      "disc": 63.2,
+      "saved": 1010,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Metro Living Cotton Floral Sofa Cover Set 3+2 Seater (5 Seater, Cream) (10 pieces)",
@@ -1118,7 +1118,7 @@
       "saved": 850,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "CULT Yoga Mat with Carry Bag and Carry Bag (6 mm, TPE, Maroon) (1 Piece)",
@@ -1131,7 +1131,7 @@
       "saved": 2010,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:43.245Z"
+      "updatedAt": "2026-12-05T09:05:59.501Z"
     },
     {
       "name": "Birch & Co. Serving Tray with 4 Pieces Matching Coasters (Mandala) (4 pieces)",
@@ -1144,7 +1144,33 @@
       "saved": 940,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
+    },
+    {
+      "name": "Signature Microfiber Double Bed Comforter (Floral, Blue) (1 Piece)",
+      "aisle": "Home & Kitchen",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 2499,
+      "sell": 939,
+      "disc": 62.4,
+      "saved": 1560,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:13.788Z"
+    },
+    {
+      "name": "Urban Space Blackout Solid Window Curtains (5 ft, Beige) (2 pieces)",
+      "aisle": "Home & Kitchen",
+      "city": "Gurugram",
+      "platform": "Swiggy Instamart",
+      "mrp": 2499,
+      "sell": 939,
+      "disc": 62.4,
+      "saved": 1560,
+      "stock": "Available",
+      "image": "",
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Homestop Florasilk Pink Orchid Flower Stem set 27CM (1 pack)",
@@ -1157,7 +1183,7 @@
       "saved": 496,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Bergner Earth Black Non-Stick Concave Tawa (26cm, Induction Bottom) (1 Piece)",
@@ -1170,7 +1196,7 @@
       "saved": 636,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "CORTINA Dining Slip-On Chair Cover (6 Pieces, White, Stem Design) (6 pieces)",
@@ -1183,7 +1209,7 @@
       "saved": 1839,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "PrettyKrafts Doormat (Coir, Anti-Slip, Heavy-Duty, Brown and Black, Entrance Mat, Natural Fiber) (1 Piece)",
@@ -1196,7 +1222,7 @@
       "saved": 672,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Pigeon Inox Stainless Steel Pressure Cooker (2L, Outer Lid, Gas and Induction Compatible) (2 ltr)",
@@ -1209,7 +1235,7 @@
       "saved": 1396,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "Larah by Borosil Meadow Opalware Dinner Set (16 Pieces, Crockery for Gifting and Dining) (16 pieces)",
@@ -1222,7 +1248,7 @@
       "saved": 1721,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "Tupperware Premium Airtight Container Set (575ml, One Touch Topper, Set of 2) (2 pieces)",
@@ -1235,7 +1261,7 @@
       "saved": 601,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "CULT Kids Boxing Kit (1 pack)",
@@ -1248,7 +1274,7 @@
       "saved": 1030,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:43.245Z"
+      "updatedAt": "2026-12-05T09:05:59.501Z"
     },
     {
       "name": "Bamboo Curtains (6x4 feet) (1 Piece)",
@@ -1261,7 +1287,7 @@
       "saved": 1750,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Slovic Tangle-Free Adjustable Fitness Skipping Jump Rope (Black) (1 Piece)",
@@ -1274,7 +1300,7 @@
       "saved": 120,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:43.245Z"
+      "updatedAt": "2026-12-05T09:05:59.501Z"
     },
     {
       "name": "Soham Housewares Stainless Steel 8 in 1 Multipurpose Grater (1 Piece)",
@@ -1287,7 +1313,7 @@
       "saved": 240,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "Tupperware Essential Storage Container Set (290Ml) (3 pieces)",
@@ -1300,7 +1326,7 @@
       "saved": 600,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "Metro Living Fridge Top Cover (Grey) (1 Piece)",
@@ -1313,7 +1339,7 @@
       "saved": 300,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "PrettyKrafts T-Light Candles (50 pieces)",
@@ -1326,20 +1352,7 @@
       "saved": 300,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
-    },
-    {
-      "name": "Signature Microfiber Double Bed Comforter (Floral, Blue) (1 Piece)",
-      "aisle": "Home & Kitchen",
-      "city": "Gurugram",
-      "platform": "Swiggy Instamart",
-      "mrp": 2499,
-      "sell": 999,
-      "disc": 60,
-      "saved": 1500,
-      "stock": "Available",
-      "image": "",
-      "updatedAt": "2026-12-05T01:37:56.999Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Haus & Kinder Satin Royale Satin King Flat Bedsheet With 2 Pillow Covers (300Tc) (1 pack)",
@@ -1352,7 +1365,7 @@
       "saved": 1500,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:57.000Z"
+      "updatedAt": "2026-12-05T09:06:13.788Z"
     },
     {
       "name": "Sleepsia Memory Foam Wedge Cushion (Back Support Pillow, Pregnancy Support, Grey, Blue Gel) (1 Piece)",
@@ -1365,7 +1378,7 @@
       "saved": 2400,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     },
     {
       "name": "Haus & Kinder Satin Royale Satin King Flat Bedsheet With 2 Pillow Covers (300Tc) (1 Piece)",
@@ -1378,7 +1391,7 @@
       "saved": 1500,
       "stock": "Available",
       "image": "",
-      "updatedAt": "2026-12-05T01:37:59.961Z"
+      "updatedAt": "2026-12-05T09:06:17.030Z"
     }
   ]
 }
