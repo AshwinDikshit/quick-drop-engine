@@ -2,14 +2,20 @@ import { chromium } from 'playwright';
 import fs from 'fs';
 
 // ==========================================
-// 1. CONFIGURATION (All 4 of your aisles ready!)
+// 1. CONFIGURATION
 // ==========================================
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
+const MIN_DISCOUNT = 60;
 
-const STORE_ID = "1402609"; // Sector 57, Gurugram Dark Store
-const SECONDARY_STORE_ID = "1398454";
-const MIN_DISCOUNT = 60; // Minimum discount % to alert
+// Ready for Upgrade 2: We will drop Delhi, Mumbai, Bengaluru, Hyderabad & Pune right here!
+const CITIES = [
+  {
+    name: "Gurugram",
+    storeId: "1402609",
+    secondaryStoreId: "1398454",
+  },
+];
 
 const CATEGORIES = [
   { name: "Protein & Sports", layoutId: "31731" },
@@ -21,20 +27,30 @@ const CATEGORIES = [
 const SEEN_FILE = 'seen_deals.json';
 const DEALS_FILE = 'deals.json';
 
+function escapeHtml(str = '') {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
 async function sendTelegramAlert(deal) {
   if (!BOT_TOKEN || !CHAT_ID) {
     console.log("⚠️ Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID in GitHub Secrets.");
     return;
   }
 
+  const cleanQuery = deal.name.split('(')[0].trim();
+  const searchUrl = `https://www.swiggy.com/instamart/search?custom_back=true&query=${encodeURIComponent(cleanQuery)}`;
+
   const text =
-    `🚨 *${deal.disc}% PRICE DROP — GURUGRAM (Instamart)*\n` +
-    `🏷️ *Aisle:* ${deal.aisle}\n\n` +
-    `📦 *Product:* ${deal.name}\n` +
-    `❌ *MRP:* ~₹${deal.mrp}~  👉  ✅ *NOW: ₹${deal.sell}*\n` +
-    `💰 *You Save:* ₹${deal.saved}\n` +
-    `⚡ *Stock Left:* ${deal.stock}\n\n` +
-    `🛒 [Open Swiggy Instamart](https://www.swiggy.com/instamart)`;
+    `🚨 <b>${deal.disc}% PRICE DROP — ${escapeHtml(deal.city.toUpperCase())} (${escapeHtml(deal.platform)})</b>\n` +
+    `🏷️ <b>Aisle:</b> ${escapeHtml(deal.aisle)}\n\n` +
+    `📦 <b>Product:</b> ${escapeHtml(deal.name)}\n` +
+    `❌ <b>MRP:</b> <s>₹${deal.mrp}</s>  👉  ✅ <b>NOW: ₹${deal.sell}</b>\n` +
+    `💰 <b>You Save:</b> ₹${deal.saved}\n` +
+    `⚡ <b>Stock Left:</b> ${escapeHtml(deal.stock)}\n\n` +
+    `🛒 <a href="${searchUrl}">Tap to Grab Deal on Instamart →</a>`;
 
   const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
     method: 'POST',
@@ -42,7 +58,7 @@ async function sendTelegramAlert(deal) {
     body: JSON.stringify({
       chat_id: CHAT_ID,
       text,
-      parse_mode: 'Markdown',
+      parse_mode: 'HTML',
       disable_web_page_preview: true,
     }),
   });
@@ -63,7 +79,6 @@ async function run() {
     ],
   });
 
-  // Grab the browser's real User-Agent and strip "Headless" so TLS & headers match 100%
   const tempCtx = await browser.newContext();
   const tempPage = await tempCtx.newPage();
   const rawUA = await tempPage.evaluate(() => navigator.userAgent);
@@ -79,12 +94,10 @@ async function run() {
     userAgent: cleanUA,
   });
 
-  // Hide the "I am a robot" webdriver flag before any page loads
   await context.addInitScript(() => {
     Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
   });
 
-  // Pre-load Sector 57, Gurugram location cookies so the browser doesn't wake up with amnesia
   const encodedLocation = encodeURIComponent(
     JSON.stringify({
       address: "Block F, Sector 57, Gurugram, Haryana 122011, India",
@@ -113,136 +126,127 @@ async function run() {
       timeout: 35000,
     });
   } catch {
-    // networkidle can time out if analytics keep pinging; that's fine
+    // Analytics scripts can keep network active; safe to continue
   }
   await page.waitForTimeout(5000);
 
-  // X-RAY DIAGNOSTIC: Show us exactly what Swiggy showed the cloud browser
-  const finalUrl = page.url();
-  const pageTitle = await page.title();
-  const cookies = await context.cookies();
-  const cookieNames = [...new Set(cookies.map((c) => c.name))];
-  console.log(`🧭 Landed on: ${finalUrl}`);
-  console.log(`📄 Page Title: ${pageTitle}`);
-  console.log(`🍪 Cookies received (${cookieNames.length}): ${cookieNames.join(', ') || 'NONE'}`);
-
   const allLiveDeals = [];
 
-  for (const cat of CATEGORIES) {
-    console.log(`🔎 Scanning aisle: ${cat.name} (layoutId: ${cat.layoutId})...`);
+  for (const city of CITIES) {
+    console.log(`\n📍 Scanning City: ${city.name} (Store #${city.storeId})`);
 
-    const aisleDeals = await page.evaluate(
-      async ({ cat, STORE_ID, SECONDARY_STORE_ID, MIN_DISCOUNT }) => {
-        const extractNum = (val) => {
-          if (typeof val === 'number') return val;
-          if (typeof val === 'string') return parseFloat(val.replace(/[^0-9.]/g, '')) || 0;
-          if (val && typeof val === 'object') {
-            for (const k of ['units', 'value', 'amount', 'mrp', 'offerPrice', 'offer_price', 'storePrice', 'store_price']) {
-              if (val[k] !== undefined) return extractNum(val[k]);
+    for (const cat of CATEGORIES) {
+      console.log(`   🔎 Aisle: ${cat.name} (layoutId: ${cat.layoutId})...`);
+
+      const aisleDeals = await page.evaluate(
+        async ({ city, cat, MIN_DISCOUNT }) => {
+          const extractNum = (val) => {
+            if (typeof val === 'number') return val;
+            if (typeof val === 'string') return parseFloat(val.replace(/[^0-9.]/g, '')) || 0;
+            if (val && typeof val === 'object') {
+              for (const k of ['units', 'value', 'amount', 'mrp', 'offerPrice', 'offer_price', 'storePrice', 'store_price']) {
+                if (val[k] !== undefined) return extractNum(val[k]);
+              }
             }
-          }
-          return 0;
-        };
+            return 0;
+          };
 
-        const found = [];
-        const logs = [];
+          const found = [];
+          const logs = [];
 
-        for (const offset of [0, 1]) {
-          const url = `${window.location.origin}/api/instamart/campaign/mxn/v2?layoutId=${cat.layoutId}&offset=${offset}&customerPage=STORES_MxN_46&metaInfo=&storeId=${STORE_ID}&primaryStoreId=${STORE_ID}&secondaryStoreId=${SECONDARY_STORE_ID}`;
-          try {
-            const res = await fetch(url, {
-              method: 'GET',
-              cache: 'no-store',
-              credentials: 'include',
-              headers: {
-                accept: '*/*',
-                'content-type': 'application/json',
-                'x-build-version': '2.393.0',
-              },
-            });
-
-            const rawText = await res.text();
-            if (res.status !== 200) {
-              logs.push(`offset=${offset} -> HTTP ${res.status} (${rawText.length} bytes)`);
-              continue;
-            }
-            if (!rawText || rawText.trim().length === 0) {
-              logs.push(`offset=${offset} -> HTTP 200 (EMPTY 0 bytes - silent block)`);
-              continue;
-            }
-
-            let raw;
+          for (const offset of [0, 1]) {
+            const url = `${window.location.origin}/api/instamart/campaign/mxn/v2?layoutId=${cat.layoutId}&offset=${offset}&customerPage=STORES_MxN_46&metaInfo=&storeId=${city.storeId}&primaryStoreId=${city.storeId}&secondaryStoreId=${city.secondaryStoreId || city.storeId}`;
             try {
-              raw = JSON.parse(rawText);
-            } catch {
-              const preview = rawText.replace(/\s+/g, ' ').slice(0, 100);
-              logs.push(`offset=${offset} -> HTTP 200 (NOT JSON: "${preview}...")`);
-              continue;
-            }
+              const res = await fetch(url, {
+                method: 'GET',
+                cache: 'no-store',
+                credentials: 'include',
+                headers: {
+                  accept: '*/*',
+                  'content-type': 'application/json',
+                  'x-build-version': '2.393.0',
+                },
+              });
 
-            logs.push(`offset=${offset} -> HTTP 200 OK (${rawText.length} bytes)`);
+              const rawText = await res.text();
+              if (res.status !== 200 || !rawText || rawText.trim().length === 0) {
+                logs.push(`offset=${offset} -> HTTP ${res.status} (${rawText.length}b)`);
+                continue;
+              }
 
-            const hunt = (node) => {
-              if (!node || typeof node !== 'object') return;
-              if (Array.isArray(node.variations)) {
-                const baseName = node.displayName || node.display_name || node.name || 'Unknown';
-                for (const v of node.variations) {
-                  if (!v || typeof v !== 'object') continue;
-                  const p = v.price || v;
-                  const mrp = extractNum(p.mrp);
-                  const sell = extractNum(p.offerPrice ?? p.offer_price ?? p.storePrice ?? p.store_price ?? p.price);
-                  const qty = v.skuQuantityWithCombo || v.sku_quantity_with_combo || v.quantityDescription || v.quantity || '';
-                  const name = `${v.displayName || v.display_name || baseName} (${qty})`.replace(/\(\s*\)/g, '').trim();
-                  const inStock = v.inventory ? (v.inventory.inStock ?? v.inventory.in_stock ?? true) : true;
-                  const stockQty = v.inventory?.total ?? 'Available';
-                  const imgId = Array.isArray(v.images) && v.images[0] ? v.images[0] : '';
+              let raw;
+              try {
+                raw = JSON.parse(rawText);
+              } catch {
+                logs.push(`offset=${offset} -> NOT JSON`);
+                continue;
+              }
 
-                  if (mrp > 0 && sell > 0 && sell < mrp && inStock) {
-                    const disc = Math.round(((mrp - sell) / mrp) * 1000) / 10;
-                    if (disc >= MIN_DISCOUNT) {
-                      found.push({
-                        name,
-                        aisle: cat.name,
-                        city: 'Gurugram',
-                        platform: 'Swiggy Instamart',
-                        mrp,
-                        sell,
-                        disc,
-                        saved: mrp - sell,
-                        stock: stockQty,
-                        image: imgId ? `https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_400/${imgId}` : '',
-                        updatedAt: new Date().toISOString(),
-                      });
+              logs.push(`offset=${offset} -> 200 OK`);
+
+              const hunt = (node) => {
+                if (!node || typeof node !== 'object') return;
+                if (Array.isArray(node.variations)) {
+                  const baseName = node.displayName || node.display_name || node.name || 'Unknown';
+                  for (const v of node.variations) {
+                    if (!v || typeof v !== 'object') continue;
+                    const p = v.price || v;
+                    const mrp = extractNum(p.mrp);
+                    const sell = extractNum(p.offerPrice ?? p.offer_price ?? p.storePrice ?? p.store_price ?? p.price);
+                    const qty = v.skuQuantityWithCombo || v.sku_quantity_with_combo || v.quantityDescription || v.quantity || '';
+                    const name = `${v.displayName || v.display_name || baseName} (${qty})`.replace(/\(\s*\)/g, '').trim();
+                    const inStock = v.inventory ? (v.inventory.inStock ?? v.inventory.in_stock ?? true) : true;
+                    const stockQty = v.inventory?.total ?? 'Available';
+                    const imgId = Array.isArray(v.images) && v.images[0] ? v.images[0] : '';
+
+                    if (mrp > 0 && sell > 0 && sell < mrp && inStock) {
+                      const disc = Math.round(((mrp - sell) / mrp) * 1000) / 10;
+                      if (disc >= MIN_DISCOUNT) {
+                        found.push({
+                          name,
+                          aisle: cat.name,
+                          city: city.name,
+                          platform: 'Swiggy Instamart',
+                          mrp,
+                          sell,
+                          disc,
+                          saved: mrp - sell,
+                          stock: stockQty,
+                          image: imgId ? `https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_400/${imgId}` : '',
+                          updatedAt: new Date().toISOString(),
+                        });
+                      }
                     }
                   }
+                  return;
                 }
-                return;
-              }
-              for (const key of Object.keys(node)) hunt(node[key]);
-            };
+                for (const key of Object.keys(node)) hunt(node[key]);
+              };
 
-            hunt(raw);
-          } catch (err) {
-            logs.push(`offset=${offset} -> ERR: ${err.message}`);
+              hunt(raw);
+            } catch (err) {
+              logs.push(`offset=${offset} -> ERR: ${err.message}`);
+            }
+            await new Promise((r) => setTimeout(r, 1500));
           }
-          await new Promise((r) => setTimeout(r, 1500));
-        }
-        return { found, logs };
-      },
-      { cat, STORE_ID, SECONDARY_STORE_ID, MIN_DISCOUNT }
-    );
+          return { found, logs };
+        },
+        { city, cat, MIN_DISCOUNT }
+      );
 
-    console.log(`   ↳ Status: ${aisleDeals.logs.join(' | ')} | Deals found: ${aisleDeals.found.length}`);
-    allLiveDeals.push(...aisleDeals.found);
+      console.log(`      ↳ ${aisleDeals.logs.join(' | ')} | Deals: ${aisleDeals.found.length}`);
+      allLiveDeals.push(...aisleDeals.found);
+    }
   }
 
   await browser.close();
 
-  // Deduplicate and sort highest discount first
+  // Deduplicate per city + product for the website
   const uniqueMap = new Map();
   for (const d of allLiveDeals) {
-    if (!uniqueMap.has(d.name) || d.sell < uniqueMap.get(d.name).sell) {
-      uniqueMap.set(d.name, d);
+    const key = `${d.city}__${d.name}`;
+    if (!uniqueMap.has(key) || d.sell < uniqueMap.get(key).sell) {
+      uniqueMap.set(key, d);
     }
   }
   const finalDeals = Array.from(uniqueMap.values()).sort((a, b) => b.disc - a.disc);
@@ -256,6 +260,7 @@ async function run() {
     }
   }
 
+  // Deduplicate Telegram alerts by product name so city-wide drops don't spam 5x
   let alertsSent = 0;
   for (const deal of finalDeals) {
     if (!seenMemory[deal.name] || deal.sell < seenMemory[deal.name]) {
@@ -272,7 +277,7 @@ async function run() {
     JSON.stringify({ lastUpdated: new Date().toISOString(), count: finalDeals.length, deals: finalDeals }, null, 2)
   );
 
-  console.log(`✅ Done! Total live 60%+ deals: ${finalDeals.length} | New Telegram alerts fired: ${alertsSent}`);
+  console.log(`\n✅ Done! Total live 60%+ deals: ${finalDeals.length} | New Telegram alerts fired: ${alertsSent}`);
 }
 
 run().catch((err) => {
