@@ -15,7 +15,7 @@ const TARGETS = [
   { keyword: "High Protein Paneer", minDiscount: 45 },
   { keyword: "Greek Yogurt", minDiscount: 35 },
   { keyword: "Protein Bar", minDiscount: 45 },
-  { keyword: "Whey Protein", minDiscount: 35 },
+  { keyword: "Whey Protein", minDiscount: 40 },
   { keyword: "Peanut Butter", minDiscount: 45 },
 ];
 
