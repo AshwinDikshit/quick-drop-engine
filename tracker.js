@@ -7,7 +7,10 @@ import fs from 'fs';
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
 
-// Set a custom minDiscount % for EVERY product you track:
+// Optional: Add INDIA_PROXY_URL in GitHub Secrets (format: http://user:pass@host:port)
+// When present, Blinkit & Zepto automatically activate using your Indian IP!
+const INDIA_PROXY_URL = process.env.INDIA_PROXY_URL || '';
+
 const TARGETS = [
   { keyword: "High Protein Paneer", minDiscount: 50 },
   { keyword: "Greek Yogurt", minDiscount: 50 },
@@ -19,7 +22,6 @@ const AYA_NAGAR_GPS = {
   lon: 77.1295325,
 };
 
-// Your 4 Instamart Dark Stores
 const INSTAMART_STORES = [
   { name: "Aya Nagar", storeId: "1404592", secondaryStoreId: "1404592" },
   { name: "Nawada", storeId: "1405027", secondaryStoreId: "1405027" },
@@ -27,7 +29,8 @@ const INSTAMART_STORES = [
   { name: "Gurgaon (S2)", storeId: "1395428", secondaryStoreId: "1402609" },
 ];
 
-const INSTAMART_COOLDOWN_MS = 11500; // Beats Swiggy's 10-second rate limit!
+// Beats Instamart's strict 3-requests-per-60-seconds bucket
+const INSTAMART_COOLDOWN_MS = 22000;
 const SEEN_FILE = 'seen_deals.json';
 const DEALS_FILE = 'deals.json';
 
@@ -67,6 +70,20 @@ function escapeHtml(str = '') {
     .replace(/>/g, '&gt;');
 }
 
+function parseProxy(proxyStr) {
+  if (!proxyStr) return undefined;
+  try {
+    const u = new URL(proxyStr);
+    return {
+      server: `${u.protocol}//${u.hostname}:${u.port}`,
+      username: u.username ? decodeURIComponent(u.username) : undefined,
+      password: u.password ? decodeURIComponent(u.password) : undefined,
+    };
+  } catch {
+    return { server: proxyStr };
+  }
+}
+
 async function sendTelegramAlert(deal) {
   if (!BOT_TOKEN || !CHAT_ID) {
     console.log("⚠️ Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID in GitHub Secrets.");
@@ -98,28 +115,43 @@ async function sendTelegramAlert(deal) {
   }
 }
 
-async function createStealthContext(browser, cleanUA) {
-  const context = await browser.newContext({
+async function createStealthContext(browser, cleanUA, useProxy = false) {
+  const opts = {
     viewport: { width: 1366, height: 768 },
     locale: 'en-IN',
     timezoneId: 'Asia/Kolkata',
     geolocation: { latitude: AYA_NAGAR_GPS.lat, longitude: AYA_NAGAR_GPS.lon },
     permissions: ['geolocation'],
     userAgent: cleanUA,
-  });
+  };
+  if (useProxy && INDIA_PROXY_URL) {
+    opts.proxy = parseProxy(INDIA_PROXY_URL);
+  }
+  const context = await browser.newContext(opts);
   await context.addInitScript(() => {
     Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
   });
+
+  // Save 85%+ bandwidth on proxy runs by blocking heavy images/videos/fonts
+  if (useProxy) {
+    await context.route('**/*', (route) => {
+      const type = route.request().resourceType();
+      if (['image', 'media', 'font', 'stylesheet'].includes(type)) {
+        return route.abort();
+      }
+      return route.continue();
+    });
+  }
   return context;
 }
 
 // ==========================================
-// 3. PLATFORM 1: SWIGGY INSTAMART (With 11.5s Cooldown)
+// 3. PLATFORM 1: SWIGGY INSTAMART (22s Safe Pace)
 // ==========================================
 async function scanInstamart(browser, cleanUA) {
   console.log("\n🟠 === PLATFORM 1: SWIGGY INSTAMART ===");
   const deals = [];
-  const context = await createStealthContext(browser, cleanUA);
+  const context = await createStealthContext(browser, cleanUA, false);
 
   const encodedLoc = encodeURIComponent(
     JSON.stringify({
@@ -190,11 +222,9 @@ async function scanInstamart(browser, cleanUA) {
       isFirstRequest = false;
 
       let res = await fetchInstamartSearch(store, target);
-
-      // Auto-retry once after 12s if we still hit a tiny rate-limit response
       if (!res.ok) {
-        console.log(`      ⏳ Rate-limit/short reply (${res.status}) — waiting 12s & retrying once...`);
-        await page.waitForTimeout(12000);
+        console.log(`      ⏳ Hit rate limit (${res.status}) — cooling down 25s & retrying...`);
+        await page.waitForTimeout(25000);
         res = await fetchInstamartSearch(store, target);
       }
 
@@ -203,7 +233,6 @@ async function scanInstamart(browser, cleanUA) {
       let hitCount = 0;
       let bestSample = '';
       let bestDisc = -1;
-      const topReturnedNames = [];
 
       if (res.ok && res.raw) {
         const hunt = (node) => {
@@ -220,8 +249,6 @@ async function scanInstamart(browser, cleanUA) {
               const inStock = v.inventory ? (v.inventory.inStock ?? v.inventory.in_stock ?? true) : true;
               const stockQty = v.inventory?.total ?? 'Available';
               const imgId = Array.isArray(v.images) && v.images[0] ? v.images[0] : '';
-
-              if (topReturnedNames.length < 3) topReturnedNames.push(`${name}${inStock ? '' : ' [OOS]'}`);
 
               if (matchesKeyword(name, target.keyword) && mrp > 0 && sell > 0) {
                 if (!inStock) {
@@ -262,11 +289,7 @@ async function scanInstamart(browser, cleanUA) {
         hunt(res.raw);
       }
 
-      let extra = bestSample ? ` | Best: ${bestSample}` : '';
-      if (matchedCount === 0 && topReturnedNames.length > 0) {
-        extra = ` | Top items returned: ${topReturnedNames.join(' ; ')}`;
-      }
-      console.log(`      🔎 "${target.keyword}" -> ${res.status} | In-Stock: ${matchedCount} (OOS: ${oosCount}) | ≥${target.minDiscount}% Hits: ${hitCount}${extra}`);
+      console.log(`      🔎 "${target.keyword}" -> ${res.status} | In-Stock: ${matchedCount} (OOS: ${oosCount}) | ≥${target.minDiscount}% Hits: ${hitCount}${bestSample ? ` | Best: ${bestSample}` : ''}`);
     }
   }
 
@@ -275,73 +298,136 @@ async function scanInstamart(browser, cleanUA) {
 }
 
 // ==========================================
-// 4. PLATFORM 2: BLINKIT (X-Ray Check)
+// 4. PLATFORM 2: BLINKIT (Auto-Activates with INDIA_PROXY_URL)
 // ==========================================
 async function scanBlinkit(browser, cleanUA) {
-  console.log("\n🟡 === PLATFORM 2: BLINKIT (X-Ray Check) ===");
-  const context = await createStealthContext(browser, cleanUA);
-  const page = await context.newPage();
-
-  try {
-    const resp = await page.goto('https://blinkit.com/', { waitUntil: 'domcontentloaded', timeout: 20000 });
-    await page.waitForTimeout(3000);
-    console.log(`   🧭 Blinkit HTTP: ${resp?.status()} | Title: "${await page.title()}" | URL: ${page.url()}`);
-  } catch (e) {
-    console.log(`   ⚠️ Blinkit load failed: ${e.message}`);
+  console.log("\n🟡 === PLATFORM 2: BLINKIT (Aya Nagar) ===");
+  if (!INDIA_PROXY_URL) {
+    console.log("   ⏭️ Skipped on US runner (requires INDIA_PROXY_URL secret or local Indian IP).");
+    return [];
   }
 
-  await context.close();
-  return [];
-}
-
-// ==========================================
-// 5. PLATFORM 3: ZEPTO (Aya Nagar + X-Ray)
-// ==========================================
-async function scanZepto(browser, cleanUA) {
-  console.log("\n🟣 === PLATFORM 3: ZEPTO (Aya Nagar) ===");
   const deals = [];
-  const context = await createStealthContext(browser, cleanUA);
+  const context = await createStealthContext(browser, cleanUA, true);
+  await context.addCookies([
+    { name: 'gr_1_locality', value: 'New%20Delhi', domain: '.blinkit.com', path: '/' },
+    { name: 'gr_1_lat', value: String(AYA_NAGAR_GPS.lat), domain: '.blinkit.com', path: '/' },
+    { name: 'gr_1_lon', value: String(AYA_NAGAR_GPS.lon), domain: '.blinkit.com', path: '/' },
+  ]);
+
   const page = await context.newPage();
-
   try {
-    const resp = await page.goto('https://www.zepto.com/', { waitUntil: 'domcontentloaded', timeout: 25000 });
+    await page.goto('https://blinkit.com/', { waitUntil: 'domcontentloaded', timeout: 30000 });
     await page.waitForTimeout(4000);
-    console.log(`   🧭 Zepto Home HTTP: ${resp?.status()} | Title: "${await page.title()}" | URL: ${page.url()}`);
-
-    // Try setting Aya Nagar location if Zepto shows a location box
-    const locTrigger = page.locator('button:has-text("Select Location"), button:has-text("Use Current Location"), button:has-text("Detect")').first();
-    if (await locTrigger.isVisible({ timeout: 2000 }).catch(() => false)) {
-      await locTrigger.click().catch(() => {});
-      await page.waitForTimeout(2000);
-      const locInput = page.locator('input[placeholder*="address" i], input[placeholder*="location" i], input[placeholder*="area" i]').first();
-      if (await locInput.isVisible({ timeout: 2000 }).catch(() => false)) {
-        await locInput.fill('Aya Nagar, New Delhi');
-        await page.waitForTimeout(2500);
-        const firstSuggestion = page.locator('div[role="button"]:has-text("Aya Nagar"), li:has-text("Aya Nagar"), button:has-text("Aya Nagar")').first();
-        if (await firstSuggestion.isVisible({ timeout: 2000 }).catch(() => false)) {
-          await firstSuggestion.click().catch(() => {});
-          await page.waitForTimeout(3000);
-          console.log("   📍 Selected Aya Nagar in Zepto location modal.");
-        }
-      }
-    }
-  } catch (e) {
-    console.log(`   ⚠️ Zepto home error: ${e.message}`);
-  }
+  } catch {}
 
   for (const target of TARGETS) {
     const capturedPayloads = [];
-    const apiStatuses = [];
+    const onResponse = async (res) => {
+      if (res.url().includes('/v1/layout/search') && res.status() === 200) {
+        try { capturedPayloads.push(await res.json()); } catch {}
+      }
+    };
+    page.on('response', onResponse);
 
+    try {
+      await page.goto(`https://blinkit.com/s/?q=${encodeURIComponent(target.keyword)}`, {
+        waitUntil: 'domcontentloaded',
+        timeout: 25000,
+      });
+      await page.waitForTimeout(4500);
+    } catch {}
+    page.off('response', onResponse);
+
+    let matchedCount = 0;
+    let hitCount = 0;
+    let bestSample = '';
+    const seenLocal = new Set();
+
+    const huntBlinkit = (node) => {
+      if (!node || typeof node !== 'object') return;
+      if (node.cart_item && typeof node.cart_item === 'object') {
+        const c = node.cart_item;
+        const name = `${c.product_name || ''} (${c.unit || ''})`.replace(/\(\s*\)/g, '').trim();
+        const mrp = extractNum(c.mrp);
+        const sell = extractNum(c.price);
+        const inStock = c.inventory === undefined || Number(c.inventory) > 0;
+        if (name && inStock && matchesKeyword(name, target.keyword) && mrp > 0 && sell > 0 && !seenLocal.has(name)) {
+          seenLocal.add(name);
+          matchedCount++;
+          const disc = Math.round(((mrp - sell) / mrp) * 1000) / 10;
+          if (!bestSample) bestSample = `${name} ₹${sell}/${mrp} (${disc}%)`;
+          if (sell < mrp && disc >= target.minDiscount) {
+            hitCount++;
+            deals.push({
+              name,
+              aisle: target.keyword,
+              minDiscount: target.minDiscount,
+              city: AYA_NAGAR_GPS.name,
+              platform: 'Blinkit',
+              mrp: Math.round(mrp),
+              sell: Math.round(sell),
+              disc,
+              saved: Math.round(mrp - sell),
+              stock: c.inventory ?? 'Available',
+              image: c.image_url || '',
+              url: `https://blinkit.com/s/?q=${encodeURIComponent(name.split('(')[0].trim())}`,
+              updatedAt: new Date().toISOString(),
+            });
+          }
+        }
+      }
+      for (const k of Object.keys(node)) huntBlinkit(node[k]);
+    };
+
+    for (const p of capturedPayloads) huntBlinkit(p);
+    console.log(`   🔎 "${target.keyword}" -> Payloads: ${capturedPayloads.length} | Matched: ${matchedCount} | ≥${target.minDiscount}% Hits: ${hitCount}${bestSample ? ` | e.g. ${bestSample}` : ''}`);
+  }
+
+  await context.close();
+  return deals;
+}
+
+// ==========================================
+// 5. PLATFORM 3: ZEPTO (Auto-Activates with INDIA_PROXY_URL)
+// ==========================================
+async function scanZepto(browser, cleanUA) {
+  console.log("\n🟣 === PLATFORM 3: ZEPTO (Aya Nagar) ===");
+  if (!INDIA_PROXY_URL) {
+    console.log("   ⏭️ Skipped on US runner (requires INDIA_PROXY_URL secret or local Indian IP).");
+    return [];
+  }
+
+  const deals = [];
+  const context = await createStealthContext(browser, cleanUA, true);
+  const page = await context.newPage();
+
+  try {
+    await page.goto('https://www.zepto.com/', { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.waitForTimeout(4000);
+    const locTrigger = page.locator('button:has-text("Select Location"), button:has-text("Use Current Location"), button:has-text("Detect")').first();
+    if (await locTrigger.isVisible({ timeout: 2500 }).catch(() => false)) {
+      await locTrigger.click().catch(() => {});
+      await page.waitForTimeout(2000);
+      const locInput = page.locator('input[placeholder*="address" i], input[placeholder*="location" i], input[placeholder*="area" i]').first();
+      if (await locInput.isVisible({ timeout: 2500 }).catch(() => false)) {
+        await locInput.fill('Aya Nagar, New Delhi');
+        await page.waitForTimeout(2500);
+        const firstOption = page.locator('div[role="button"]:has-text("Aya Nagar"), li:has-text("Aya Nagar"), button:has-text("Aya Nagar")').first();
+        if (await firstOption.isVisible({ timeout: 2500 }).catch(() => false)) {
+          await firstOption.click().catch(() => {});
+          await page.waitForTimeout(3000);
+        }
+      }
+    }
+  } catch {}
+
+  for (const target of TARGETS) {
+    const capturedPayloads = [];
     const onResponse = async (res) => {
       const u = res.url();
-      if (u.includes('search') && (u.includes('zepto.com') || u.includes('zeptonow.com'))) {
-        apiStatuses.push(`${res.status()} ${u.split('?')[0].split('/').slice(-2).join('/')}`);
-        if (res.status() === 200) {
-          try {
-            capturedPayloads.push(await res.json());
-          } catch {}
-        }
+      if ((u.includes('search-federator-service') || u.includes('/api/v1/search')) && res.status() === 200) {
+        try { capturedPayloads.push(await res.json()); } catch {}
       }
     };
     page.on('response', onResponse);
@@ -406,8 +492,8 @@ async function scanZepto(browser, cleanUA) {
       for (const k of Object.keys(node)) huntZepto(node[k]);
     };
 
-    for (const payload of capturedPayloads) huntZepto(payload);
-    console.log(`   🔎 "${target.keyword}" -> API hits: [${apiStatuses.join(', ') || 'NONE'}] | Matched: ${matchedCount} | ≥${target.minDiscount}% Hits: ${hitCount}${bestSample ? ` | e.g. ${bestSample}` : ''}`);
+    for (const p of capturedPayloads) huntZepto(p);
+    console.log(`   🔎 "${target.keyword}" -> Payloads: ${capturedPayloads.length} | Matched: ${matchedCount} | ≥${target.minDiscount}% Hits: ${hitCount}${bestSample ? ` | e.g. ${bestSample}` : ''}`);
   }
 
   await context.close();
@@ -465,13 +551,13 @@ async function run() {
   for (const deal of finalDeals) {
     const memKey = `${deal.platform}__${deal.city}__${deal.name}`;
     if (!seenMemory[memKey] || deal.sell < seenMemory[memKey]) {
-      console.log(`   📣 Sending NEW Telegram alert: ${deal.city} | ${deal.name} ₹${deal.sell}/${deal.mrp} (${deal.disc}%)`);
+      console.log(`   📣 Sending NEW Telegram alert: ${deal.platform} | ${deal.city} | ${deal.name} ₹${deal.sell}/${deal.mrp} (${deal.disc}%)`);
       await sendTelegramAlert(deal);
       seenMemory[memKey] = deal.sell;
       alertsSent++;
       await new Promise((r) => setTimeout(r, 600));
     } else {
-      console.log(`   🔇 Skipped duplicate (already alerted at ₹${seenMemory[memKey]}): ${deal.city} | ${deal.name} ₹${deal.sell}`);
+      console.log(`   🔇 Skipped duplicate (already alerted at ₹${seenMemory[memKey]}): ${deal.platform} | ${deal.city} | ${deal.name} ₹${deal.sell}`);
     }
   }
 
