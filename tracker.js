@@ -7,10 +7,10 @@ import fs from 'fs';
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
 
-// Optional: Add INDIA_PROXY_URL in GitHub Secrets (format: http://user:pass@host:port)
-// When present, Blinkit & Zepto automatically activate using your Indian IP!
+// Optional: Add INDIA_PROXY_URL in GitHub Secrets later to activate Blinkit & Zepto
 const INDIA_PROXY_URL = process.env.INDIA_PROXY_URL || '';
 
+// Set your keywords and custom minimum discount % here:
 const TARGETS = [
   { keyword: "High Protein Paneer", minDiscount: 50 },
   { keyword: "Greek Yogurt", minDiscount: 50 },
@@ -23,7 +23,7 @@ const AYA_NAGAR_GPS = {
 };
 
 const INSTAMART_STORES = [
-  // Only scans between 12:00 AM (0) and 6:00 AM (6) IST!
+  // Runs ONLY between 12:00 AM (0) and 6:00 AM (6) IST
   { name: "Aya Nagar", storeId: "1404592", secondaryStoreId: "1404592", onlyHoursIST: [0, 6] },
   { name: "Nawada", storeId: "1405027", secondaryStoreId: "1405027" },
   { name: "Gurgaon (S1)", storeId: "1402609", secondaryStoreId: "1395428" },
@@ -133,7 +133,6 @@ async function createStealthContext(browser, cleanUA, useProxy = false) {
     Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
   });
 
-  // Save 85%+ bandwidth on proxy runs by blocking heavy images/videos/fonts
   if (useProxy) {
     await context.route('**/*', (route) => {
       const type = route.request().resourceType();
@@ -147,16 +146,9 @@ async function createStealthContext(browser, cleanUA, useProxy = false) {
 }
 
 // ==========================================
-// 3. PLATFORM 1: SWIGGY INSTAMART (22s Safe Pace)
+// 3. PLATFORM 1: SWIGGY INSTAMART (22s Safe Pace + Store Hours)
 // ==========================================
 async function scanInstamart(browser, cleanUA) {
-  const istHour = Number(
-      new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Kolkata', hour: 'numeric', hour12: false }).format(new Date())
-    ) % 24;
-    if (store.onlyHoursIST && (istHour < store.onlyHoursIST[0] || istHour >= store.onlyHoursIST[1])) {
-      console.log(`   🌙 Skipping ${store.name} (Closed right now — IST hour: ${istHour}:00, active ${store.onlyHoursIST[0]}:00–${store.onlyHoursIST[1]}:00)`);
-      continue;
-    }
   console.log("\n🟠 === PLATFORM 1: SWIGGY INSTAMART ===");
   const deals = [];
   const context = await createStealthContext(browser, cleanUA, false);
@@ -222,6 +214,16 @@ async function scanInstamart(browser, cleanUA) {
   let isFirstRequest = true;
 
   for (const store of INSTAMART_STORES) {
+    // Check current India (IST) hour — properly INSIDE the loop!
+    const istHour = Number(
+      new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Kolkata', hour: 'numeric', hour12: false }).format(new Date())
+    ) % 24;
+
+    if (store.onlyHoursIST && (istHour < store.onlyHoursIST[0] || istHour >= store.onlyHoursIST[1])) {
+      console.log(`   🌙 Skipping ${store.name} (Closed right now — IST hour: ${istHour}:00, active ${store.onlyHoursIST[0]}:00–${store.onlyHoursIST[1]}:00)`);
+      continue;
+    }
+
     console.log(`   📍 Store: ${store.name} (#${store.storeId})`);
     for (const target of TARGETS) {
       if (!isFirstRequest) {
@@ -311,7 +313,7 @@ async function scanInstamart(browser, cleanUA) {
 async function scanBlinkit(browser, cleanUA) {
   console.log("\n🟡 === PLATFORM 2: BLINKIT (Aya Nagar) ===");
   if (!INDIA_PROXY_URL) {
-    console.log("   ⏭️ Skipped on US runner (requires INDIA_PROXY_URL secret or local Indian IP).");
+    console.log("   ⏭️ Skipped (₹0 mode — no INDIA_PROXY_URL configured).");
     return [];
   }
 
@@ -402,7 +404,7 @@ async function scanBlinkit(browser, cleanUA) {
 async function scanZepto(browser, cleanUA) {
   console.log("\n🟣 === PLATFORM 3: ZEPTO (Aya Nagar) ===");
   if (!INDIA_PROXY_URL) {
-    console.log("   ⏭️ Skipped on US runner (requires INDIA_PROXY_URL secret or local Indian IP).");
+    console.log("   ⏭️ Skipped (₹0 mode — no INDIA_PROXY_URL configured).");
     return [];
   }
 
