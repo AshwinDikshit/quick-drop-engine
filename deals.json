@@ -1,27 +1,12 @@
 {
-  "lastUpdated": "2026-12-07T19:49:11.448Z",
-  "count": 10,
+  "lastUpdated": "2026-12-07T20:14:41.476Z",
+  "count": 6,
   "deals": [
     {
-      "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Aya Nagar",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 125,
-      "disc": 50,
-      "saved": 125,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-07T19:38:03.700Z"
-    },
-    {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
       "aisle": "Peanut Butter",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 550,
       "sell": 275,
@@ -30,13 +15,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-07T19:42:03.235Z"
+      "updatedAt": "2026-12-07T20:11:06.857Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
       "aisle": "Peanut Butter",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 450,
       "sell": 225,
@@ -45,13 +30,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-07T19:42:03.235Z"
+      "updatedAt": "2026-12-07T20:11:06.857Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
       "aisle": "Peanut Butter",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 250,
       "sell": 125,
@@ -60,13 +45,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-07T19:42:03.236Z"
+      "updatedAt": "2026-12-07T20:11:06.857Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
       "aisle": "Peanut Butter",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 250,
       "sell": 125,
@@ -75,82 +60,37 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-07T19:42:03.236Z"
+      "updatedAt": "2026-12-07T20:11:06.858Z"
     },
     {
-      "name": "Disano Peanut Butter Creamy (924 g)",
-      "aisle": "Peanut Butter",
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
+      "aisle": "High Protein Paneer",
       "minDiscount": 45,
       "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 450,
-      "sell": 225,
-      "disc": 50,
-      "saved": 225,
+      "mrp": 168,
+      "sell": 92,
+      "disc": 45.2,
+      "saved": 76,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-07T19:42:03.236Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-07T20:05:10.945Z"
     },
     {
-      "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
-      "aisle": "Peanut Butter",
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
+      "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Gurgaon (S2)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 550,
-      "sell": 275,
-      "disc": 50,
-      "saved": 275,
+      "mrp": 336,
+      "sell": 184,
+      "disc": 45.2,
+      "saved": 152,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-07T19:49:11.411Z"
-    },
-    {
-      "name": "Disano Peanut Butter Crunchy (924 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 450,
-      "sell": 225,
-      "disc": 50,
-      "saved": 225,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-07T19:49:11.411Z"
-    },
-    {
-      "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 125,
-      "disc": 50,
-      "saved": 125,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-07T19:49:11.412Z"
-    },
-    {
-      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 125,
-      "disc": 50,
-      "saved": 125,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-07T19:49:11.412Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-07T20:05:10.945Z"
     }
   ]
 }
