@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2026-12-07T07:41:07.436Z",
-  "count": 23,
+  "lastUpdated": "2026-12-07T07:55:25.300Z",
+  "count": 21,
   "deals": [
+    {
+      "name": "NOICE Blueberry Burst Fudge Whey Protein Bar (10g Protein, 139 Calories) (40 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 99,
+      "sell": 16,
+      "disc": 83.8,
+      "saved": 83,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=NOICE%20Blueberry%20Burst%20Fudge%20Whey%20Protein%20Bar",
+      "updatedAt": "2026-12-07T07:54:13.973Z"
+    },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
       "aisle": "Peanut Butter",
@@ -15,37 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-07T07:41:07.389Z"
-    },
-    {
-      "name": "The Whole Truth All-in-one Protein Bar (Pack of 6) (312 g)",
-      "aisle": "Protein Bar",
-      "minDiscount": 45,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 825,
-      "sell": 405,
-      "disc": 50.9,
-      "saved": 420,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=The%20Whole%20Truth%20All-in-one%20Protein%20Bar",
-      "updatedAt": "2026-12-07T07:33:10.997Z"
-    },
-    {
-      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 6649,
-      "sell": 3277,
-      "disc": 50.7,
-      "saved": 3372,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
-      "updatedAt": "2026-12-07T07:37:09.646Z"
+      "updatedAt": "2026-12-07T07:55:25.255Z"
     },
     {
       "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
@@ -60,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
-      "updatedAt": "2026-12-07T07:40:19.167Z"
+      "updatedAt": "2026-12-07T07:55:02.389Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -75,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-07T07:34:22.177Z"
+      "updatedAt": "2026-12-07T07:49:04.727Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -90,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-07T07:34:22.177Z"
+      "updatedAt": "2026-12-07T07:49:04.727Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -105,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-07T07:34:22.178Z"
+      "updatedAt": "2026-12-07T07:49:04.727Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -120,7 +105,67 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-07T07:34:22.178Z"
+      "updatedAt": "2026-12-07T07:49:04.727Z"
+    },
+    {
+      "name": "Disano Peanut Butter Crunchy (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 450,
+      "sell": 225,
+      "disc": 50,
+      "saved": 225,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
+      "updatedAt": "2026-12-07T07:52:14.352Z"
+    },
+    {
+      "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 250,
+      "sell": 125,
+      "disc": 50,
+      "saved": 125,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
+      "updatedAt": "2026-12-07T07:52:14.352Z"
+    },
+    {
+      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 250,
+      "sell": 125,
+      "disc": 50,
+      "saved": 125,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
+      "updatedAt": "2026-12-07T07:52:14.353Z"
+    },
+    {
+      "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 550,
+      "sell": 275,
+      "disc": 50,
+      "saved": 275,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
+      "updatedAt": "2026-12-07T07:52:14.353Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -135,7 +180,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-07T07:41:07.389Z"
+      "updatedAt": "2026-12-07T07:55:25.255Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -150,7 +195,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-07T07:41:07.389Z"
+      "updatedAt": "2026-12-07T07:55:25.255Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
@@ -165,7 +210,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-07T07:31:34.401Z"
+      "updatedAt": "2026-12-07T07:46:17.508Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
@@ -180,37 +225,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-07T07:31:34.401Z"
-    },
-    {
-      "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 336,
-      "sell": 184,
-      "disc": 45.2,
-      "saved": 152,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-07T07:35:10.483Z"
-    },
-    {
-      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 168,
-      "sell": 92,
-      "disc": 45.2,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-07T07:35:10.483Z"
+      "updatedAt": "2026-12-07T07:46:17.508Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
@@ -225,7 +240,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-07T07:38:20.319Z"
+      "updatedAt": "2026-12-07T07:53:02.788Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
@@ -240,22 +255,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-07T07:38:20.319Z"
-    },
-    {
-      "name": "Epigamia High Protein Paneer 200g (200 g x 2)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 500,
-      "sell": 275,
-      "disc": 45,
-      "saved": 225,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer%20200g",
-      "updatedAt": "2026-12-07T07:35:10.483Z"
+      "updatedAt": "2026-12-07T07:53:02.788Z"
     },
     {
       "name": "Epigamia High Protein Paneer 200g (200 g x 2)",
@@ -270,22 +270,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer%20200g",
-      "updatedAt": "2026-12-07T07:38:20.319Z"
-    },
-    {
-      "name": "Avvatar Whey Protein Chocolate Hazelnut 1 KG (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 7899,
-      "sell": 4558,
-      "disc": 42.3,
-      "saved": 3341,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Whey%20Protein%20Chocolate%20Hazelnut%201%20KG",
-      "updatedAt": "2026-12-07T07:37:09.646Z"
+      "updatedAt": "2026-12-07T07:53:02.788Z"
     },
     {
       "name": "Avvatar Whey Protein Chocolate Hazelnut 1 KG (1 kg)",
@@ -300,7 +285,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Whey%20Protein%20Chocolate%20Hazelnut%201%20KG",
-      "updatedAt": "2026-12-07T07:40:19.167Z"
+      "updatedAt": "2026-12-07T07:55:02.389Z"
     },
     {
       "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
@@ -315,22 +300,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-07T07:33:33.857Z"
-    },
-    {
-      "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 2600,
-      "sell": 1518,
-      "disc": 41.6,
-      "saved": 1082,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-07T07:37:09.646Z"
+      "updatedAt": "2026-12-07T07:48:16.316Z"
     },
     {
       "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
@@ -345,7 +315,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-07T07:40:19.167Z"
+      "updatedAt": "2026-12-07T07:55:02.389Z"
     }
   ]
 }
