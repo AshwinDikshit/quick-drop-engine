@@ -1,51 +1,21 @@
 {
-  "lastUpdated": "2026-12-08T07:55:44.998Z",
-  "count": 9,
+  "lastUpdated": "2026-12-08T08:11:46.574Z",
+  "count": 6,
   "deals": [
     {
-      "name": "Disano Peanut Butter Crunchy (924 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Nawada",
+      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
-      "mrp": 450,
-      "sell": 225,
-      "disc": 50,
-      "saved": 225,
+      "mrp": 6649,
+      "sell": 3277,
+      "disc": 50.7,
+      "saved": 3372,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-08T07:48:31.136Z"
-    },
-    {
-      "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 125,
-      "disc": 50,
-      "saved": 125,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-08T07:48:31.136Z"
-    },
-    {
-      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 125,
-      "disc": 50,
-      "saved": 125,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-08T07:48:31.136Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
+      "updatedAt": "2026-12-08T08:07:22.756Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -60,22 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-08T07:52:07.434Z"
-    },
-    {
-      "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 125,
-      "disc": 50,
-      "saved": 125,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-08T07:52:07.435Z"
+      "updatedAt": "2026-12-08T08:08:11.196Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -90,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-08T07:52:07.435Z"
+      "updatedAt": "2026-12-08T08:08:11.197Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
@@ -105,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-08T07:46:08.933Z"
+      "updatedAt": "2026-12-08T08:02:12.218Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
@@ -120,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-08T07:46:08.933Z"
+      "updatedAt": "2026-12-08T08:02:12.219Z"
     },
     {
       "name": "Epigamia High Protein Paneer 200g (200 g x 2)",
@@ -135,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer%20200g",
-      "updatedAt": "2026-12-08T07:46:08.933Z"
+      "updatedAt": "2026-12-08T08:02:12.219Z"
     }
   ]
 }
