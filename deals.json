@@ -1,8 +1,23 @@
 {
-  "lastUpdated": "2026-12-09T11:25:51.868Z",
-  "count": 23,
+  "lastUpdated": "2026-12-09T11:41:05.724Z",
+  "count": 19,
   "deals": [
     {
+      "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 120,
+      "sell": 49,
+      "disc": 59.2,
+      "saved": 71,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
+      "updatedAt": "2026-12-09T11:33:01.848Z"
+    },
+    {
       "name": "GNC Protein Wafer Bar- 40g | Chocolate | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
       "aisle": "Protein Bar",
       "minDiscount": 45,
@@ -15,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Chocolate%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-09T11:21:02.758Z"
+      "updatedAt": "2026-12-09T11:36:14.772Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -30,52 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-09T11:21:02.758Z"
-    },
-    {
-      "name": "GNC Protein Wafer Bar- 40g | Chocolate | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
-      "aisle": "Protein Bar",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 120,
-      "sell": 49,
-      "disc": 59.2,
-      "saved": 71,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Chocolate%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-09T11:24:15.569Z"
-    },
-    {
-      "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
-      "aisle": "Protein Bar",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 120,
-      "sell": 49,
-      "disc": 59.2,
-      "saved": 71,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-09T11:24:15.569Z"
-    },
-    {
-      "name": "GNC Protein Wafer Bar Peanut Butter | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
-      "aisle": "Protein Bar",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 120,
-      "sell": 49,
-      "disc": 59.2,
-      "saved": 71,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar%20Peanut%20Butter%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-09T11:24:15.569Z"
+      "updatedAt": "2026-12-09T11:36:14.772Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -90,13 +60,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-09T11:19:02.627Z"
+      "updatedAt": "2026-12-09T11:34:13.315Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
       "aisle": "Peanut Butter",
       "minDiscount": 45,
-      "city": "Gurgaon (S1)",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
       "mrp": 450,
       "sell": 220,
@@ -105,7 +75,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-09T11:22:14.698Z"
+      "updatedAt": "2026-12-09T11:41:03.369Z"
+    },
+    {
+      "name": "Avolt Mint Chocolate Chip 15g Protein Wafer Bar (50 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 100,
+      "sell": 49,
+      "disc": 51,
+      "saved": 51,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Avolt%20Mint%20Chocolate%20Chip%2015g%20Protein%20Wafer%20Bar",
+      "updatedAt": "2026-12-09T11:33:01.849Z"
     },
     {
       "name": "Avolt Mint Chocolate Chip 15g Protein Wafer Bar (50 g)",
@@ -120,28 +105,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Avolt%20Mint%20Chocolate%20Chip%2015g%20Protein%20Wafer%20Bar",
-      "updatedAt": "2026-12-09T11:21:02.758Z"
-    },
-    {
-      "name": "Avolt Mint Chocolate Chip 15g Protein Wafer Bar (50 g)",
-      "aisle": "Protein Bar",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 100,
-      "sell": 49,
-      "disc": 51,
-      "saved": 51,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Avolt%20Mint%20Chocolate%20Chip%2015g%20Protein%20Wafer%20Bar",
-      "updatedAt": "2026-12-09T11:24:15.569Z"
+      "updatedAt": "2026-12-09T11:36:14.772Z"
     },
     {
       "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
       "aisle": "Whey Protein",
       "minDiscount": 40,
-      "city": "Gurgaon (S2)",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 6649,
       "sell": 3277,
@@ -150,22 +120,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
-      "updatedAt": "2026-12-09T11:25:04.040Z"
-    },
-    {
-      "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 2600,
-      "sell": 1300,
-      "disc": 50,
-      "saved": 1300,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-09T11:18:13.623Z"
+      "updatedAt": "2026-12-09T11:37:03.563Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -180,44 +135,59 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-09T11:19:02.628Z"
+      "updatedAt": "2026-12-09T11:34:13.315Z"
+    },
+    {
+      "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 2600,
+      "sell": 1300,
+      "disc": 50,
+      "saved": 1300,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
+      "updatedAt": "2026-12-09T11:37:03.563Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
       "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 250,
+      "sell": 125,
+      "disc": 50,
+      "saved": 125,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
+      "updatedAt": "2026-12-09T11:41:03.369Z"
+    },
+    {
+      "name": "Disano Peanut Butter Creamy (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 450,
+      "sell": 225,
+      "disc": 50,
+      "saved": 225,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
+      "updatedAt": "2026-12-09T11:41:03.369Z"
+    },
+    {
+      "name": "Epigamia High Protein Paneer 200g (200 g x 2)",
+      "aisle": "High Protein Paneer",
       "minDiscount": 45,
       "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 125,
-      "disc": 50,
-      "saved": 125,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-09T11:22:14.699Z"
-    },
-    {
-      "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 2600,
-      "sell": 1300,
-      "disc": 50,
-      "saved": 1300,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-09T11:25:04.040Z"
-    },
-    {
-      "name": "Epigamia High Protein Paneer 200g (200 g x 2)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
       "mrp": 500,
       "sell": 253,
       "disc": 49.4,
@@ -225,43 +195,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer%20200g",
-      "updatedAt": "2026-12-09T11:16:12.421Z"
-    },
-    {
-      "name": "Epigamia High Protein Paneer 200g (200 g x 2)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 500,
-      "sell": 253,
-      "disc": 49.4,
-      "saved": 247,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer%20200g",
-      "updatedAt": "2026-12-09T11:23:04.095Z"
-    },
-    {
-      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 168,
-      "sell": 92,
-      "disc": 45.2,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-09T11:16:12.421Z"
+      "updatedAt": "2026-12-09T11:35:02.822Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
       "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 336,
       "sell": 184,
@@ -270,28 +210,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-09T11:16:12.421Z"
-    },
-    {
-      "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 336,
-      "sell": 184,
-      "disc": 45.2,
-      "saved": 152,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-09T11:23:04.095Z"
+      "updatedAt": "2026-12-09T11:35:02.822Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
       "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Gurgaon (S2)",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 168,
       "sell": 92,
@@ -300,28 +225,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-09T11:23:04.095Z"
-    },
-    {
-      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Coffee (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 3999,
-      "sell": 2399,
-      "disc": 40,
-      "saved": 1600,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Coffee",
-      "updatedAt": "2026-12-09T11:18:13.624Z"
+      "updatedAt": "2026-12-09T11:35:02.822Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate (Cacao) (1 kg)",
       "aisle": "Whey Protein",
       "minDiscount": 40,
-      "city": "Gurgaon (S2)",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 3999,
       "sell": 2399,
@@ -330,13 +240,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate",
-      "updatedAt": "2026-12-09T11:25:04.040Z"
+      "updatedAt": "2026-12-09T11:37:03.563Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Coffee (1 kg)",
       "aisle": "Whey Protein",
       "minDiscount": 40,
-      "city": "Gurgaon (S2)",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 4299,
       "sell": 2579,
@@ -345,7 +255,37 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Coffee",
-      "updatedAt": "2026-12-09T11:25:04.040Z"
+      "updatedAt": "2026-12-09T11:37:03.563Z"
+    },
+    {
+      "name": "Epigamia Greek Yogurt - Raspberry (85 g x 2)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 120,
+      "sell": 78,
+      "disc": 35,
+      "saved": 42,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Greek%20Yogurt%20-%20Raspberry",
+      "updatedAt": "2026-12-09T11:32:12.413Z"
+    },
+    {
+      "name": "Epigamia Greek Yogurt - Raspberry (85 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 60,
+      "sell": 39,
+      "disc": 35,
+      "saved": 21,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Greek%20Yogurt%20-%20Raspberry",
+      "updatedAt": "2026-12-09T11:32:12.414Z"
     }
   ]
 }
