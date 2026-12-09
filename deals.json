@@ -1,12 +1,27 @@
 {
-  "lastUpdated": "2026-12-09T22:46:10.395Z",
-  "count": 10,
+  "lastUpdated": "2026-12-09T23:15:15.543Z",
+  "count": 11,
   "deals": [
+    {
+      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 249,
+      "sell": 96,
+      "disc": 61.4,
+      "saved": 153,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
+      "updatedAt": "2026-12-09T23:11:18.456Z"
+    },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
       "aisle": "Protein Bar",
       "minDiscount": 45,
-      "city": "Aya Nagar",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 120,
       "sell": 49,
@@ -15,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-09T22:33:24.061Z"
+      "updatedAt": "2026-12-09T23:07:21.045Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -30,29 +45,74 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-09T22:34:35.416Z"
+      "updatedAt": "2026-12-09T23:05:22.493Z"
     },
     {
-      "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Aya Nagar",
-      "platform": "Swiggy Instamart",
-      "mrp": 2600,
-      "sell": 1378,
-      "disc": 47,
-      "saved": 1222,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-09T22:34:12.374Z"
-    },
-    {
-      "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
+      "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
       "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
+      "mrp": 550,
+      "sell": 275,
+      "disc": 50,
+      "saved": 275,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
+      "updatedAt": "2026-12-09T23:15:15.507Z"
+    },
+    {
+      "name": "Disano Peanut Butter Crunchy (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 450,
+      "sell": 225,
+      "disc": 50,
+      "saved": 225,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
+      "updatedAt": "2026-12-09T23:15:15.508Z"
+    },
+    {
+      "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 250,
+      "sell": 125,
+      "disc": 50,
+      "saved": 125,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
+      "updatedAt": "2026-12-09T23:15:15.508Z"
+    },
+    {
+      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 250,
+      "sell": 125,
+      "disc": 50,
+      "saved": 125,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
+      "updatedAt": "2026-12-09T23:15:15.508Z"
+    },
+    {
+      "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
       "mrp": 2600,
       "sell": 1378,
       "disc": 47,
@@ -60,13 +120,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-09T22:45:22.564Z"
+      "updatedAt": "2026-12-09T23:11:18.456Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
       "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 336,
       "sell": 184,
@@ -75,13 +135,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-09T22:35:23.911Z"
+      "updatedAt": "2026-12-09T23:09:19.884Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
       "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 168,
       "sell": 92,
@@ -90,13 +150,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-09T22:35:23.911Z"
+      "updatedAt": "2026-12-09T23:09:19.884Z"
     },
     {
       "name": "Epigamia High Protein Paneer 200g (200 g x 2)",
       "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 500,
       "sell": 275,
@@ -105,52 +165,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer%20200g",
-      "updatedAt": "2026-12-09T22:35:23.911Z"
-    },
-    {
-      "name": "NAKPRO NUTRITION Perform Whey Protein Concentrate | Chocolate | 24g Protein | Trustified Certified (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Aya Nagar",
-      "platform": "Swiggy Instamart",
-      "mrp": 3600,
-      "sell": 2116,
-      "disc": 41.2,
-      "saved": 1484,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Perform%20Whey%20Protein%20Concentrate%20%7C%20Chocolate%20%7C%2024g%20Protein%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-09T22:34:12.374Z"
-    },
-    {
-      "name": "Epigamia Greek Yogurt - Raspberry (85 g x 2)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 120,
-      "sell": 78,
-      "disc": 35,
-      "saved": 42,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Greek%20Yogurt%20-%20Raspberry",
-      "updatedAt": "2026-12-09T22:36:12.305Z"
-    },
-    {
-      "name": "Epigamia Greek Yogurt - Raspberry (85 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 60,
-      "sell": 39,
-      "disc": 35,
-      "saved": 21,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Greek%20Yogurt%20-%20Raspberry",
-      "updatedAt": "2026-12-09T22:36:12.305Z"
+      "updatedAt": "2026-12-09T23:09:19.884Z"
     }
   ]
 }
