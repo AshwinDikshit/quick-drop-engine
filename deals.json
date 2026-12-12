@@ -1,22 +1,7 @@
 {
-  "lastUpdated": "2026-12-12T09:11:20.030Z",
-  "count": 19,
+  "lastUpdated": "2026-12-12T09:25:42.676Z",
+  "count": 17,
   "deals": [
-    {
-      "name": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives) (250 g x 2)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 360,
-      "sell": 86,
-      "disc": 76.1,
-      "saved": 274,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=NOICE%20Chocolate%20Peanut%20Butter%20%7C%2022%25%20Protein",
-      "updatedAt": "2026-12-12T09:08:10.515Z"
-    },
     {
       "name": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives) (250 g)",
       "aisle": "Peanut Butter",
@@ -30,7 +15,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=NOICE%20Chocolate%20Peanut%20Butter%20%7C%2022%25%20Protein",
-      "updatedAt": "2026-12-12T09:08:10.515Z"
+      "updatedAt": "2026-12-12T09:22:07.496Z"
+    },
+    {
+      "name": "NOICE Chocolate Peanut Butter | 22% Protein (Date Sweetened & No Preservatives) (250 g x 2)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 360,
+      "sell": 86,
+      "disc": 76.1,
+      "saved": 274,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=NOICE%20Chocolate%20Peanut%20Butter%20%7C%2022%25%20Protein",
+      "updatedAt": "2026-12-12T09:22:07.496Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -45,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-12T09:04:13.173Z"
+      "updatedAt": "2026-12-12T09:18:09.557Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -60,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-12T09:10:09.097Z"
+      "updatedAt": "2026-12-12T09:24:06.566Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Chocolate | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -75,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Chocolate%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-12T09:10:09.097Z"
+      "updatedAt": "2026-12-12T09:24:06.566Z"
     },
     {
       "name": "GNC Protein Wafer Bar Peanut Butter | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -90,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar%20Peanut%20Butter%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-12T09:10:09.097Z"
+      "updatedAt": "2026-12-12T09:24:06.566Z"
     },
     {
       "name": "Yoga Bar Protein Wafer Cookies and Cream, 10g protein, 0% Maida (40 g)",
@@ -105,7 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Yoga%20Bar%20Protein%20Wafer%20Cookies%20and%20Cream%2C%2010g%20protein%2C%200%25%20Maida",
-      "updatedAt": "2026-12-12T09:10:09.097Z"
+      "updatedAt": "2026-12-12T09:24:06.566Z"
     },
     {
       "name": "Yogabar Protein Wafer Dark Chocolate, 10g protein, 0% Maida (40 g)",
@@ -120,7 +120,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Yogabar%20Protein%20Wafer%20Dark%20Chocolate%2C%2010g%20protein%2C%200%25%20Maida",
-      "updatedAt": "2026-12-12T09:10:09.097Z"
+      "updatedAt": "2026-12-12T09:24:06.566Z"
     },
     {
       "name": "Yoga Bar Protein Wafer Strawberry Pop; 10g protein; 0% Maida (40 g)",
@@ -135,7 +135,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Yoga%20Bar%20Protein%20Wafer%20Strawberry%20Pop%3B%2010g%20protein%3B%200%25%20Maida",
-      "updatedAt": "2026-12-12T09:10:09.097Z"
+      "updatedAt": "2026-12-12T09:24:06.566Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -150,7 +150,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-12T09:05:01.388Z"
+      "updatedAt": "2026-12-12T09:18:32.404Z"
     },
     {
       "name": "Abbie's Peanut Butter Creamy (S) (340 g)",
@@ -165,7 +165,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Abbie's%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-12T09:05:01.389Z"
+      "updatedAt": "2026-12-12T09:18:32.404Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -180,7 +180,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-12T09:05:01.389Z"
+      "updatedAt": "2026-12-12T09:18:32.404Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -195,7 +195,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-12T09:08:10.515Z"
+      "updatedAt": "2026-12-12T09:22:07.496Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -210,37 +210,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-12T09:08:10.516Z"
-    },
-    {
-      "name": "Disano Peanut Butter Crunchy (924 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 450,
-      "sell": 225,
-      "disc": 50,
-      "saved": 225,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-12T09:11:19.982Z"
-    },
-    {
-      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 125,
-      "disc": 50,
-      "saved": 125,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-12T09:11:19.982Z"
+      "updatedAt": "2026-12-12T09:22:07.497Z"
     },
     {
       "name": "Agapi Mango Protein Greek Yogurt (100 g x 2)",
@@ -255,7 +225,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Mango%20Protein%20Greek%20Yogurt",
-      "updatedAt": "2026-12-12T09:06:12.159Z"
+      "updatedAt": "2026-12-12T09:20:08.730Z"
     },
     {
       "name": "Agapi Mango Protein Greek Yogurt (100 g)",
@@ -270,7 +240,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Mango%20Protein%20Greek%20Yogurt",
-      "updatedAt": "2026-12-12T09:06:12.159Z"
+      "updatedAt": "2026-12-12T09:20:08.730Z"
     },
     {
       "name": "Highland Farms Greek Yogurt Blueberry (200 g)",
@@ -285,7 +255,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Highland%20Farms%20Greek%20Yogurt%20Blueberry",
-      "updatedAt": "2026-12-12T09:06:12.159Z"
+      "updatedAt": "2026-12-12T09:20:08.730Z"
     }
   ]
 }
