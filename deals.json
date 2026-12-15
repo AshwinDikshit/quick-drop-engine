@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-15T03:38:17.438Z",
-  "count": 26,
+  "lastUpdated": "2026-12-15T03:51:41.028Z",
+  "count": 28,
   "deals": [
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -15,7 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-15T03:32:45.791Z"
+      "updatedAt": "2026-12-15T03:47:25.315Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -30,7 +30,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-15T03:34:42.235Z"
+      "updatedAt": "2026-12-15T03:49:21.272Z"
+    },
+    {
+      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 249,
+      "sell": 89,
+      "disc": 64.3,
+      "saved": 160,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
+      "updatedAt": "2026-12-15T03:51:17.737Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -45,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-15T03:32:22.348Z"
+      "updatedAt": "2026-12-15T03:47:02.298Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Chocolate | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -60,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Chocolate%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-15T03:37:06.137Z"
+      "updatedAt": "2026-12-15T03:50:54.315Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter , Jar (924 g)",
@@ -75,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter%20%2C%20Jar",
-      "updatedAt": "2026-12-15T03:33:09.028Z"
+      "updatedAt": "2026-12-15T03:47:48.502Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -90,7 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-15T03:33:09.028Z"
+      "updatedAt": "2026-12-15T03:47:48.502Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -105,7 +120,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-15T03:33:09.028Z"
+      "updatedAt": "2026-12-15T03:47:48.502Z"
     },
     {
       "name": "Abbie's Peanut Butter Creamy (S) (340 g)",
@@ -120,7 +135,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Abbie's%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-15T03:33:09.028Z"
+      "updatedAt": "2026-12-15T03:47:48.503Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -135,7 +150,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-15T03:33:09.028Z"
+      "updatedAt": "2026-12-15T03:47:48.503Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -150,7 +165,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-15T03:35:05.111Z"
+      "updatedAt": "2026-12-15T03:49:44.238Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -165,7 +180,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-15T03:35:05.111Z"
+      "updatedAt": "2026-12-15T03:49:44.238Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -180,7 +195,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-15T03:35:05.111Z"
+      "updatedAt": "2026-12-15T03:49:44.239Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -195,7 +210,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-15T03:38:17.414Z"
+      "updatedAt": "2026-12-15T03:51:41.003Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -210,7 +225,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-15T03:38:17.414Z"
+      "updatedAt": "2026-12-15T03:51:41.003Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -225,7 +240,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-15T03:38:17.415Z"
+      "updatedAt": "2026-12-15T03:51:41.003Z"
     },
     {
       "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
@@ -240,7 +255,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
-      "updatedAt": "2026-12-15T03:34:42.235Z"
+      "updatedAt": "2026-12-15T03:49:21.272Z"
+    },
+    {
+      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 6649,
+      "sell": 3419,
+      "disc": 48.6,
+      "saved": 3230,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
+      "updatedAt": "2026-12-15T03:51:17.737Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
@@ -255,7 +285,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-15T03:31:36.074Z"
+      "updatedAt": "2026-12-15T03:46:16.188Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
@@ -270,7 +300,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-15T03:31:36.074Z"
+      "updatedAt": "2026-12-15T03:46:16.188Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
@@ -285,7 +315,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-15T03:33:32.215Z"
+      "updatedAt": "2026-12-15T03:48:11.730Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
@@ -300,22 +330,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-15T03:33:32.215Z"
-    },
-    {
-      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 168,
-      "sell": 92,
-      "disc": 45.2,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-15T03:35:28.131Z"
+      "updatedAt": "2026-12-15T03:48:11.730Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
@@ -330,7 +345,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-15T03:35:28.131Z"
+      "updatedAt": "2026-12-15T03:50:07.765Z"
+    },
+    {
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 168,
+      "sell": 92,
+      "disc": 45.2,
+      "saved": 76,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-15T03:50:07.765Z"
     },
     {
       "name": "Agapi Strawberry Greek Yogurt (100 g x 3)",
@@ -345,7 +375,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Strawberry%20Greek%20Yogurt",
-      "updatedAt": "2026-12-15T03:33:55.455Z"
+      "updatedAt": "2026-12-15T03:48:34.957Z"
     },
     {
       "name": "Agapi Strawberry Greek Yogurt (100 g)",
@@ -360,7 +390,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Strawberry%20Greek%20Yogurt",
-      "updatedAt": "2026-12-15T03:33:55.455Z"
+      "updatedAt": "2026-12-15T03:48:34.957Z"
     },
     {
       "name": "Agapi Strawberry Greek Yogurt (100 g x 3)",
@@ -375,7 +405,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Strawberry%20Greek%20Yogurt",
-      "updatedAt": "2026-12-15T03:36:17.084Z"
+      "updatedAt": "2026-12-15T03:50:31.008Z"
     },
     {
       "name": "Agapi Strawberry Greek Yogurt (100 g)",
@@ -390,7 +420,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Strawberry%20Greek%20Yogurt",
-      "updatedAt": "2026-12-15T03:36:17.084Z"
+      "updatedAt": "2026-12-15T03:50:31.008Z"
     }
   ]
 }
