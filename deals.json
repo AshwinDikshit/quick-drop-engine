@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2026-12-16T12:11:47.358Z",
-  "count": 13,
+  "lastUpdated": "2026-12-16T12:25:52.373Z",
+  "count": 14,
   "deals": [
+    {
+      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 249,
+      "sell": 89,
+      "disc": 64.3,
+      "saved": 160,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
+      "updatedAt": "2026-12-16T12:25:04.396Z"
+    },
     {
       "name": "Epigamia Turbo 15 g Protein Yogurt, Greek Yogurt Strawberry (140 g x 2)",
       "aisle": "Greek Yogurt",
@@ -15,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Turbo%2015%20g%20Protein%20Yogurt%2C%20Greek%20Yogurt%20Strawberry",
-      "updatedAt": "2026-12-16T12:03:03.619Z"
+      "updatedAt": "2026-12-16T12:17:03.523Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -30,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-16T12:05:02.625Z"
+      "updatedAt": "2026-12-16T12:19:04.153Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -45,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-16T12:08:12.448Z"
+      "updatedAt": "2026-12-16T12:22:15.836Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -60,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-16T12:05:02.625Z"
+      "updatedAt": "2026-12-16T12:19:04.153Z"
     },
     {
       "name": "Epigamia Turbo 15 g Protein Yogurt, Greek Yogurt Strawberry (140 g)",
@@ -75,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Turbo%2015%20g%20Protein%20Yogurt%2C%20Greek%20Yogurt%20Strawberry",
-      "updatedAt": "2026-12-16T12:03:03.619Z"
+      "updatedAt": "2026-12-16T12:17:03.523Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter , Jar (924 g)",
@@ -90,7 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter%20%2C%20Jar",
-      "updatedAt": "2026-12-16T12:05:02.624Z"
+      "updatedAt": "2026-12-16T12:19:04.153Z"
     },
     {
       "name": "Abbie's Peanut Butter Creamy (S) (340 g)",
@@ -105,7 +120,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Abbie's%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-16T12:05:02.624Z"
+      "updatedAt": "2026-12-16T12:19:04.153Z"
     },
     {
       "name": "Disano Peanut Butter Creamy (924 g)",
@@ -120,7 +135,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-16T12:05:02.625Z"
+      "updatedAt": "2026-12-16T12:19:04.153Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -135,7 +150,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-16T12:08:12.448Z"
+      "updatedAt": "2026-12-16T12:22:15.836Z"
     },
     {
       "name": "Epigamia High Protein Paneer (200 g x 2)",
@@ -150,7 +165,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer",
-      "updatedAt": "2026-12-16T12:05:50.805Z"
+      "updatedAt": "2026-12-16T12:19:27.131Z"
+    },
+    {
+      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 6649,
+      "sell": 3419,
+      "disc": 48.6,
+      "saved": 3230,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
+      "updatedAt": "2026-12-16T12:25:04.397Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
@@ -165,7 +195,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-16T12:05:50.805Z"
+      "updatedAt": "2026-12-16T12:19:27.131Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
@@ -180,22 +210,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-16T12:05:50.805Z"
-    },
-    {
-      "name": "OLIMP Whey Protein Complex 100% (Dubai Style Chocolate Flavour) (700 g)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 4799,
-      "sell": 2879,
-      "disc": 40,
-      "saved": 1920,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=OLIMP%20Whey%20Protein%20Complex%20100%25",
-      "updatedAt": "2026-12-16T12:04:14.371Z"
+      "updatedAt": "2026-12-16T12:19:27.131Z"
     }
   ]
 }
