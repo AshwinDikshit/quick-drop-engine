@@ -1,5 +1,21 @@
 {
-  "lastUpdated": "2026-12-17T04:57:46.291Z",
-  "count": 0,
-  "deals": []
+  "lastUpdated": "2026-12-17T05:13:21.965Z",
+  "count": 1,
+  "deals": [
+    {
+      "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 550,
+      "sell": 275,
+      "disc": 50,
+      "saved": 275,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
+      "updatedAt": "2026-12-17T05:13:21.927Z"
+    }
+  ]
 }
