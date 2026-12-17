@@ -1,21 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T23:17:30.426Z",
-  "count": 1,
-  "deals": [
-    {
-      "name": "Heritage Greek Yogurt Plain (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 200,
-      "sell": 124,
-      "disc": 38,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T23:15:06.676Z"
-    }
-  ]
+  "lastUpdated": "2026-12-17T23:46:46.813Z",
+  "count": 0,
+  "deals": []
 }
