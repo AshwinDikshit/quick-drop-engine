@@ -1,36 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T18:27:42.141Z",
-  "count": 2,
-  "deals": [
-    {
-      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 249,
-      "sell": 96,
-      "disc": 61.4,
-      "saved": 153,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-17T18:26:54.377Z"
-    },
-    {
-      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 6649,
-      "sell": 3519,
-      "disc": 47.1,
-      "saved": 3130,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
-      "updatedAt": "2026-12-17T18:26:54.378Z"
-    }
-  ]
+  "lastUpdated": "2026-12-17T18:47:29.060Z",
+  "count": 0,
+  "deals": []
 }
