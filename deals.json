@@ -1,5 +1,21 @@
 {
-  "lastUpdated": "2026-12-17T07:43:05.186Z",
-  "count": 0,
-  "deals": []
+  "lastUpdated": "2026-12-17T07:57:44.668Z",
+  "count": 1,
+  "deals": [
+    {
+      "name": "Epigamia High Protein Paneer (200 g x 2)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 500,
+      "sell": 275,
+      "disc": 45,
+      "saved": 225,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer",
+      "updatedAt": "2026-12-17T07:50:33.009Z"
+    }
+  ]
 }
