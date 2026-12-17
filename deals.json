@@ -1,21 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T04:42:39.897Z",
-  "count": 1,
-  "deals": [
-    {
-      "name": "Heritage Greek Yogurt Plain (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 200,
-      "sell": 124,
-      "disc": 38,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T04:32:19.451Z"
-    }
-  ]
+  "lastUpdated": "2026-12-17T04:57:46.291Z",
+  "count": 0,
+  "deals": []
 }
