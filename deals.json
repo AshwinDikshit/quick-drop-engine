@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T08:12:00.873Z",
-  "count": 7,
+  "lastUpdated": "2026-12-17T08:27:02.188Z",
+  "count": 4,
   "deals": [
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -15,7 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-17T08:12:00.836Z"
+      "updatedAt": "2026-12-17T08:27:00.892Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -30,43 +30,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-17T08:12:00.836Z"
+      "updatedAt": "2026-12-17T08:27:00.892Z"
     },
     {
-      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 6649,
-      "sell": 3419,
-      "disc": 48.6,
-      "saved": 3230,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
-      "updatedAt": "2026-12-17T08:08:02.965Z"
-    },
-    {
-      "name": "Epigamia High Protein Paneer (200 g x 2)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 500,
-      "sell": 275,
-      "disc": 45,
-      "saved": 225,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer",
-      "updatedAt": "2026-12-17T08:06:04.222Z"
-    },
-    {
-      "name": "Highland Farms Greek Yogurt Blueberry (200 g)",
+      "name": "Highland Farms Greek Yogurt Classic (500 g)",
       "aisle": "Greek Yogurt",
       "minDiscount": 35,
-      "city": "Gurgaon (S2)",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 280,
       "sell": 168,
@@ -74,14 +44,14 @@
       "saved": 112,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Highland%20Farms%20Greek%20Yogurt%20Blueberry",
-      "updatedAt": "2026-12-17T08:10:01.719Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Highland%20Farms%20Greek%20Yogurt%20Classic",
+      "updatedAt": "2026-12-17T08:21:00.774Z"
     },
     {
       "name": "Heritage Greek Yogurt Plain (500 g)",
       "aisle": "Greek Yogurt",
       "minDiscount": 35,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 200,
       "sell": 124,
@@ -90,22 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T08:02:52.867Z"
-    },
-    {
-      "name": "Heritage Greek Yogurt Plain (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 200,
-      "sell": 124,
-      "disc": 38,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T08:10:01.718Z"
+      "updatedAt": "2026-12-17T08:21:00.773Z"
     }
   ]
 }
