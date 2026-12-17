@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T17:13:40.250Z",
-  "count": 5,
+  "lastUpdated": "2026-12-17T17:27:30.485Z",
+  "count": 7,
   "deals": [
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -15,37 +15,52 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-17T17:12:51.518Z"
+      "updatedAt": "2026-12-17T17:26:41.579Z"
     },
     {
-      "name": "Heritage Greek Yogurt Plain (100 g x 2)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Nawada",
+      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
-      "mrp": 100,
-      "sell": 40,
+      "mrp": 250,
+      "sell": 100,
       "disc": 60,
-      "saved": 60,
+      "saved": 150,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T17:03:08.740Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
+      "updatedAt": "2026-12-17T17:27:30.446Z"
     },
     {
-      "name": "Heritage Greek Yogurt Plain (100 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Nawada",
+      "name": "Disano Peanut Butter Creamy (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
-      "mrp": 50,
-      "sell": 20,
-      "disc": 60,
-      "saved": 30,
+      "mrp": 450,
+      "sell": 225,
+      "disc": 50,
+      "saved": 225,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T17:03:08.740Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
+      "updatedAt": "2026-12-17T17:27:30.446Z"
+    },
+    {
+      "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 550,
+      "sell": 275,
+      "disc": 50,
+      "saved": 275,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
+      "updatedAt": "2026-12-17T17:27:30.446Z"
     },
     {
       "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
@@ -60,13 +75,28 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
-      "updatedAt": "2026-12-17T17:12:51.519Z"
+      "updatedAt": "2026-12-17T17:26:41.580Z"
+    },
+    {
+      "name": "Highland Farms Greek Yogurt Blueberry (200 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 280,
+      "sell": 168,
+      "disc": 40,
+      "saved": 112,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Highland%20Farms%20Greek%20Yogurt%20Blueberry",
+      "updatedAt": "2026-12-17T17:25:30.498Z"
     },
     {
       "name": "Heritage Greek Yogurt Plain (500 g)",
       "aisle": "Greek Yogurt",
       "minDiscount": 35,
-      "city": "Nawada",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
       "mrp": 200,
       "sell": 124,
@@ -75,7 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T17:03:08.740Z"
+      "updatedAt": "2026-12-17T17:25:30.497Z"
     }
   ]
 }
