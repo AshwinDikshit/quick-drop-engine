@@ -1,52 +1,7 @@
 {
-  "lastUpdated": "2026-12-17T10:57:05.024Z",
-  "count": 14,
+  "lastUpdated": "2026-12-17T11:13:12.607Z",
+  "count": 3,
   "deals": [
-    {
-      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 249,
-      "sell": 89,
-      "disc": 64.3,
-      "saved": 160,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-17T10:56:37.941Z"
-    },
-    {
-      "name": "Heritage Greek Yogurt Plain (100 g x 2)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 100,
-      "sell": 40,
-      "disc": 60,
-      "saved": 60,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T10:47:01.517Z"
-    },
-    {
-      "name": "Heritage Greek Yogurt Plain (100 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 50,
-      "sell": 20,
-      "disc": 60,
-      "saved": 30,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T10:47:01.517Z"
-    },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
       "aisle": "Peanut Butter",
@@ -60,7 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-17T10:57:01.014Z"
+      "updatedAt": "2026-12-17T11:13:12.580Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -75,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-17T10:57:01.014Z"
+      "updatedAt": "2026-12-17T11:13:12.579Z"
     },
     {
       "name": "Disano Peanut Butter Creamy (924 g)",
@@ -90,127 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-17T10:57:01.014Z"
-    },
-    {
-      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 6649,
-      "sell": 3419,
-      "disc": 48.6,
-      "saved": 3230,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
-      "updatedAt": "2026-12-17T10:56:37.942Z"
-    },
-    {
-      "name": "Agapi Peach Protein Greek Yogurt (100 g x 2)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 120,
-      "sell": 72,
-      "disc": 40,
-      "saved": 48,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Peach%20Protein%20Greek%20Yogurt",
-      "updatedAt": "2026-12-17T10:51:01.359Z"
-    },
-    {
-      "name": "Agapi Peach Protein Greek Yogurt (100 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 60,
-      "sell": 36,
-      "disc": 40,
-      "saved": 24,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Peach%20Protein%20Greek%20Yogurt",
-      "updatedAt": "2026-12-17T10:51:01.359Z"
-    },
-    {
-      "name": "Highland Farms Greek Yogurt Classic (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 280,
-      "sell": 168,
-      "disc": 40,
-      "saved": 112,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Highland%20Farms%20Greek%20Yogurt%20Classic",
-      "updatedAt": "2026-12-17T10:51:01.359Z"
-    },
-    {
-      "name": "Highland Farms Greek Yogurt Blueberry (200 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 280,
-      "sell": 168,
-      "disc": 40,
-      "saved": 112,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Highland%20Farms%20Greek%20Yogurt%20Blueberry",
-      "updatedAt": "2026-12-17T10:55:01.124Z"
-    },
-    {
-      "name": "Heritage Greek Yogurt Plain (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 200,
-      "sell": 124,
-      "disc": 38,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T10:47:01.516Z"
-    },
-    {
-      "name": "Heritage Greek Yogurt Plain (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 200,
-      "sell": 124,
-      "disc": 38,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T10:51:01.358Z"
-    },
-    {
-      "name": "Heritage Greek Yogurt Plain (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 200,
-      "sell": 124,
-      "disc": 38,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-17T10:55:01.124Z"
+      "updatedAt": "2026-12-17T11:13:12.580Z"
     }
   ]
 }
