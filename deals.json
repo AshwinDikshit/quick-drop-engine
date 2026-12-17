@@ -1,5 +1,81 @@
 {
-  "lastUpdated": "2026-12-17T16:57:53.076Z",
-  "count": 0,
-  "deals": []
+  "lastUpdated": "2026-12-17T17:13:40.250Z",
+  "count": 5,
+  "deals": [
+    {
+      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 249,
+      "sell": 89,
+      "disc": 64.3,
+      "saved": 160,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
+      "updatedAt": "2026-12-17T17:12:51.518Z"
+    },
+    {
+      "name": "Heritage Greek Yogurt Plain (100 g x 2)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 100,
+      "sell": 40,
+      "disc": 60,
+      "saved": 60,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
+      "updatedAt": "2026-12-17T17:03:08.740Z"
+    },
+    {
+      "name": "Heritage Greek Yogurt Plain (100 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 50,
+      "sell": 20,
+      "disc": 60,
+      "saved": 30,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
+      "updatedAt": "2026-12-17T17:03:08.740Z"
+    },
+    {
+      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 6649,
+      "sell": 3419,
+      "disc": 48.6,
+      "saved": 3230,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
+      "updatedAt": "2026-12-17T17:12:51.519Z"
+    },
+    {
+      "name": "Heritage Greek Yogurt Plain (500 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 200,
+      "sell": 124,
+      "disc": 38,
+      "saved": 76,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
+      "updatedAt": "2026-12-17T17:03:08.740Z"
+    }
+  ]
 }
