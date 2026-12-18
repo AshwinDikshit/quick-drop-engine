@@ -1,36 +1,21 @@
 {
-  "lastUpdated": "2026-12-18T07:26:58.306Z",
-  "count": 7,
+  "lastUpdated": "2026-12-18T07:42:41.889Z",
+  "count": 6,
   "deals": [
     {
-      "name": "Heritage Greek Yogurt Plain (100 g x 2)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
+      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
       "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 100,
-      "sell": 40,
-      "disc": 60,
-      "saved": 60,
+      "mrp": 249,
+      "sell": 89,
+      "disc": 64.3,
+      "saved": 160,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-18T07:17:02.611Z"
-    },
-    {
-      "name": "Heritage Greek Yogurt Plain (100 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 50,
-      "sell": 20,
-      "disc": 60,
-      "saved": 30,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-18T07:17:02.611Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
+      "updatedAt": "2026-12-18T07:34:20.396Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter , Jar (924 g)",
@@ -45,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter%20%2C%20Jar",
-      "updatedAt": "2026-12-18T07:19:01.034Z"
+      "updatedAt": "2026-12-18T07:34:43.215Z"
     },
     {
       "name": "Abbie's Peanut Butter Creamy (S) (340 g)",
@@ -60,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Abbie's%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-18T07:19:01.035Z"
+      "updatedAt": "2026-12-18T07:34:43.215Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -75,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-18T07:19:01.035Z"
+      "updatedAt": "2026-12-18T07:34:43.216Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -90,22 +75,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-18T07:19:01.035Z"
+      "updatedAt": "2026-12-18T07:34:43.216Z"
     },
     {
-      "name": "Heritage Greek Yogurt Plain (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
+      "name": "Disano Peanut Butter Creamy (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
       "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 200,
-      "sell": 124,
-      "disc": 38,
-      "saved": 76,
+      "mrp": 450,
+      "sell": 225,
+      "disc": 50,
+      "saved": 225,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-18T07:17:02.610Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
+      "updatedAt": "2026-12-18T07:34:43.216Z"
     }
   ]
 }
