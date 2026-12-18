@@ -1,5 +1,66 @@
 {
-  "lastUpdated": "2026-12-18T12:13:31.311Z",
-  "count": 0,
-  "deals": []
+  "lastUpdated": "2026-12-18T12:27:34.631Z",
+  "count": 4,
+  "deals": [
+    {
+      "name": "Heritage High Protein Paneer (240 g)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 160,
+      "sell": 59,
+      "disc": 63.1,
+      "saved": 101,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20High%20Protein%20Paneer",
+      "updatedAt": "2026-12-18T12:16:50.044Z"
+    },
+    {
+      "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 120,
+      "sell": 49,
+      "disc": 59.2,
+      "saved": 71,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
+      "updatedAt": "2026-12-18T12:18:00.773Z"
+    },
+    {
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 168,
+      "sell": 92,
+      "disc": 45.2,
+      "saved": 76,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-18T12:16:50.043Z"
+    },
+    {
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 336,
+      "sell": 184,
+      "disc": 45.2,
+      "saved": 152,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-18T12:16:50.043Z"
+    }
+  ]
 }
