@@ -1,5 +1,66 @@
 {
-  "lastUpdated": "2026-12-18T13:13:43.349Z",
-  "count": 0,
-  "deals": []
+  "lastUpdated": "2026-12-18T13:27:59.036Z",
+  "count": 4,
+  "deals": [
+    {
+      "name": "Heritage High Protein Paneer (240 g)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 160,
+      "sell": 59,
+      "disc": 63.1,
+      "saved": 101,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20High%20Protein%20Paneer",
+      "updatedAt": "2026-12-18T13:24:46.882Z"
+    },
+    {
+      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 6649,
+      "sell": 3419,
+      "disc": 48.6,
+      "saved": 3230,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
+      "updatedAt": "2026-12-18T13:27:11.135Z"
+    },
+    {
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 168,
+      "sell": 92,
+      "disc": 45.2,
+      "saved": 76,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-18T13:24:46.882Z"
+    },
+    {
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 336,
+      "sell": 184,
+      "disc": 45.2,
+      "saved": 152,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-18T13:24:46.882Z"
+    }
+  ]
 }
