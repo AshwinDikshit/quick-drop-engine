@@ -1,36 +1,51 @@
 {
-  "lastUpdated": "2026-12-19T08:57:31.022Z",
-  "count": 2,
+  "lastUpdated": "2026-12-19T09:13:06.506Z",
+  "count": 3,
   "deals": [
     {
-      "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
-      "aisle": "Protein Bar",
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
+      "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
-      "mrp": 120,
-      "sell": 49,
-      "disc": 59.2,
-      "saved": 71,
+      "mrp": 168,
+      "sell": 92,
+      "disc": 45.2,
+      "saved": 76,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-19T08:47:52.704Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-19T09:05:56.295Z"
     },
     {
-      "name": "The Whole Truth Mocha Millet Protein Bar (55 g)",
-      "aisle": "Protein Bar",
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
+      "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
-      "mrp": 175,
-      "sell": 96,
-      "disc": 45.1,
-      "saved": 79,
+      "mrp": 336,
+      "sell": 184,
+      "disc": 45.2,
+      "saved": 152,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=The%20Whole%20Truth%20Mocha%20Millet%20Protein%20Bar",
-      "updatedAt": "2026-12-19T08:47:52.703Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-19T09:05:56.295Z"
+    },
+    {
+      "name": "Epigamia High Protein Paneer (200 g x 2)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 500,
+      "sell": 275,
+      "disc": 45,
+      "saved": 225,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer",
+      "updatedAt": "2026-12-19T09:05:56.295Z"
     }
   ]
 }
