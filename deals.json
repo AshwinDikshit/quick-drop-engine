@@ -1,5 +1,36 @@
 {
-  "lastUpdated": "2026-12-19T08:43:17.285Z",
-  "count": 0,
-  "deals": []
+  "lastUpdated": "2026-12-19T08:57:31.022Z",
+  "count": 2,
+  "deals": [
+    {
+      "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 120,
+      "sell": 49,
+      "disc": 59.2,
+      "saved": 71,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
+      "updatedAt": "2026-12-19T08:47:52.704Z"
+    },
+    {
+      "name": "The Whole Truth Mocha Millet Protein Bar (55 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 175,
+      "sell": 96,
+      "disc": 45.1,
+      "saved": 79,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=The%20Whole%20Truth%20Mocha%20Millet%20Protein%20Bar",
+      "updatedAt": "2026-12-19T08:47:52.703Z"
+    }
+  ]
 }
