@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T17:27:38.381Z",
-  "count": 6,
+  "lastUpdated": "2026-12-19T17:41:59.861Z",
+  "count": 10,
   "deals": [
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -9,13 +9,73 @@
       "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 249,
-      "sell": 89,
-      "disc": 64.3,
-      "saved": 160,
+      "sell": 96,
+      "disc": 61.4,
+      "saved": 153,
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-19T17:19:36.140Z"
+      "updatedAt": "2026-12-19T17:34:01.656Z"
+    },
+    {
+      "name": "Abbie's Peanut Butter Creamy (S) (340 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 260,
+      "sell": 130,
+      "disc": 50,
+      "saved": 130,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Abbie's%20Peanut%20Butter%20Creamy",
+      "updatedAt": "2026-12-19T17:34:24.517Z"
+    },
+    {
+      "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 598,
+      "sell": 299,
+      "disc": 50,
+      "saved": 299,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
+      "updatedAt": "2026-12-19T17:34:24.517Z"
+    },
+    {
+      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 250,
+      "sell": 125,
+      "disc": 50,
+      "saved": 125,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
+      "updatedAt": "2026-12-19T17:34:24.517Z"
+    },
+    {
+      "name": "Disano Peanut Butter Creamy (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 450,
+      "sell": 225,
+      "disc": 50,
+      "saved": 225,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
+      "updatedAt": "2026-12-19T17:34:24.517Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -30,7 +90,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-19T17:24:01.229Z"
+      "updatedAt": "2026-12-19T17:37:59.580Z"
+    },
+    {
+      "name": "Disano Peanut Butter Creamy (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 450,
+      "sell": 225,
+      "disc": 50,
+      "saved": 225,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
+      "updatedAt": "2026-12-19T17:37:59.580Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -45,52 +120,37 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-19T17:24:01.229Z"
+      "updatedAt": "2026-12-19T17:37:59.580Z"
     },
     {
-      "name": "Heritage Greek Yogurt Plain (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S2)",
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 200,
-      "sell": 124,
-      "disc": 38,
+      "mrp": 168,
+      "sell": 92,
+      "disc": 45.2,
       "saved": 76,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-19T17:25:13.124Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-19T17:31:37.211Z"
     },
     {
-      "name": "Epigamia Greek Yogurt - Raspberry (85 g x 2)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S2)",
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 120,
-      "sell": 78,
-      "disc": 35,
-      "saved": 42,
+      "mrp": 336,
+      "sell": 184,
+      "disc": 45.2,
+      "saved": 152,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Greek%20Yogurt%20-%20Raspberry",
-      "updatedAt": "2026-12-19T17:25:13.124Z"
-    },
-    {
-      "name": "Epigamia Greek Yogurt - Raspberry (85 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 60,
-      "sell": 39,
-      "disc": 35,
-      "saved": 21,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Greek%20Yogurt%20-%20Raspberry",
-      "updatedAt": "2026-12-19T17:25:13.124Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-19T17:31:37.211Z"
     }
   ]
 }
