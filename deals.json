@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T17:57:53.809Z",
-  "count": 2,
+  "lastUpdated": "2026-12-19T18:12:50.666Z",
+  "count": 4,
   "deals": [
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -15,7 +15,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-19T17:57:05.950Z"
+      "updatedAt": "2026-12-19T18:12:02.641Z"
+    },
+    {
+      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 6649,
+      "sell": 3399,
+      "disc": 48.9,
+      "saved": 3250,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
+      "updatedAt": "2026-12-19T18:08:00.958Z"
     },
     {
       "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
@@ -30,7 +45,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
-      "updatedAt": "2026-12-19T17:57:05.951Z"
+      "updatedAt": "2026-12-19T18:12:02.642Z"
+    },
+    {
+      "name": "Epigamia High Protein Paneer (200 g x 2)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 500,
+      "sell": 275,
+      "disc": 45,
+      "saved": 225,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer",
+      "updatedAt": "2026-12-19T18:06:01.139Z"
     }
   ]
 }
