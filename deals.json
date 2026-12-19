@@ -1,5 +1,51 @@
 {
-  "lastUpdated": "2026-12-19T09:43:15.475Z",
-  "count": 0,
-  "deals": []
+  "lastUpdated": "2026-12-19T09:57:27.648Z",
+  "count": 3,
+  "deals": [
+    {
+      "name": "Heritage Greek Yogurt Plain (500 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 200,
+      "sell": 124,
+      "disc": 38,
+      "saved": 76,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
+      "updatedAt": "2026-12-19T09:55:01.130Z"
+    },
+    {
+      "name": "Epigamia Greek Yogurt - Raspberry (85 g x 2)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 120,
+      "sell": 78,
+      "disc": 35,
+      "saved": 42,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Greek%20Yogurt%20-%20Raspberry",
+      "updatedAt": "2026-12-19T09:55:01.131Z"
+    },
+    {
+      "name": "Epigamia Greek Yogurt - Raspberry (85 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 60,
+      "sell": 39,
+      "disc": 35,
+      "saved": 21,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Greek%20Yogurt%20-%20Raspberry",
+      "updatedAt": "2026-12-19T09:55:01.131Z"
+    }
+  ]
 }
