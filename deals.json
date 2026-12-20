@@ -1,21 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T00:43:10.011Z",
-  "count": 1,
-  "deals": [
-    {
-      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 249,
-      "sell": 89,
-      "disc": 64.3,
-      "saved": 160,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-20T00:34:23.332Z"
-    }
-  ]
+  "lastUpdated": "2026-12-20T00:57:56.297Z",
+  "count": 0,
+  "deals": []
 }
