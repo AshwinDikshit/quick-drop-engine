@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-21T17:27:56.626Z",
-  "count": 3,
+  "lastUpdated": "2026-12-21T17:42:05.702Z",
+  "count": 7,
   "deals": [
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -9,13 +9,13 @@
       "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
       "mrp": 250,
-      "sell": 100,
-      "disc": 60,
-      "saved": 150,
+      "sell": 107,
+      "disc": 57.2,
+      "saved": 143,
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-21T17:27:56.581Z"
+      "updatedAt": "2026-12-21T17:42:05.668Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -30,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-21T17:27:56.580Z"
+      "updatedAt": "2026-12-21T17:42:05.668Z"
     },
     {
       "name": "Disano Peanut Butter Creamy (924 g)",
@@ -45,7 +45,67 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-21T17:27:56.580Z"
+      "updatedAt": "2026-12-21T17:42:05.668Z"
+    },
+    {
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 168,
+      "sell": 92,
+      "disc": 45.2,
+      "saved": 76,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-21T17:31:46.041Z"
+    },
+    {
+      "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 336,
+      "sell": 184,
+      "disc": 45.2,
+      "saved": 152,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
+      "updatedAt": "2026-12-21T17:31:46.041Z"
+    },
+    {
+      "name": "Epigamia High Protein Paneer (200 g x 2)",
+      "aisle": "High Protein Paneer",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 500,
+      "sell": 275,
+      "disc": 45,
+      "saved": 225,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer",
+      "updatedAt": "2026-12-21T17:31:46.041Z"
+    },
+    {
+      "name": "Heritage Greek Yogurt Plain (500 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 200,
+      "sell": 124,
+      "disc": 38,
+      "saved": 76,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
+      "updatedAt": "2026-12-21T17:32:08.866Z"
     }
   ]
 }
