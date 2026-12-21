@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-21T17:11:24.683Z",
-  "count": 8,
+  "lastUpdated": "2026-12-21T17:27:56.626Z",
+  "count": 3,
   "deals": [
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
       "aisle": "Peanut Butter",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
       "mrp": 250,
       "sell": 100,
@@ -15,43 +15,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-21T17:05:04.335Z"
-    },
-    {
-      "name": "Abbie's Creamy Peanut Butter (510 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 355,
-      "sell": 177,
-      "disc": 50.1,
-      "saved": 178,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Abbie's%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-21T17:05:04.335Z"
-    },
-    {
-      "name": "Disano Peanut Butter Creamy (924 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 450,
-      "sell": 225,
-      "disc": 50,
-      "saved": 225,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-21T17:05:04.335Z"
+      "updatedAt": "2026-12-21T17:27:56.581Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
       "aisle": "Peanut Butter",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
       "mrp": 550,
       "sell": 275,
@@ -60,67 +30,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-21T17:05:04.335Z"
+      "updatedAt": "2026-12-21T17:27:56.580Z"
     },
     {
-      "name": "Abbie's Peanut Butter Creamy (S) (340 g)",
+      "name": "Disano Peanut Butter Creamy (924 g)",
       "aisle": "Peanut Butter",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
-      "mrp": 260,
-      "sell": 130,
+      "mrp": 450,
+      "sell": 225,
       "disc": 50,
-      "saved": 130,
+      "saved": 225,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Abbie's%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-21T17:05:04.335Z"
-    },
-    {
-      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 168,
-      "sell": 92,
-      "disc": 45.2,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-21T17:09:02.391Z"
-    },
-    {
-      "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 336,
-      "sell": 184,
-      "disc": 45.2,
-      "saved": 152,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-21T17:09:02.391Z"
-    },
-    {
-      "name": "Heritage Greek Yogurt Plain (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 200,
-      "sell": 124,
-      "disc": 38,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-21T17:09:25.203Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
+      "updatedAt": "2026-12-21T17:27:56.580Z"
     }
   ]
 }
