@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-21T11:27:02.019Z",
-  "count": 7,
+  "lastUpdated": "2026-12-21T11:42:33.287Z",
+  "count": 5,
   "deals": [
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
       "aisle": "Peanut Butter",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 250,
       "sell": 100,
@@ -15,7 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-21T11:19:53.654Z"
+      "updatedAt": "2026-12-21T11:38:34.333Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -30,13 +30,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-21T11:27:01.977Z"
+      "updatedAt": "2026-12-21T11:42:33.252Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
       "aisle": "Peanut Butter",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 550,
       "sell": 275,
@@ -45,37 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-21T11:19:53.654Z"
-    },
-    {
-      "name": "Disano Peanut Butter Creamy (924 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 450,
-      "sell": 225,
-      "disc": 50,
-      "saved": 225,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-21T11:19:53.654Z"
-    },
-    {
-      "name": "Abbie's Peanut Butter Creamy (S) (340 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 260,
-      "sell": 130,
-      "disc": 50,
-      "saved": 130,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Abbie's%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-21T11:19:53.654Z"
+      "updatedAt": "2026-12-21T11:38:34.333Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -90,13 +60,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-21T11:27:01.976Z"
+      "updatedAt": "2026-12-21T11:42:33.252Z"
     },
     {
       "name": "Heritage Greek Yogurt Plain (500 g)",
       "aisle": "Greek Yogurt",
       "minDiscount": 35,
-      "city": "Gurgaon (S2)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 200,
       "sell": 124,
@@ -105,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-21T11:25:03.480Z"
+      "updatedAt": "2026-12-21T11:33:00.813Z"
     }
   ]
 }
