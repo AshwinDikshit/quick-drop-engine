@@ -1,42 +1,27 @@
 {
-  "lastUpdated": "2026-12-22T10:57:56.881Z",
-  "count": 6,
+  "lastUpdated": "2026-12-22T11:12:37.128Z",
+  "count": 4,
   "deals": [
     {
-      "name": "NOICE High Protein Paneer (50g Protein Per Pack) (200 g x 2)",
-      "aisle": "High Protein Paneer",
+      "name": "The Whole Truth Mocha Millet Protein Bar (55 g)",
+      "aisle": "Protein Bar",
       "minDiscount": 45,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 350,
-      "sell": 98,
-      "disc": 72,
-      "saved": 252,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=NOICE%20High%20Protein%20Paneer",
-      "updatedAt": "2026-12-22T10:50:46.334Z"
-    },
-    {
-      "name": "NOICE High Protein Paneer (50g Protein Per Pack) (200 g)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S1)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 175,
-      "sell": 49,
-      "disc": 72,
-      "saved": 126,
+      "sell": 86,
+      "disc": 50.9,
+      "saved": 89,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=NOICE%20High%20Protein%20Paneer",
-      "updatedAt": "2026-12-22T10:50:46.334Z"
+      "url": "https://instamart.in/search?custom_back=true&query=The%20Whole%20Truth%20Mocha%20Millet%20Protein%20Bar",
+      "updatedAt": "2026-12-22T11:03:01.047Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
       "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Gurgaon (S1)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 168,
       "sell": 92,
@@ -45,13 +30,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-22T10:50:46.334Z"
+      "updatedAt": "2026-12-22T11:01:50.271Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
       "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Gurgaon (S1)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 336,
       "sell": 184,
@@ -60,13 +45,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-22T10:50:46.334Z"
+      "updatedAt": "2026-12-22T11:01:50.271Z"
     },
     {
       "name": "Epigamia High Protein Paneer (200 g x 2)",
       "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Gurgaon (S1)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 500,
       "sell": 275,
@@ -75,22 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer",
-      "updatedAt": "2026-12-22T10:50:46.334Z"
-    },
-    {
-      "name": "Heritage Greek Yogurt Plain (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 35,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 200,
-      "sell": 124,
-      "disc": 38,
-      "saved": 76,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-22T10:55:33.767Z"
+      "updatedAt": "2026-12-22T11:01:50.271Z"
     }
   ]
 }
