@@ -1,51 +1,36 @@
 {
-  "lastUpdated": "2026-12-23T06:13:40.194Z",
-  "count": 3,
+  "lastUpdated": "2026-12-23T06:27:31.197Z",
+  "count": 2,
   "deals": [
     {
-      "name": "Epigamia High Protein Paneer (200 g x 2)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
+      "name": "Heritage Greek Yogurt Plain (100 g x 2)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 500,
-      "sell": 253,
-      "disc": 49.4,
-      "saved": 247,
+      "mrp": 100,
+      "sell": 40,
+      "disc": 60,
+      "saved": 60,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer",
-      "updatedAt": "2026-12-23T06:10:28.898Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
+      "updatedAt": "2026-12-23T06:17:08.688Z"
     },
     {
-      "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
+      "name": "Heritage Greek Yogurt Plain (100 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 168,
-      "sell": 92,
-      "disc": 45.2,
-      "saved": 76,
+      "mrp": 50,
+      "sell": 20,
+      "disc": 60,
+      "saved": 30,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-23T06:10:28.898Z"
-    },
-    {
-      "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
-      "aisle": "High Protein Paneer",
-      "minDiscount": 45,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 336,
-      "sell": 184,
-      "disc": 45.2,
-      "saved": 152,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-23T06:10:28.898Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
+      "updatedAt": "2026-12-23T06:17:08.688Z"
     }
   ]
 }
