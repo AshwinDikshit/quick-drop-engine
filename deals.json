@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-24T07:11:52.841Z",
-  "count": 5,
+  "lastUpdated": "2026-12-24T07:26:50.237Z",
+  "count": 8,
   "deals": [
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
       "aisle": "Whey Protein",
       "minDiscount": 40,
-      "city": "Nawada",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
       "mrp": 249,
       "sell": 89,
@@ -15,28 +15,73 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-24T07:03:57.431Z"
+      "updatedAt": "2026-12-24T07:26:01.948Z"
     },
     {
-      "name": "Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1 kg)",
+      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
       "aisle": "Whey Protein",
       "minDiscount": 40,
-      "city": "Nawada",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
-      "mrp": 3999,
-      "sell": 2000,
-      "disc": 50,
-      "saved": 1999,
+      "mrp": 6649,
+      "sell": 3299,
+      "disc": 50.4,
+      "saved": 3350,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Whey%20Protein%20Powder",
-      "updatedAt": "2026-12-24T07:03:57.431Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
+      "updatedAt": "2026-12-24T07:26:01.948Z"
+    },
+    {
+      "name": "Disano Peanut Butter Creamy (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 450,
+      "sell": 225,
+      "disc": 50,
+      "saved": 225,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
+      "updatedAt": "2026-12-24T07:20:02.007Z"
+    },
+    {
+      "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 550,
+      "sell": 275,
+      "disc": 50,
+      "saved": 275,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
+      "updatedAt": "2026-12-24T07:20:02.008Z"
+    },
+    {
+      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 45,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 250,
+      "sell": 125,
+      "disc": 50,
+      "saved": 125,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
+      "updatedAt": "2026-12-24T07:20:02.008Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g)",
       "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
       "mrp": 168,
       "sell": 92,
@@ -45,13 +90,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-24T07:01:59.119Z"
+      "updatedAt": "2026-12-24T07:24:02.103Z"
     },
     {
       "name": "Milky Mist High Protein Low Fat Paneer (200 g x 2)",
       "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
       "mrp": 336,
       "sell": 184,
@@ -60,13 +105,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Milky%20Mist%20High%20Protein%20Low%20Fat%20Paneer",
-      "updatedAt": "2026-12-24T07:01:59.120Z"
+      "updatedAt": "2026-12-24T07:24:02.103Z"
     },
     {
       "name": "Epigamia High Protein Paneer (200 g x 2)",
       "aisle": "High Protein Paneer",
       "minDiscount": 45,
-      "city": "Nawada",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
       "mrp": 500,
       "sell": 275,
@@ -75,7 +120,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20High%20Protein%20Paneer",
-      "updatedAt": "2026-12-24T07:01:59.120Z"
+      "updatedAt": "2026-12-24T07:24:02.103Z"
     }
   ]
 }
