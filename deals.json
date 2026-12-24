@@ -1,36 +1,21 @@
 {
-  "lastUpdated": "2026-12-24T04:42:56.611Z",
-  "count": 2,
+  "lastUpdated": "2026-12-24T04:57:56.008Z",
+  "count": 1,
   "deals": [
     {
-      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
+      "name": "Heritage Greek Yogurt Plain (500 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
       "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 249,
-      "sell": 89,
-      "disc": 64.3,
-      "saved": 160,
+      "mrp": 200,
+      "sell": 124,
+      "disc": 38,
+      "saved": 76,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-24T04:34:07.750Z"
-    },
-    {
-      "name": "Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 3999,
-      "sell": 2000,
-      "disc": 50,
-      "saved": 1999,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Whey%20Protein%20Powder",
-      "updatedAt": "2026-12-24T04:34:07.750Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
+      "updatedAt": "2026-12-24T04:47:35.021Z"
     }
   ]
 }
