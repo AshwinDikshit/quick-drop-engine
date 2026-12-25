@@ -1,51 +1,36 @@
 {
-  "lastUpdated": "2026-12-25T13:12:12.795Z",
-  "count": 3,
+  "lastUpdated": "2026-12-25T13:27:31.190Z",
+  "count": 2,
   "deals": [
     {
-      "name": "Abbie's Creamy Peanut Butter (510 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
+      "name": "FruBon Greek Mango Yoghurt (85 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
       "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 355,
-      "sell": 177,
-      "disc": 50.1,
-      "saved": 178,
+      "mrp": 60,
+      "sell": 36,
+      "disc": 40,
+      "saved": 24,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Abbie's%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-25T13:05:02.625Z"
+      "url": "https://instamart.in/search?custom_back=true&query=FruBon%20Greek%20Mango%20Yoghurt",
+      "updatedAt": "2026-12-25T13:17:07.591Z"
     },
     {
-      "name": "Disano Peanut Butter Creamy (924 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
+      "name": "Heritage Greek Yogurt Plain (500 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
       "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 450,
-      "sell": 225,
-      "disc": 50,
-      "saved": 225,
+      "mrp": 200,
+      "sell": 124,
+      "disc": 38,
+      "saved": 76,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-25T13:05:02.625Z"
-    },
-    {
-      "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 45,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 550,
-      "sell": 275,
-      "disc": 50,
-      "saved": 275,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-25T13:05:02.625Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
+      "updatedAt": "2026-12-25T13:17:07.591Z"
     }
   ]
 }
