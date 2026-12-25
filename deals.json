@@ -1,5 +1,66 @@
 {
-  "lastUpdated": "2026-12-25T11:57:54.176Z",
-  "count": 0,
-  "deals": []
+  "lastUpdated": "2026-12-25T12:13:43.464Z",
+  "count": 4,
+  "deals": [
+    {
+      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 249,
+      "sell": 89,
+      "disc": 64.3,
+      "saved": 160,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
+      "updatedAt": "2026-12-25T12:08:53.673Z"
+    },
+    {
+      "name": "Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1 kg)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 3999,
+      "sell": 2000,
+      "disc": 50,
+      "saved": 1999,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Whey%20Protein%20Powder",
+      "updatedAt": "2026-12-25T12:08:53.673Z"
+    },
+    {
+      "name": "Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1kg) and Foodstrong 25g Protein Shake Chocolate Flavour | 0 Added Sugar |250ml (1 combo)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 4148,
+      "sell": 2084,
+      "disc": 49.8,
+      "saved": 2064,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Whey%20Protein%20Powder",
+      "updatedAt": "2026-12-25T12:08:53.671Z"
+    },
+    {
+      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
+      "aisle": "Whey Protein",
+      "minDiscount": 40,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 6649,
+      "sell": 3559,
+      "disc": 46.5,
+      "saved": 3090,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
+      "updatedAt": "2026-12-25T12:08:53.673Z"
+    }
+  ]
 }
