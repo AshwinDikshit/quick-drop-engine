@@ -1,21 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T22:17:44.521Z",
-  "count": 1,
-  "deals": [
-    {
-      "name": "Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 3999,
-      "sell": 2100,
-      "disc": 47.5,
-      "saved": 1899,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Whey%20Protein%20Powder",
-      "updatedAt": "2026-12-25T22:13:02.095Z"
-    }
-  ]
+  "lastUpdated": "2026-12-25T22:47:17.425Z",
+  "count": 0,
+  "deals": []
 }
