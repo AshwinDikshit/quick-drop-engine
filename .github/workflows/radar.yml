@@ -1,9 +1,12 @@
 name: QuickDrop Radar
 
 on:
-  schedule:
-    - cron: '*/15 * * * *' # Runs automatically every 15 minutes
-  workflow_dispatch:       # Adds a manual "Run workflow" test button
+  workflow_dispatch: # Triggered cleanly by cron-job.org or manual Run button
+
+# Prevents two scans from ever running & pushing at the same time
+concurrency:
+  group: quick-drop-radar
+  cancel-in-progress: false
 
 jobs:
   scan-deals:
@@ -15,7 +18,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Install Playwright & Chromium
         run: |
@@ -26,6 +29,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          INDIA_PROXY_URL: ${{ secrets.INDIA_PROXY_URL }}
         run: node tracker.js
 
       - name: Save live deals database to repo
@@ -33,5 +37,8 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "QuickDrop Bot"
           git add deals.json seen_deals.json
-          git diff --staged --quiet || git commit -m "Update live deals database"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "Update live deals database"
+            git pull --rebase -X theirs origin main
+            git push
+          fi
