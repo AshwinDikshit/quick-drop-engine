@@ -1,51 +1,21 @@
 {
-  "lastUpdated": "2026-12-26T05:42:25.024Z",
-  "count": 8,
+  "lastUpdated": "2026-12-26T05:57:24.814Z",
+  "count": 6,
   "deals": [
     {
-      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
+      "name": "Heritage Greek Yogurt Plain (500 g)",
+      "aisle": "Greek Yogurt",
+      "minDiscount": 35,
       "city": "Nawada",
       "platform": "Swiggy Instamart",
-      "mrp": 249,
-      "sell": 89,
-      "disc": 64.3,
-      "saved": 160,
+      "mrp": 200,
+      "sell": 124,
+      "disc": 38,
+      "saved": 76,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-26T05:34:02.306Z"
-    },
-    {
-      "name": "Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 3999,
-      "sell": 2000,
-      "disc": 50,
-      "saved": 1999,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Whey%20Protein%20Powder",
-      "updatedAt": "2026-12-26T05:34:02.306Z"
-    },
-    {
-      "name": "Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1kg) and Foodstrong 25g Protein Shake Chocolate Flavour | 0 Added Sugar |250ml (1 combo)",
-      "aisle": "Whey Protein",
-      "minDiscount": 40,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 4148,
-      "sell": 2084,
-      "disc": 49.8,
-      "saved": 2064,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Whey%20Protein%20Powder",
-      "updatedAt": "2026-12-26T05:34:02.306Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
+      "updatedAt": "2026-12-26T05:47:01.814Z"
     },
     {
       "name": "Heritage Greek Yogurt Plain (500 g)",
@@ -60,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-26T05:36:00.913Z"
+      "updatedAt": "2026-12-26T05:51:01.472Z"
     },
     {
       "name": "Heritage Greek Yogurt Plain (500 g)",
@@ -75,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-26T05:40:00.850Z"
+      "updatedAt": "2026-12-26T05:55:00.973Z"
     },
     {
       "name": "Epigamia Greek Yogurt Smoothie - Blueberry (180 ml x 2)",
@@ -90,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Greek%20Yogurt%20Smoothie%20-%20Blueberry",
-      "updatedAt": "2026-12-26T05:36:00.914Z"
+      "updatedAt": "2026-12-26T05:51:01.473Z"
     },
     {
       "name": "Epigamia Greek Yogurt Smoothie - Blueberry (180 ml x 3)",
@@ -105,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Greek%20Yogurt%20Smoothie%20-%20Blueberry",
-      "updatedAt": "2026-12-26T05:36:00.914Z"
+      "updatedAt": "2026-12-26T05:51:01.473Z"
     },
     {
       "name": "Epigamia Greek Yogurt Smoothie - Blueberry (180 ml)",
@@ -120,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Greek%20Yogurt%20Smoothie%20-%20Blueberry",
-      "updatedAt": "2026-12-26T05:36:00.914Z"
+      "updatedAt": "2026-12-26T05:51:01.473Z"
     }
   ]
 }
