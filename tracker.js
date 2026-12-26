@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 import fs from 'fs';
 
 // ==========================================
-// 1. SNIPER CONTROL PANEL (Per-Product %!)
+// 1. SNIPER CONTROL PANEL (All 8 Targets)
 // ==========================================
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
@@ -10,16 +10,15 @@ const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
 // Optional: Add INDIA_PROXY_URL in GitHub Secrets later to activate Blinkit & Zepto
 const INDIA_PROXY_URL = process.env.INDIA_PROXY_URL || '';
 
-// Set your keywords and custom minimum discount % here:
 const TARGETS = [
   { keyword: "High Protein Paneer", minDiscount: 50 },
   { keyword: "Greek Yogurt", minDiscount: 50 },
   { keyword: "Protein Bar", minDiscount: 50 },
   { keyword: "Whey Protein", minDiscount: 50 },
   { keyword: "Peanut Butter", minDiscount: 50 },
-  { keyword: "High Protein Eggs", min Discount: 55},
+  { keyword: "High Protein Eggs", minDiscount: 55 },
   { keyword: "Kiwi", minDiscount: 73 },
-  { keyword: "Banana", minDiscount: 73 }
+  { keyword: "Banana", minDiscount: 73 },
 ];
 
 const AYA_NAGAR_GPS = {
@@ -28,9 +27,9 @@ const AYA_NAGAR_GPS = {
   lon: 77.1295325,
 };
 
+// All 4 stores running 24/7 now (Aya Nagar time limit removed)
 const INSTAMART_STORES = [
-  // Runs ONLY between 12:00 AM (0) and 6:00 AM (6) IST
-  { name: "Aya Nagar", storeId: "1404592", secondaryStoreId: "1404592", onlyHoursIST: [0, 6] },
+  { name: "Aya Nagar", storeId: "1404592", secondaryStoreId: "1404592" },
   { name: "Nawada", storeId: "1405027", secondaryStoreId: "1405027" },
   { name: "Gurgaon (S1)", storeId: "1402609", secondaryStoreId: "1395428" },
   { name: "Gurgaon (S2)", storeId: "1395428", secondaryStoreId: "1402609" },
@@ -152,7 +151,7 @@ async function createStealthContext(browser, cleanUA, useProxy = false) {
 }
 
 // ==========================================
-// 3. PLATFORM 1: SWIGGY INSTAMART (22s Safe Pace + Store Hours)
+// 3. PLATFORM 1: SWIGGY INSTAMART (24/7 Across All 4 Stores)
 // ==========================================
 async function scanInstamart(browser, cleanUA) {
   console.log("\n🟠 === PLATFORM 1: SWIGGY INSTAMART ===");
@@ -220,16 +219,6 @@ async function scanInstamart(browser, cleanUA) {
   let isFirstRequest = true;
 
   for (const store of INSTAMART_STORES) {
-    // Check current India (IST) hour — properly INSIDE the loop!
-    const istHour = Number(
-      new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Kolkata', hour: 'numeric', hour12: false }).format(new Date())
-    ) % 24;
-
-    if (store.onlyHoursIST && (istHour < store.onlyHoursIST[0] || istHour >= store.onlyHoursIST[1])) {
-      console.log(`   🌙 Skipping ${store.name} (Closed right now — IST hour: ${istHour}:00, active ${store.onlyHoursIST[0]}:00–${store.onlyHoursIST[1]}:00)`);
-      continue;
-    }
-
     console.log(`   📍 Store: ${store.name} (#${store.storeId})`);
     for (const target of TARGETS) {
       if (!isFirstRequest) {
@@ -541,52 +530,3 @@ async function run() {
   catch (e) { console.error("❌ Instamart module failed:", e.message); }
 
   try { allLiveDeals.push(...(await scanBlinkit(browser, cleanUA))); }
-  catch (e) { console.error("❌ Blinkit module failed:", e.message); }
-
-  try { allLiveDeals.push(...(await scanZepto(browser, cleanUA))); }
-  catch (e) { console.error("❌ Zepto module failed:", e.message); }
-
-  await browser.close();
-
-  const uniqueMap = new Map();
-  for (const d of allLiveDeals) {
-    const key = `${d.platform}__${d.city}__${d.name}`;
-    if (!uniqueMap.has(key) || d.sell < uniqueMap.get(key).sell) {
-      uniqueMap.set(key, d);
-    }
-  }
-  const finalDeals = Array.from(uniqueMap.values()).sort((a, b) => b.disc - a.disc);
-
-  let seenMemory = {};
-  if (fs.existsSync(SEEN_FILE)) {
-    try { seenMemory = JSON.parse(fs.readFileSync(SEEN_FILE, 'utf8')); }
-    catch { seenMemory = {}; }
-  }
-
-  let alertsSent = 0;
-  for (const deal of finalDeals) {
-    const memKey = `${deal.platform}__${deal.city}__${deal.name}`;
-    if (!seenMemory[memKey] || deal.sell < seenMemory[memKey]) {
-      console.log(`   📣 Sending NEW Telegram alert: ${deal.platform} | ${deal.city} | ${deal.name} ₹${deal.sell}/${deal.mrp} (${deal.disc}%)`);
-      await sendTelegramAlert(deal);
-      seenMemory[memKey] = deal.sell;
-      alertsSent++;
-      await new Promise((r) => setTimeout(r, 600));
-    } else {
-      console.log(`   🔇 Skipped duplicate (already alerted at ₹${seenMemory[memKey]}): ${deal.platform} | ${deal.city} | ${deal.name} ₹${deal.sell}`);
-    }
-  }
-
-  fs.writeFileSync(SEEN_FILE, JSON.stringify(seenMemory, null, 2));
-  fs.writeFileSync(
-    DEALS_FILE,
-    JSON.stringify({ lastUpdated: new Date().toISOString(), count: finalDeals.length, deals: finalDeals }, null, 2)
-  );
-
-  console.log(`\n✅ ALL PLATFORMS DONE! Total hits: ${finalDeals.length} | New Telegram alerts fired: ${alertsSent}`);
-}
-
-run().catch((err) => {
-  console.error("❌ Fatal error:", err);
-  process.exit(1);
-});
