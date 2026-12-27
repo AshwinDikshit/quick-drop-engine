@@ -2,11 +2,10 @@ import { chromium } from 'playwright';
 import fs from 'fs';
 
 // ==========================================
-// 1. SNIPER CONTROL PANEL (All 8 Targets)
+// 1. CONTROL PANEL (Your 8 Products + Custom %)
 // ==========================================
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
-const INDIA_PROXY_URL = process.env.INDIA_PROXY_URL || '';
 
 const TARGETS = [
   { keyword: "High Protein Paneer", minDiscount: 50 },
@@ -19,13 +18,7 @@ const TARGETS = [
   { keyword: "Banana", minDiscount: 73 },
 ];
 
-const AYA_NAGAR_GPS = {
-  name: "Aya Nagar",
-  lat: 28.4795041,
-  lon: 77.1295325,
-};
-
-// All 4 stores active 24/7 (Aya Nagar time limit removed)
+// All 4 Instamart stores active 24/7 (Aya Nagar time limit removed)
 const INSTAMART_STORES = [
   { name: "Aya Nagar", storeId: "1404592", secondaryStoreId: "1404592" },
   { name: "Nawada", storeId: "1405027", secondaryStoreId: "1405027" },
@@ -33,12 +26,14 @@ const INSTAMART_STORES = [
   { name: "Gurgaon (S2)", storeId: "1395428", secondaryStoreId: "1402609" },
 ];
 
-const INSTAMART_COOLDOWN_MS = 22000;
+const AYA_NAGAR_GPS = { lat: 28.4795041, lon: 77.1295325 };
+const INSTAMART_COOLDOWN_MS = 22000; // Beats Swiggy's 3-req/min rate limit
+const ALERT_COOLDOWN_HOURS = 6;      // Re-alerts same deal if still live after 6 hrs
 const SEEN_FILE = 'seen_deals.json';
 const DEALS_FILE = 'deals.json';
 
 // ==========================================
-// 2. SHARED HELPERS
+// 2. HELPERS
 // ==========================================
 function normalize(s) {
   return String(s || '')
@@ -49,10 +44,15 @@ function normalize(s) {
     .trim();
 }
 
+// Checks that EVERY word in your keyword exists ANYWHERE inside the item name
+// (handles singular/plural like egg/eggs, kiwi/kiwis, banana/bananas)
 function matchesKeyword(productName, kw) {
   const normName = normalize(productName);
   const tokens = normalize(kw).split(' ').filter(Boolean);
-  return tokens.every((t) => normName.includes(t));
+  return tokens.every((t) => {
+    const singular = t.endsWith('s') && t.length > 3 ? t.slice(0, -1) : t;
+    return normName.includes(t) || normName.includes(singular);
+  });
 }
 
 function extractNum(val) {
@@ -104,7 +104,13 @@ async function sendTelegramAlert(deal) {
   }
 }
 
-async function createStealthContext(browser, cleanUA) {
+// ==========================================
+// 3. SWIGGY INSTAMART SCANNER (24/7)
+// ==========================================
+async function scanInstamart(browser, cleanUA) {
+  console.log("\n🟠 === SWIGGY INSTAMART (24/7 — 4 Stores × 8 Targets) ===");
+  const deals = [];
+
   const context = await browser.newContext({
     viewport: { width: 1366, height: 768 },
     locale: 'en-IN',
@@ -113,19 +119,10 @@ async function createStealthContext(browser, cleanUA) {
     permissions: ['geolocation'],
     userAgent: cleanUA,
   });
+
   await context.addInitScript(() => {
     Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
   });
-  return context;
-}
-
-// ==========================================
-// 3. SWIGGY INSTAMART SCANNER (24/7 All 4 Stores)
-// ==========================================
-async function scanInstamart(browser, cleanUA) {
-  console.log("\n🟠 === SWIGGY INSTAMART (24/7) ===");
-  const deals = [];
-  const context = await createStealthContext(browser, cleanUA);
 
   const encodedLoc = encodeURIComponent(
     JSON.stringify({
@@ -190,7 +187,8 @@ async function scanInstamart(browser, cleanUA) {
   let isFirstRequest = true;
 
   for (const store of INSTAMART_STORES) {
-    console.log(`   📍 Store: ${store.name} (#${store.storeId})`);
+    console.log(`\n   📍 Store: ${store.name} (#${store.storeId})`);
+
     for (const target of TARGETS) {
       if (!isFirstRequest) {
         await page.waitForTimeout(INSTAMART_COOLDOWN_MS);
@@ -214,14 +212,24 @@ async function scanInstamart(browser, cleanUA) {
         const hunt = (node) => {
           if (!node || typeof node !== 'object') return;
           if (Array.isArray(node.variations)) {
-            const baseName = node.displayName || node.display_name || node.name || 'Unknown';
+            const baseName = node.displayName || node.display_name || node.name || '';
             for (const v of node.variations) {
               if (!v || typeof v !== 'object') continue;
               const p = v.price || v;
               const mrp = extractNum(p.mrp);
               const sell = extractNum(p.offerPrice ?? p.offer_price ?? p.storePrice ?? p.store_price ?? p.price);
               const qty = v.skuQuantityWithCombo || v.sku_quantity_with_combo || v.quantityDescription || v.quantity || '';
-              const name = `${v.displayName || v.display_name || baseName} (${qty})`.replace(/\(\s*\)/g, '').trim();
+
+              // Keep BOTH parent product name + variation name so words like "Kiwi" are never lost
+              const vName = v.displayName || v.display_name || '';
+              let fullName = baseName;
+              if (vName && !normalize(vName).includes(normalize(baseName))) {
+                fullName = baseName ? `${baseName} ${vName}` : vName;
+              } else if (vName) {
+                fullName = vName;
+              }
+              const name = `${fullName || 'Unknown'} (${qty})`.replace(/\(\s*\)/g, '').trim();
+
               const inStock = v.inventory ? (v.inventory.inStock ?? v.inventory.in_stock ?? true) : true;
               const stockQty = v.inventory?.total ?? 'Available';
               const imgId = Array.isArray(v.images) && v.images[0] ? v.images[0] : '';
@@ -265,7 +273,7 @@ async function scanInstamart(browser, cleanUA) {
         hunt(res.raw);
       }
 
-      console.log(`      🔎 "${target.keyword}" -> ${res.status} | In-Stock: ${matchedCount} (OOS: ${oosCount}) | ≥${target.minDiscount}% Hits: ${hitCount}${bestSample ? ` | Best: ${bestSample}` : ''}`);
+      console.log(`      🔎 "${target.keyword}" (≥${target.minDiscount}%) -> ${res.status} | In-Stock: ${matchedCount} (OOS: ${oosCount}) | Hits: ${hitCount}${bestSample ? ` | Best: ${bestSample}` : ''}`);
     }
   }
 
@@ -277,7 +285,7 @@ async function scanInstamart(browser, cleanUA) {
 // 4. MASTER RUNNER
 // ==========================================
 async function run() {
-  console.log("🚀 Launching QuickDrop Sniper (8 Targets × 4 Stores)...");
+  console.log("🚀 Launching QuickDrop Instamart Sniper...");
   const browser = await chromium.launch({
     headless: true,
     args: [
@@ -292,17 +300,11 @@ async function run() {
   const cleanUA = (await tempPage.evaluate(() => navigator.userAgent)).replace(/HeadlessChrome/g, 'Chrome');
   await tempCtx.close();
 
-  const allLiveDeals = [];
-
+  let allLiveDeals = [];
   try {
-    const instamartDeals = await scanInstamart(browser, cleanUA);
-    allLiveDeals.push(...instamartDeals);
+    allLiveDeals = await scanInstamart(browser, cleanUA);
   } catch (err) {
-    console.error("❌ Instamart module failed:", err.message);
-  }
-
-  if (!INDIA_PROXY_URL) {
-    console.log("\n⏭️ Blinkit & Zepto skipped (₹0 mode — no INDIA_PROXY_URL set).");
+    console.error("❌ Instamart scan failed:", err.message);
   }
 
   await browser.close();
@@ -325,17 +327,25 @@ async function run() {
     }
   }
 
+  const nowMs = Date.now();
+  const cooldownMs = ALERT_COOLDOWN_HOURS * 60 * 60 * 1000;
   let alertsSent = 0;
+
   for (const deal of finalDeals) {
     const memKey = `${deal.platform}__${deal.city}__${deal.name}`;
-    if (!seenMemory[memKey] || deal.sell < seenMemory[memKey]) {
-      console.log(`   📣 Sending NEW Telegram alert: ${deal.city} | ${deal.name} ₹${deal.sell}/${deal.mrp} (${deal.disc}%)`);
+    const prev = seenMemory[memKey];
+    const prevPrice = typeof prev === 'number' ? prev : prev?.price;
+    const prevTs = typeof prev === 'number' ? 0 : (prev?.ts || 0);
+    const expired = (nowMs - prevTs) >= cooldownMs;
+
+    if (!prevPrice || expired || deal.sell < prevPrice) {
+      console.log(`   📣 Sending Telegram alert: ${deal.city} | ${deal.name} ₹${deal.sell}/${deal.mrp} (${deal.disc}%)`);
       await sendTelegramAlert(deal);
-      seenMemory[memKey] = deal.sell;
+      seenMemory[memKey] = { price: deal.sell, ts: nowMs };
       alertsSent++;
       await new Promise((r) => setTimeout(r, 600));
     } else {
-      console.log(`   🔇 Skipped duplicate (already alerted at ₹${seenMemory[memKey]}): ${deal.city} | ${deal.name} ₹${deal.sell}`);
+      console.log(`   🔇 Skipped (already alerted at ₹${prevPrice} within last ${ALERT_COOLDOWN_HOURS}h): ${deal.city} | ${deal.name} ₹${deal.sell}`);
     }
   }
 
