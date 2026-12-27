@@ -4,8 +4,8 @@
   "Swiggy Instamart__Gurgaon (S2)__Heritage High Protein Paneer (240 g)": 59,
   "Swiggy Instamart__Gurgaon (S2)__NOICE Chocolate Chip Whey Protein Bar (10g Protein, 140 Calories, Date Sweetened) (40 g)": 29,
   "Swiggy Instamart__Nawada__Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)": {
-    "price": 89,
-    "ts": 1798365289284
+    "price": 96,
+    "ts": 1798394414582
   },
   "Swiggy Instamart__Aya Nagar__Disano Chocolate Crunchy Peanut Butter  (350 g)": {
     "price": 125,
@@ -37,7 +37,10 @@
     "price": 100,
     "ts": 1798378722120
   },
-  "Swiggy Instamart__Gurgaon (S2)__Disano Chocolate Crunchy Peanut Butter  (350 g)": 82,
+  "Swiggy Instamart__Gurgaon (S2)__Disano Chocolate Crunchy Peanut Butter  (350 g)": {
+    "price": 125,
+    "ts": 1798394414582
+  },
   "Swiggy Instamart__Gurgaon (S2)__Disano Peanut Butter Creamy (924 g)": {
     "price": 225,
     "ts": 1798378722120
