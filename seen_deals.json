@@ -20,7 +20,10 @@
     "price": 100,
     "ts": 1798375832569
   },
-  "Swiggy Instamart__Gurgaon (S1)__Disano Chocolate Crunchy Peanut Butter  (350 g)": 125,
+  "Swiggy Instamart__Gurgaon (S1)__Disano Chocolate Crunchy Peanut Butter  (350 g)": {
+    "price": 125,
+    "ts": 1798387535051
+  },
   "Swiggy Instamart__Gurgaon (S1)__Disano Peanut Butter Creamy (924 g)": {
     "price": 225,
     "ts": 1798375832569
