@@ -44,9 +44,15 @@
   "Swiggy Instamart__Gurgaon (S1)__NOICE Chocolate Chip Whey Protein Bar (10g Protein, 140 Calories, Date Sweetened) (40 g)": 29,
   "Swiggy Instamart__Nawada__Disano Chocolate Crunchy Peanut Butter Jar (924 g)": 275,
   "Swiggy Instamart__Nawada__Disano Peanut Butter Crunchy (924 g)": 220,
-  "Swiggy Instamart__Nawada__Disano Chocolate Creamy Peanut Butter  (350 g)": 100,
+  "Swiggy Instamart__Nawada__Disano Chocolate Creamy Peanut Butter  (350 g)": {
+    "price": 100,
+    "ts": 1798372818805
+  },
   "Swiggy Instamart__Nawada__Disano Chocolate Crunchy Peanut Butter  (350 g)": 125,
-  "Swiggy Instamart__Nawada__Disano Peanut Butter Creamy (924 g)": 225,
+  "Swiggy Instamart__Nawada__Disano Peanut Butter Creamy (924 g)": {
+    "price": 225,
+    "ts": 1798372818805
+  },
   "Swiggy Instamart__Gurgaon (S2)__Milky Mist High Protein Low Fat Paneer (200 g x 2)": 184,
   "Swiggy Instamart__Gurgaon (S2)__Milky Mist High Protein Low Fat Paneer (200 g)": 92,
   "Swiggy Instamart__Gurgaon (S2)__Epigamia High Protein Paneer 200g (200 g x 2)": 253,
