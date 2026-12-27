@@ -13,12 +13,12 @@
   },
   "Swiggy Instamart__Gurgaon (S1)__Disano Chocolate Crunchy Peanut Butter Jar (924 g)": {
     "price": 275,
-    "ts": 1798375832569
+    "ts": 1798398014853
   },
   "Swiggy Instamart__Gurgaon (S1)__Disano Peanut Butter Crunchy (924 g)": 220,
   "Swiggy Instamart__Gurgaon (S1)__Disano Chocolate Creamy Peanut Butter  (350 g)": {
-    "price": 100,
-    "ts": 1798375832569
+    "price": 125,
+    "ts": 1798398014853
   },
   "Swiggy Instamart__Gurgaon (S1)__Disano Chocolate Crunchy Peanut Butter  (350 g)": {
     "price": 125,
@@ -26,7 +26,7 @@
   },
   "Swiggy Instamart__Gurgaon (S1)__Disano Peanut Butter Creamy (924 g)": {
     "price": 225,
-    "ts": 1798375832569
+    "ts": 1798398014853
   },
   "Swiggy Instamart__Gurgaon (S2)__Disano Chocolate Crunchy Peanut Butter Jar (924 g)": {
     "price": 275,
@@ -63,7 +63,10 @@
     "price": 1300,
     "ts": 1798391830983
   },
-  "Swiggy Instamart__Nawada__OLIMP Whey Protein Complex 100% (Dubai Style Chocolate Flavour) (700 g)": 2208,
+  "Swiggy Instamart__Nawada__OLIMP Whey Protein Complex 100% (Dubai Style Chocolate Flavour) (700 g)": {
+    "price": 2208,
+    "ts": 1798398014853
+  },
   "Swiggy Instamart__Gurgaon (S1)__OLIMP Whey Protein Complex 100% (Double Chocolate Flavour) (700 g)": 2879,
   "Swiggy Instamart__Gurgaon (S1)__OLIMP Whey Protein Complex 100% (Dubai Style Chocolate Flavour) (700 g)": 2543,
   "Swiggy Instamart__Aya Nagar__NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (2 kg)": 3065,
