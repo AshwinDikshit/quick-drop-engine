@@ -40,7 +40,10 @@
     "price": 1300,
     "ts": 1798366776474
   },
-  "Swiggy Instamart__Nawada__NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)": 1300,
+  "Swiggy Instamart__Nawada__NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)": {
+    "price": 1300,
+    "ts": 1798377271258
+  },
   "Swiggy Instamart__Gurgaon (S1)__NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)": {
     "price": 1300,
     "ts": 1798366776474
@@ -188,7 +191,10 @@
     "price": 2000,
     "ts": 1798366776474
   },
-  "Swiggy Instamart__Nawada__Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1 kg)": 2000,
+  "Swiggy Instamart__Nawada__Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1 kg)": {
+    "price": 2000,
+    "ts": 1798377271258
+  },
   "Swiggy Instamart__Gurgaon (S2)__Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1 kg)": 2000,
   "Swiggy Instamart__Gurgaon (S1)__Abbie's Creamy Peanut Butter (510 g)": 177,
   "Swiggy Instamart__Gurgaon (S2)__Heritage Greek Yogurt Plain (100 g x 2)": 40,
