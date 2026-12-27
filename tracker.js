@@ -14,8 +14,8 @@ const TARGETS = [
   { keyword: "Whey Protein", minDiscount: 50 },
   { keyword: "Peanut Butter", minDiscount: 50 },
   { keyword: "High Protein Eggs", minDiscount: 55 },
-  { keyword: "Kiwi", minDiscount: 73 },
-  { keyword: "Banana", minDiscount: 73 },
+  { keyword: "Kiwi", minDiscount: 70 },
+  { keyword: "Banana", minDiscount: 70 },
 ];
 
 // All 4 Instamart stores active 24/7 (Aya Nagar time limit removed)
