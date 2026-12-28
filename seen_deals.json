@@ -15,7 +15,10 @@
     "price": 275,
     "ts": 1798398014853
   },
-  "Swiggy Instamart__Gurgaon (S1)__Disano Peanut Butter Crunchy (924 g)": 220,
+  "Swiggy Instamart__Gurgaon (S1)__Disano Peanut Butter Crunchy (924 g)": {
+    "price": 225,
+    "ts": 1798419343391
+  },
   "Swiggy Instamart__Gurgaon (S1)__Disano Chocolate Creamy Peanut Butter  (350 g)": {
     "price": 125,
     "ts": 1798398014853
@@ -76,7 +79,10 @@
   "Swiggy Instamart__Gurgaon (S1)__NAKPRO NUTRITION Gold Whey Protein Concentrate & Isolate Chocolate flavour | 25.5g Protein | Trustified Certified (1 kg)": 2847,
   "Swiggy Instamart__Gurgaon (S1)__NOICE Chocolate Chip Whey Protein Bar (10g Protein, 140 Calories, Date Sweetened) (40 g)": 29,
   "Swiggy Instamart__Nawada__Disano Chocolate Crunchy Peanut Butter Jar (924 g)": 275,
-  "Swiggy Instamart__Nawada__Disano Peanut Butter Crunchy (924 g)": 220,
+  "Swiggy Instamart__Nawada__Disano Peanut Butter Crunchy (924 g)": {
+    "price": 249,
+    "ts": 1798419343391
+  },
   "Swiggy Instamart__Nawada__Disano Chocolate Creamy Peanut Butter  (350 g)": {
     "price": 125,
     "ts": 1798398843466
@@ -109,7 +115,7 @@
   "Swiggy Instamart__Gurgaon (S1)__GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)": 49,
   "Swiggy Instamart__Nawada__GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)": {
     "price": 49,
-    "ts": 1798393184481
+    "ts": 1798419343391
   },
   "Swiggy Instamart__Gurgaon (S2)__GNC Protein Wafer Bar- 40g | Chocolate | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)": 49,
   "Swiggy Instamart__Gurgaon (S2)__GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)": 49,
