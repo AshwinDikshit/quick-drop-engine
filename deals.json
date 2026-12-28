@@ -1,21 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T02:46:06.123Z",
-  "count": 1,
-  "deals": [
-    {
-      "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 50,
-      "city": "Aya Nagar",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 125,
-      "disc": 50,
-      "saved": 125,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-28T02:25:01.202Z"
-    }
-  ]
+  "lastUpdated": "2026-12-28T03:12:20.316Z",
+  "count": 0,
+  "deals": []
 }
