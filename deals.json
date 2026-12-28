@@ -1,36 +1,36 @@
 {
-  "lastUpdated": "2026-12-28T11:44:52.968Z",
+  "lastUpdated": "2026-12-28T12:09:39.081Z",
   "count": 2,
   "deals": [
     {
-      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
-      "aisle": "Whey Protein",
+      "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
+      "aisle": "Protein Bar",
       "minDiscount": 50,
-      "city": "Gurgaon (S2)",
+      "city": "Aya Nagar",
       "platform": "Swiggy Instamart",
-      "mrp": 249,
-      "sell": 89,
-      "disc": 64.3,
-      "saved": 160,
+      "mrp": 120,
+      "sell": 49,
+      "disc": 59.2,
+      "saved": 71,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-28T11:42:03.099Z"
+      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
+      "updatedAt": "2026-12-28T11:47:03.136Z"
     },
     {
-      "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
-      "aisle": "Whey Protein",
+      "name": "Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
+      "aisle": "Protein Bar",
       "minDiscount": 50,
-      "city": "Gurgaon (S2)",
+      "city": "Aya Nagar",
       "platform": "Swiggy Instamart",
-      "mrp": 2600,
-      "sell": 1300,
-      "disc": 50,
-      "saved": 1300,
+      "mrp": 426,
+      "sell": 204,
+      "disc": 52.1,
+      "saved": 222,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-28T11:42:03.099Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
+      "updatedAt": "2026-12-28T11:47:03.136Z"
     }
   ]
 }
