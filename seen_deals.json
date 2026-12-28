@@ -9,7 +9,7 @@
   },
   "Swiggy Instamart__Aya Nagar__Disano Chocolate Crunchy Peanut Butter  (350 g)": {
     "price": 125,
-    "ts": 1798436569301
+    "ts": 1798472149973
   },
   "Swiggy Instamart__Gurgaon (S1)__Disano Chocolate Crunchy Peanut Butter Jar (924 g)": {
     "price": 275,
@@ -33,7 +33,7 @@
   },
   "Swiggy Instamart__Gurgaon (S2)__Disano Chocolate Crunchy Peanut Butter Jar (924 g)": {
     "price": 275,
-    "ts": 1798471209542
+    "ts": 1798472149973
   },
   "Swiggy Instamart__Gurgaon (S2)__Disano Peanut Butter Crunchy (924 g)": {
     "price": 225,
@@ -59,7 +59,7 @@
   "Swiggy Instamart__Aya Nagar__NAKPRO NUTRITION Perform Whey Protein Concentrate | Chocolate | 24g Protein | Trustified Certified (1 kg)": 2016,
   "Swiggy Instamart__Aya Nagar__NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)": {
     "price": 1300,
-    "ts": 1798449829154
+    "ts": 1798472149973
   },
   "Swiggy Instamart__Nawada__NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)": {
     "price": 1300,
@@ -81,11 +81,11 @@
   "Swiggy Instamart__Nawada__Disano Chocolate Crunchy Peanut Butter Jar (924 g)": 275,
   "Swiggy Instamart__Nawada__Disano Peanut Butter Crunchy (924 g)": {
     "price": 220,
-    "ts": 1798471209542
+    "ts": 1798472149973
   },
   "Swiggy Instamart__Nawada__Disano Chocolate Creamy Peanut Butter  (350 g)": {
     "price": 100,
-    "ts": 1798471209542
+    "ts": 1798472149973
   },
   "Swiggy Instamart__Nawada__Disano Chocolate Crunchy Peanut Butter  (350 g)": {
     "price": 125,
@@ -93,7 +93,7 @@
   },
   "Swiggy Instamart__Nawada__Disano Peanut Butter Creamy (924 g)": {
     "price": 225,
-    "ts": 1798471209542
+    "ts": 1798472149973
   },
   "Swiggy Instamart__Gurgaon (S2)__Milky Mist High Protein Low Fat Paneer (200 g x 2)": 184,
   "Swiggy Instamart__Gurgaon (S2)__Milky Mist High Protein Low Fat Paneer (200 g)": 92,
@@ -118,7 +118,7 @@
   "Swiggy Instamart__Gurgaon (S1)__GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)": 49,
   "Swiggy Instamart__Nawada__GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)": {
     "price": 49,
-    "ts": 1798471209542
+    "ts": 1798472149973
   },
   "Swiggy Instamart__Gurgaon (S2)__GNC Protein Wafer Bar- 40g | Chocolate | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)": 49,
   "Swiggy Instamart__Gurgaon (S2)__GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)": 49,
@@ -244,6 +244,22 @@
   "Swiggy Instamart__Nawada__Epigamia No Added Sugar Greek Yogurt - Mixed Berries (85 g)": 45,
   "Swiggy Instamart__Aya Nagar__Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)": {
     "price": 204,
-    "ts": 1798471209542
+    "ts": 1798472149973
+  },
+  "Swiggy Instamart__Gurgaon (S1)__Superplum Banana (4 Pieces)": {
+    "price": 19,
+    "ts": 1798472149973
+  },
+  "Swiggy Instamart__Gurgaon (S1)__Robusta Banana (Kela) (4 Pieces)": {
+    "price": 20,
+    "ts": 1798472149973
+  },
+  "Swiggy Instamart__Gurgaon (S1)__Baby Banana (Kela) (4 Pieces)": {
+    "price": 20,
+    "ts": 1798472149973
+  },
+  "Swiggy Instamart__Gurgaon (S2)__Baby Banana (Kela) (4 Pieces)": {
+    "price": 20,
+    "ts": 1798472149973
   }
 }
