@@ -15,10 +15,7 @@ const TARGETS = [
   { keyword: "Peanut Butter", minDiscount: 50 },
   { keyword: "High Protein Eggs", minDiscount: 55 },
   { keyword: "Kiwi", minDiscount: 65 },
-  { keyword: "Banana", minDiscount: 65 },
-  { keyword: "High Protein Chips", minDiscount: 59 },
-  { keyword: "Lays", minDiscount: 59 },
-  { keyword: "Fruits", minDiscount: 70 },
+  { keyword: "Banana", minDiscount: 60 },
 ];
 
 // All 4 Instamart stores active 24/7 (Aya Nagar time limit removed)
