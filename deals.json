@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T01:13:52.684Z",
-  "count": 23,
+  "lastUpdated": "2026-12-28T01:53:20.327Z",
+  "count": 24,
   "deals": [
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -15,7 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-28T01:06:10.786Z"
+      "updatedAt": "2026-12-28T01:45:34.986Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -30,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-28T01:09:15.054Z"
+      "updatedAt": "2026-12-28T01:48:39.991Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -45,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-28T01:12:18.604Z"
+      "updatedAt": "2026-12-28T01:51:45.351Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -60,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-28T01:02:44.517Z"
+      "updatedAt": "2026-12-28T01:42:05.988Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -75,7 +75,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-28T01:05:47.819Z"
+      "updatedAt": "2026-12-28T01:45:11.312Z"
+    },
+    {
+      "name": "Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 50,
+      "city": "Aya Nagar",
+      "platform": "Swiggy Instamart",
+      "mrp": 426,
+      "sell": 204,
+      "disc": 52.1,
+      "saved": 222,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
+      "updatedAt": "2026-12-28T01:42:05.988Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -90,7 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-28T01:06:33.556Z"
+      "updatedAt": "2026-12-28T01:45:58.429Z"
     },
     {
       "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
@@ -105,7 +120,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-28T01:03:07.553Z"
+      "updatedAt": "2026-12-28T01:42:29.672Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -120,7 +135,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-28T01:03:30.350Z"
+      "updatedAt": "2026-12-28T01:42:52.532Z"
     },
     {
       "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
@@ -135,7 +150,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-28T01:06:10.786Z"
+      "updatedAt": "2026-12-28T01:45:34.986Z"
     },
     {
       "name": "Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1 kg)",
@@ -150,7 +165,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Whey%20Protein%20Powder",
-      "updatedAt": "2026-12-28T01:06:10.786Z"
+      "updatedAt": "2026-12-28T01:45:34.987Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -165,7 +180,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-28T01:06:33.556Z"
+      "updatedAt": "2026-12-28T01:45:58.429Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -180,7 +195,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-28T01:06:33.557Z"
+      "updatedAt": "2026-12-28T01:45:58.430Z"
     },
     {
       "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
@@ -195,7 +210,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-28T01:09:15.054Z"
+      "updatedAt": "2026-12-28T01:48:39.991Z"
     },
     {
       "name": "Foodstrong Whey Protein Powder (Concentrate + Isolate) Almond Chocolate (1 kg)",
@@ -210,7 +225,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Whey%20Protein%20Powder",
-      "updatedAt": "2026-12-28T01:09:15.054Z"
+      "updatedAt": "2026-12-28T01:48:39.991Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -225,7 +240,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-28T01:09:37.917Z"
+      "updatedAt": "2026-12-28T01:49:03.317Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -240,7 +255,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-28T01:09:37.917Z"
+      "updatedAt": "2026-12-28T01:49:03.317Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -255,7 +270,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-28T01:09:37.917Z"
+      "updatedAt": "2026-12-28T01:49:03.317Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -270,7 +285,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-28T01:09:37.918Z"
+      "updatedAt": "2026-12-28T01:49:03.318Z"
     },
     {
       "name": "NAKPRO NUTRITION Impact Whey Protein Isolate & Concentrate | 24g Protein | Chocolate | Trustified Certified (1 kg)",
@@ -285,7 +300,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=NAKPRO%20NUTRITION%20Impact%20Whey%20Protein%20Isolate%20%26%20Concentrate%20%7C%2024g%20Protein%20%7C%20Chocolate%20%7C%20Trustified%20Certified",
-      "updatedAt": "2026-12-28T01:12:18.603Z"
+      "updatedAt": "2026-12-28T01:51:45.350Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -300,7 +315,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-28T01:12:41.887Z"
+      "updatedAt": "2026-12-28T01:52:08.876Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -315,7 +330,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-28T01:12:41.888Z"
+      "updatedAt": "2026-12-28T01:52:08.876Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -330,7 +345,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-28T01:12:41.888Z"
+      "updatedAt": "2026-12-28T01:52:08.877Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -345,7 +360,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-28T01:12:41.888Z"
+      "updatedAt": "2026-12-28T01:52:08.877Z"
     }
   ]
 }

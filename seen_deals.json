@@ -85,11 +85,11 @@
   },
   "Swiggy Instamart__Nawada__Disano Chocolate Creamy Peanut Butter  (350 g)": {
     "price": 125,
-    "ts": 1798398843466
+    "ts": 1798422797347
   },
   "Swiggy Instamart__Nawada__Disano Chocolate Crunchy Peanut Butter  (350 g)": {
     "price": 125,
-    "ts": 1798398843466
+    "ts": 1798422797347
   },
   "Swiggy Instamart__Nawada__Disano Peanut Butter Creamy (924 g)": {
     "price": 225,
@@ -238,5 +238,9 @@
   "Swiggy Instamart__Gurgaon (S1)__Epigamia Greek Yogurt Smoothie - Blueberry (180 ml x 2)": 104,
   "Swiggy Instamart__Gurgaon (S1)__Epigamia Greek Yogurt Smoothie - Blueberry (180 ml x 3)": 156,
   "Swiggy Instamart__Gurgaon (S1)__Epigamia Greek Yogurt Smoothie - Blueberry (180 ml)": 52,
-  "Swiggy Instamart__Nawada__Epigamia No Added Sugar Greek Yogurt - Mixed Berries (85 g)": 45
+  "Swiggy Instamart__Nawada__Epigamia No Added Sugar Greek Yogurt - Mixed Berries (85 g)": 45,
+  "Swiggy Instamart__Aya Nagar__Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)": {
+    "price": 204,
+    "ts": 1798422797347
+  }
 }
