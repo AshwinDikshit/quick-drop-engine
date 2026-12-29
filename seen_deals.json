@@ -254,19 +254,23 @@
     "ts": 1798472923831
   },
   "Swiggy Instamart__Gurgaon (S1)__Robusta Banana (Kela) (4 Pieces)": {
-    "price": 20,
-    "ts": 1798472923831
+    "price": 22,
+    "ts": 1798558392349
   },
   "Swiggy Instamart__Gurgaon (S1)__Baby Banana (Kela) (4 Pieces)": {
     "price": 20,
-    "ts": 1798472923831
+    "ts": 1798558392349
   },
   "Swiggy Instamart__Gurgaon (S2)__Baby Banana (Kela) (4 Pieces)": {
     "price": 20,
-    "ts": 1798472149973
+    "ts": 1798558392349
   },
   "Swiggy Instamart__Nawada__Robusta Banana Mini Pack (Kela) (3 Pieces)": {
     "price": 21,
     "ts": 1798473680151
+  },
+  "Swiggy Instamart__Gurgaon (S2)__Raw Banana (Kachha Kela) (2 Pieces)": {
+    "price": 10,
+    "ts": 1798558392349
   }
 }
