@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T17:13:52.660Z",
-  "count": 24,
+  "lastUpdated": "2026-12-29T17:33:08.570Z",
+  "count": 22,
   "deals": [
     {
       "name": "Robusta Banana (Kela) (4 Pieces)",
@@ -15,7 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Robusta%20Banana",
-      "updatedAt": "2026-12-29T17:10:36.953Z"
+      "updatedAt": "2026-12-29T17:30:04.102Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -30,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-29T17:06:02.249Z"
+      "updatedAt": "2026-12-29T17:25:28.447Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -45,7 +45,52 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-29T17:09:05.938Z"
+      "updatedAt": "2026-12-29T17:28:32.188Z"
+    },
+    {
+      "name": "Baby Banana (Kela) (4 Pieces)",
+      "aisle": "Banana",
+      "minDiscount": 60,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 53,
+      "sell": 20,
+      "disc": 62.3,
+      "saved": 33,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Baby%20Banana",
+      "updatedAt": "2026-12-29T17:27:00.091Z"
+    },
+    {
+      "name": "Baby Banana (Kela) (4 Pieces)",
+      "aisle": "Banana",
+      "minDiscount": 60,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 53,
+      "sell": 20,
+      "disc": 62.3,
+      "saved": 33,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Baby%20Banana",
+      "updatedAt": "2026-12-29T17:30:04.102Z"
+    },
+    {
+      "name": "Baby Banana (Kela) (4 Pieces)",
+      "aisle": "Banana",
+      "minDiscount": 60,
+      "city": "Gurgaon (S2)",
+      "platform": "Swiggy Instamart",
+      "mrp": 53,
+      "sell": 20,
+      "disc": 62.3,
+      "saved": 33,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Baby%20Banana",
+      "updatedAt": "2026-12-29T17:33:08.521Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -54,58 +99,13 @@
       "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
       "mrp": 249,
-      "sell": 89,
-      "disc": 64.3,
-      "saved": 160,
+      "sell": 96,
+      "disc": 61.4,
+      "saved": 153,
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-29T17:12:09.656Z"
-    },
-    {
-      "name": "Baby Banana (Kela) (4 Pieces)",
-      "aisle": "Banana",
-      "minDiscount": 60,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 53,
-      "sell": 20,
-      "disc": 62.3,
-      "saved": 33,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Baby%20Banana",
-      "updatedAt": "2026-12-29T17:07:33.869Z"
-    },
-    {
-      "name": "Baby Banana (Kela) (4 Pieces)",
-      "aisle": "Banana",
-      "minDiscount": 60,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 53,
-      "sell": 20,
-      "disc": 62.3,
-      "saved": 33,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Baby%20Banana",
-      "updatedAt": "2026-12-29T17:10:36.953Z"
-    },
-    {
-      "name": "Baby Banana (Kela) (4 Pieces)",
-      "aisle": "Banana",
-      "minDiscount": 60,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 53,
-      "sell": 20,
-      "disc": 62.3,
-      "saved": 33,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Baby%20Banana",
-      "updatedAt": "2026-12-29T17:13:41.138Z"
+      "updatedAt": "2026-12-29T17:31:36.584Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -120,7 +120,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-29T17:06:25.061Z"
+      "updatedAt": "2026-12-29T17:25:51.286Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -135,22 +135,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-29T17:09:28.765Z"
-    },
-    {
-      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 50,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 100,
-      "disc": 60,
-      "saved": 150,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-29T17:12:32.436Z"
+      "updatedAt": "2026-12-29T17:28:55.654Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -165,22 +150,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-29T17:02:35.827Z"
+      "updatedAt": "2026-12-29T17:22:02.237Z"
     },
     {
-      "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
-      "aisle": "Protein Bar",
+      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
+      "aisle": "Peanut Butter",
       "minDiscount": 50,
-      "city": "Nawada",
+      "city": "Gurgaon (S2)",
       "platform": "Swiggy Instamart",
-      "mrp": 120,
-      "sell": 49,
-      "disc": 59.2,
-      "saved": 71,
+      "mrp": 250,
+      "sell": 107,
+      "disc": 57.2,
+      "saved": 143,
       "stock": "Available",
       "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-29T17:05:38.655Z"
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
+      "updatedAt": "2026-12-29T17:31:59.963Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -195,7 +180,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-29T17:06:25.061Z"
+      "updatedAt": "2026-12-29T17:25:51.286Z"
     },
     {
       "name": "Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
@@ -210,22 +195,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
-      "updatedAt": "2026-12-29T17:02:35.827Z"
-    },
-    {
-      "name": "Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)",
-      "aisle": "Whey Protein",
-      "minDiscount": 50,
-      "city": "Gurgaon (S2)",
-      "platform": "Swiggy Instamart",
-      "mrp": 6649,
-      "sell": 3299,
-      "disc": 50.4,
-      "saved": 3350,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Performance%20Whey%20Protein%20Cold%20Coffee%201%20KG",
-      "updatedAt": "2026-12-29T17:12:09.656Z"
+      "updatedAt": "2026-12-29T17:22:02.237Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -240,7 +210,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-29T17:03:21.865Z"
+      "updatedAt": "2026-12-29T17:22:48.027Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter , Jar (924 g)",
@@ -255,7 +225,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter%20%2C%20Jar",
-      "updatedAt": "2026-12-29T17:06:25.061Z"
+      "updatedAt": "2026-12-29T17:25:51.286Z"
     },
     {
       "name": "Disano Peanut Butter Creamy (924 g)",
@@ -270,7 +240,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-29T17:06:25.061Z"
+      "updatedAt": "2026-12-29T17:25:51.286Z"
     },
     {
       "name": "Disano Peanut Butter Creamy (924 g)",
@@ -285,7 +255,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-29T17:09:28.764Z"
+      "updatedAt": "2026-12-29T17:28:55.654Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -300,7 +270,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-29T17:09:28.765Z"
+      "updatedAt": "2026-12-29T17:28:55.654Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -315,7 +285,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-29T17:09:28.765Z"
+      "updatedAt": "2026-12-29T17:28:55.654Z"
     },
     {
       "name": "Disano Peanut Butter Creamy (924 g)",
@@ -330,7 +300,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2026-12-29T17:12:32.436Z"
+      "updatedAt": "2026-12-29T17:31:59.963Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter Jar (924 g)",
@@ -345,7 +315,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter%20Jar",
-      "updatedAt": "2026-12-29T17:12:32.436Z"
+      "updatedAt": "2026-12-29T17:31:59.963Z"
     },
     {
       "name": "Disano Chocolate Crunchy Peanut Butter  (350 g)",
@@ -360,7 +330,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Crunchy%20Peanut%20Butter",
-      "updatedAt": "2026-12-29T17:12:32.436Z"
+      "updatedAt": "2026-12-29T17:31:59.963Z"
     }
   ]
 }
