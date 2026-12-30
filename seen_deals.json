@@ -141,7 +141,7 @@
   "Swiggy Instamart__Nawada__Abbie's Peanut Butter Creamy (S) (340 g)": 130,
   "Swiggy Instamart__Gurgaon (S1)__Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)": {
     "price": 89,
-    "ts": 1798589648961
+    "ts": 1798613996735
   },
   "Swiggy Instamart__Gurgaon (S1)__Epigamia Greek Yogurt - Natural (400 g x 3)": 448,
   "Swiggy Instamart__Gurgaon (S2)__Epigamia Greek Yogurt - Natural (400 g x 3)": 448,
@@ -290,5 +290,21 @@
   "Swiggy Instamart__Nawada__Baby Banana (Kela) (4 Pieces)": {
     "price": 20,
     "ts": 1798559606169
+  },
+  "Swiggy Instamart__Nawada__Eat Better Co 12g Pizza Party Protein chips (52 g)": {
+    "price": 19,
+    "ts": 1798613585269
+  },
+  "Swiggy Instamart__Nawada__Eat Better Co 12g Protein Pudina Punch Chips (52 g)": {
+    "price": 19,
+    "ts": 1798613585269
+  },
+  "Swiggy Instamart__Gurgaon (S1)__Eat Better Co 12g Pizza Party Protein chips (52 g)": {
+    "price": 19,
+    "ts": 1798613996735
+  },
+  "Swiggy Instamart__Gurgaon (S1)__Eat Better Co 12g Protein Pudina Punch Chips (52 g)": {
+    "price": 19,
+    "ts": 1798613996735
   }
 }
