@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 import fs from 'fs';
 
 // ==========================================
-// 1. CONTROL PANEL (Your 8 Products + Custom %)
+// 1. CONTROL PANEL (9 Targets × 4 Stores)
 // ==========================================
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
@@ -14,20 +14,33 @@ const TARGETS = [
   { keyword: "Whey Protein", minDiscount: 50 },
   { keyword: "Peanut Butter", minDiscount: 50 },
   { keyword: "High Protein Eggs", minDiscount: 55 },
-  { keyword: "Kiwi", minDiscount: 65 },
-  { keyword: "Banana", minDiscount: 60 },
+  { keyword: "Protein Chips", minDiscount: 59 },
+  { keyword: "Lays", minDiscount: 59 },
+  {
+    keyword: "Fruits",
+    minDiscount: 60,       // Change to 61 if you want strictly >60%
+    pages: 2,              // Scans page 1 + page 2 so Kiwi/seasonal fruits aren't cut off
+    skipNameFilter: true,  // Matches all fresh fruits even without "fruit" in title
+    excludeWords: [
+      "juice", "jam", "cake", "candy", "jelly", "biscuit", "cookie", "rusk",
+      "face", "wash", "cream", "soap", "shampoo", "scrub", "serum", "mask", "lotion",
+      "drink", "squash", "syrup", "tea", "ice", "curd",
+      "milk", "shake", "dry", "nut", "nuts", "almond", "cashew", "raisin", "pistachio",
+      "walnut", "muesli", "oats", "cereal", "chocolate", "toffee", "gummy", "gum",
+      "pickle", "chutney", "sauce", "vinegar", "powder", "bar", "chips", "wafer"
+    ],
+  },
 ];
 
-// All 4 Instamart stores active 24/7 (Aya Nagar time limit removed)
+// All 4 Instamart stores active 24/7
 const INSTAMART_STORES = [
   { name: "Aya Nagar", storeId: "1404592", secondaryStoreId: "1404592" },
   { name: "Nawada", storeId: "1405027", secondaryStoreId: "1405027" },
   { name: "Gurgaon (S1)", storeId: "1402609", secondaryStoreId: "1395428" },
-  { name: "Gurgaon (S2)", storeId: "1395428", secondaryStoreId: "1402609" },
 ];
 
 const AYA_NAGAR_GPS = { lat: 28.4795041, lon: 77.1295325 };
-const INSTAMART_COOLDOWN_MS = 22000; // Beats Swiggy's 3-req/min rate limit
+const INSTAMART_COOLDOWN_MS = 22000; // Safe pace under Swiggy's 3-req/min cap
 const ALERT_COOLDOWN_HOURS = 6;      // Re-alerts same deal if still live after 6 hrs
 const SEEN_FILE = 'seen_deals.json';
 const DEALS_FILE = 'deals.json';
@@ -38,32 +51,69 @@ const DEALS_FILE = 'deals.json';
 function normalize(s) {
   return String(s || '')
     .toLowerCase()
+    .replace(/['’]/g, '') // Turns "Lay's" cleanly into "lays"
     .replace(/yoghurt/g, 'yogurt')
     .replace(/[^a-z0-9\s]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
 
-// Checks that EVERY word in your keyword exists ANYWHERE inside the item name
-// (handles singular/plural like egg/eggs, kiwi/kiwis, banana/bananas)
-function matchesKeyword(productName, kw) {
-  const normName = normalize(productName);
-  const tokens = normalize(kw).split(' ').filter(Boolean);
+function matchesTarget(searchableText, displayName, target) {
+  const normSearch = normalize(searchableText);
+  const normDisplay = normalize(displayName);
+
+  if (target.excludeWords && target.excludeWords.length > 0) {
+    const blocked = target.excludeWords.some((w) => {
+      const re = new RegExp(`\\b${w}\\b`, 'i');
+      return re.test(normDisplay);
+    });
+    if (blocked) return false;
+  }
+
+  if (target.skipNameFilter) return true;
+
+  const tokens = normalize(target.keyword).split(' ').filter(Boolean);
   return tokens.every((t) => {
-    const singular = t.endsWith('s') && t.length > 3 ? t.slice(0, -1) : t;
-    return normName.includes(t) || normName.includes(singular);
+    // Strip trailing 's' for plurals (eggs -> egg, chips -> chip) while keeping "lays" intact
+    const singular = t.endsWith('s') && t.length > 3 && t !== 'lays' ? t.slice(0, -1) : t;
+    return normSearch.includes(t) || normSearch.includes(singular);
   });
 }
 
 function extractNum(val) {
-  if (typeof val === 'number') return val;
-  if (typeof val === 'string') return parseFloat(val.replace(/[^0-9.]/g, '')) || 0;
+  if (typeof val === 'number') return Number.isFinite(val) ? val : 0;
+  if (typeof val === 'string') {
+    const m = val.replace(/,/g, '').match(/\d+(\.\d+)?/);
+    return m ? parseFloat(m[0]) : 0;
+  }
   if (val && typeof val === 'object') {
-    for (const k of ['text', 'units', 'value', 'amount', 'mrp', 'offerPrice', 'offer_price', 'storePrice', 'store_price']) {
-      if (val[k] !== undefined) return extractNum(val[k]);
+    if (val.units !== undefined) {
+      const u = extractNum(val.units);
+      const n = val.nanos ? Number(val.nanos) / 1e9 : 0;
+      return u + n;
+    }
+    for (const k of ['text', 'value', 'amount', 'mrp', 'offerPrice', 'offer_price', 'storePrice', 'store_price']) {
+      if (val[k] !== undefined) {
+        const num = extractNum(val[k]);
+        if (num > 0) return num;
+      }
     }
   }
   return 0;
+}
+
+function getBestSellPrice(priceObj) {
+  if (!priceObj || typeof priceObj !== 'object') return 0;
+  const candidates = [
+    extractNum(priceObj.offerPrice),
+    extractNum(priceObj.offer_price),
+    extractNum(priceObj.storePrice),
+    extractNum(priceObj.store_price),
+    extractNum(priceObj.sellingPrice),
+    extractNum(priceObj.selling_price),
+    extractNum(priceObj.price),
+  ].filter((n) => n > 0);
+  return candidates.length > 0 ? Math.min(...candidates) : 0;
 }
 
 function escapeHtml(str = '') {
@@ -108,7 +158,7 @@ async function sendTelegramAlert(deal) {
 // 3. SWIGGY INSTAMART SCANNER (24/7)
 // ==========================================
 async function scanInstamart(browser, cleanUA) {
-  console.log("\n🟠 === SWIGGY INSTAMART (24/7 — 4 Stores × 8 Targets) ===");
+  console.log(`\n🟠 === SWIGGY INSTAMART (24/7 — ${INSTAMART_STORES.length} Stores × ${TARGETS.length} Targets) ===`);
   const deals = [];
 
   const context = await browser.newContext({
@@ -144,16 +194,21 @@ async function scanInstamart(browser, cleanUA) {
   ]);
 
   const page = await context.newPage();
-  try {
-    await page.goto('https://instamart.in/', { waitUntil: 'networkidle', timeout: 30000 });
-  } catch (e) {
-    // Analytics scripts keep network open; safe to continue
-  }
-  await page.waitForTimeout(4000);
 
-  const fetchSearch = async (store, target) => {
-    return await page.evaluate(async ({ store, target }) => {
-      const url = `${window.location.origin}/api/instamart/search/v2?offset=0&ageConsent=false&voiceSearchTrackingId=&storeId=${store.storeId}&primaryStoreId=${store.storeId}&secondaryStoreId=${store.secondaryStoreId}`;
+  const warmSession = async () => {
+    try {
+      await page.goto('https://instamart.in/', { waitUntil: 'networkidle', timeout: 30000 });
+    } catch (e) {
+      // Analytics scripts keep network open; safe to continue
+    }
+    await page.waitForTimeout(4000);
+  };
+
+  await warmSession();
+
+  const fetchSearch = async (store, keyword, pageIdx, searchOffset) => {
+    return await page.evaluate(async ({ store, keyword, pageIdx, searchOffset }) => {
+      const url = `${window.location.origin}/api/instamart/search/v2?offset=${pageIdx}&ageConsent=false&voiceSearchTrackingId=&storeId=${store.storeId}&primaryStoreId=${store.storeId}&secondaryStoreId=${store.secondaryStoreId}`;
       try {
         const r = await fetch(url, {
           method: 'POST',
@@ -167,8 +222,8 @@ async function scanInstamart(browser, cleanUA) {
           body: JSON.stringify({
             facets: [],
             sortAttribute: "",
-            query: target.keyword.toLowerCase(),
-            search_results_offset: "0",
+            query: keyword.toLowerCase(),
+            search_results_offset: String(searchOffset),
             page_type: "INSTAMART_SEARCH_PAGE",
             is_pre_search_tag: false,
           }),
@@ -181,70 +236,97 @@ async function scanInstamart(browser, cleanUA) {
       } catch (e) {
         return { ok: false, status: `ERR: ${e.message}`, raw: null };
       }
-    }, { store, target });
+    }, { store, keyword, pageIdx, searchOffset });
   };
 
   let isFirstRequest = true;
 
-  for (const store of INSTAMART_STORES) {
+  for (let sIdx = 0; sIdx < INSTAMART_STORES.length; sIdx++) {
+    const store = INSTAMART_STORES[sIdx];
+
+    // Refresh session halfway through so AWS WAF token stays fresh across long runs
+    if (sIdx === 2) {
+      console.log("\n   🔄 Refreshing Instamart session token before Gurgaon stores...");
+      await warmSession();
+    }
+
     console.log(`\n   📍 Store: ${store.name} (#${store.storeId})`);
 
     for (const target of TARGETS) {
-      if (!isFirstRequest) {
-        await page.waitForTimeout(INSTAMART_COOLDOWN_MS);
-      }
-      isFirstRequest = false;
-
-      let res = await fetchSearch(store, target);
-      if (!res.ok) {
-        console.log(`      ⏳ Rate limit (${res.status}) — cooling 25s & retrying...`);
-        await page.waitForTimeout(25000);
-        res = await fetchSearch(store, target);
-      }
-
+      const maxPages = target.pages || 1;
+      let searchOffset = "0";
       let matchedCount = 0;
       let oosCount = 0;
       let hitCount = 0;
-      let bestSample = '';
-      let bestDisc = -1;
+      const topMatches = [];
+      const seenInTarget = new Set();
+      const statusLogs = [];
 
-      if (res.ok && res.raw) {
+      for (let pageIdx = 0; pageIdx < maxPages; pageIdx++) {
+        if (!isFirstRequest) {
+          await page.waitForTimeout(INSTAMART_COOLDOWN_MS);
+        }
+        isFirstRequest = false;
+
+        let res = await fetchSearch(store, target.keyword, pageIdx, searchOffset);
+        if (!res.ok) {
+          console.log(`      ⏳ Short/rate-limit reply on "${target.keyword}" p${pageIdx} (${res.status}) — cooling 25s & retrying...`);
+          await page.waitForTimeout(25000);
+          res = await fetchSearch(store, target.keyword, pageIdx, searchOffset);
+        }
+
+        statusLogs.push(`p${pageIdx}:${res.status}`);
+        if (!res.ok || !res.raw) break;
+
         const hunt = (node) => {
           if (!node || typeof node !== 'object') return;
           if (Array.isArray(node.variations)) {
             const baseName = node.displayName || node.display_name || node.name || '';
+            const parentBrand = node.brand || node.brandName || node.brand_name || '';
+
             for (const v of node.variations) {
               if (!v || typeof v !== 'object') continue;
               const p = v.price || v;
               const mrp = extractNum(p.mrp);
-              const sell = extractNum(p.offerPrice ?? p.offer_price ?? p.storePrice ?? p.store_price ?? p.price);
+              const sell = getBestSellPrice(p);
               const qty = v.skuQuantityWithCombo || v.sku_quantity_with_combo || v.quantityDescription || v.quantity || '';
 
-              // Keep BOTH parent product name + variation name so words like "Kiwi" are never lost
+              const brand = v.brand || v.brandName || v.brand_name || parentBrand || '';
               const vName = v.displayName || v.display_name || '';
+              const shortDesc = v.shortDescription || v.short_description || v.meta?.shortDescription || '';
+
               let fullName = baseName;
               if (vName && !normalize(vName).includes(normalize(baseName))) {
                 fullName = baseName ? `${baseName} ${vName}` : vName;
               } else if (vName) {
                 fullName = vName;
               }
-              const name = `${fullName || 'Unknown'} (${qty})`.replace(/\(\s*\)/g, '').trim();
+              if (brand && !normalize(fullName).includes(normalize(brand))) {
+                fullName = `${brand} ${fullName}`.trim();
+              }
 
-              const inStock = v.inventory ? (v.inventory.inStock ?? v.inventory.in_stock ?? true) : true;
-              const stockQty = v.inventory?.total ?? 'Available';
+              const name = `${fullName || 'Unknown'} (${qty})`.replace(/\(\s*\)/g, '').trim();
+              const searchable = `${fullName} ${shortDesc} ${qty}`;
+
+              const inv = v.inventory || {};
+              const inStock = (inv.inStock ?? inv.in_stock ?? v.inStock ?? v.in_stock ?? v.is_avail ?? v.isAvail ?? true) !== false;
+              const stockQty = inv.total ?? 'Available';
               const imgId = Array.isArray(v.images) && v.images[0] ? v.images[0] : '';
 
-              if (matchesKeyword(name, target.keyword) && mrp > 0 && sell > 0) {
+              if (matchesTarget(searchable, name, target) && mrp > 0 && sell > 0) {
+                const dedupKey = `${name}_${sell}`;
+                if (seenInTarget.has(dedupKey)) continue;
+                seenInTarget.add(dedupKey);
+
                 if (!inStock) {
                   oosCount++;
                   continue;
                 }
+
                 matchedCount++;
                 const disc = Math.round(((mrp - sell) / mrp) * 1000) / 10;
-                if (disc > bestDisc) {
-                  bestDisc = disc;
-                  bestSample = `${name} ₹${sell}/${mrp} (${disc}%)`;
-                }
+                topMatches.push({ name, sell: Math.round(sell), mrp: Math.round(mrp), disc });
+
                 if (sell < mrp && disc >= target.minDiscount) {
                   hitCount++;
                   const cleanQ = name.split('(')[0].trim();
@@ -270,10 +352,25 @@ async function scanInstamart(browser, cleanUA) {
           }
           for (const k of Object.keys(node)) hunt(node[k]);
         };
+
         hunt(res.raw);
+
+        // Read Instamart's next offset for page 2 (only runs for targets with pages: 2)
+        const nextOff = res.raw?.data?.searchResultsOffset || res.raw?.data?.pageOffset?.nextOffset;
+        if (nextOff && String(nextOff) !== "0" && String(nextOff) !== String(searchOffset)) {
+          searchOffset = String(nextOff);
+        } else {
+          break;
+        }
       }
 
-      console.log(`      🔎 "${target.keyword}" (≥${target.minDiscount}%) -> ${res.status} | In-Stock: ${matchedCount} (OOS: ${oosCount}) | Hits: ${hitCount}${bestSample ? ` | Best: ${bestSample}` : ''}`);
+      topMatches.sort((a, b) => b.disc - a.disc);
+      const topSummary = topMatches
+        .slice(0, 2)
+        .map((m) => `${m.name} ₹${m.sell}/${m.mrp} (${m.disc}%)`)
+        .join(' | ');
+
+      console.log(`      🔎 "${target.keyword}" (≥${target.minDiscount}%) -> [${statusLogs.join(', ')}] | In-Stock: ${matchedCount} (OOS: ${oosCount}) | Hits: ${hitCount}${topSummary ? ` | Top: ${topSummary}` : ''}`);
     }
   }
 
@@ -363,4 +460,5 @@ run().catch((err) => {
   process.exit(1);
 });
 
+// === END OF FILE ===
 // === END OF FILE ===
