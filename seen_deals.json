@@ -5,7 +5,7 @@
   "Swiggy Instamart__Gurgaon (S2)__NOICE Chocolate Chip Whey Protein Bar (10g Protein, 140 Calories, Date Sweetened) (40 g)": 29,
   "Swiggy Instamart__Nawada__Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)": {
     "price": 89,
-    "ts": 1798589648961
+    "ts": 1798611369972
   },
   "Swiggy Instamart__Aya Nagar__Disano Chocolate Crunchy Peanut Butter  (350 g)": {
     "price": 125,
@@ -106,7 +106,7 @@
   "Swiggy Instamart__Gurgaon (S1)__Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)": 3277,
   "Swiggy Instamart__Gurgaon (S2)__Avvatar Performance Whey Protein Cold Coffee 1 KG (1 kg)": {
     "price": 3299,
-    "ts": 1798610030151
+    "ts": 1798611369972
   },
   "Swiggy Instamart__Gurgaon (S2)__Avvatar Whey Protein Chocolate Hazelnut 1 KG (1 kg)": 4505,
   "Swiggy Instamart__Gurgaon (S1)__Fitspire Fit Super Whey Protein- Gourmet Coffee (1 kg)": 1600,
@@ -149,7 +149,7 @@
   "Swiggy Instamart__Gurgaon (S2)__Epigamia Greek Yogurt - Natural (400 g x 2)": 299,
   "Swiggy Instamart__Gurgaon (S2)__Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)": {
     "price": 89,
-    "ts": 1798610030151
+    "ts": 1798611369972
   },
   "Swiggy Instamart__Gurgaon (S2)__NOICE High Protein Paneer (50g Protein Per Pack) (200 g x 2)": 98,
   "Swiggy Instamart__Gurgaon (S2)__NOICE High Protein Paneer (50g Protein Per Pack) (200 g)": 49,
@@ -165,8 +165,14 @@
   "Swiggy Instamart__Nawada__The Whole Truth Mocha Millet Protein Bar (55 g)": 86,
   "Swiggy Instamart__Nawada__NOICE High Protein Paneer (50g Protein Per Pack) (200 g x 2)": 98,
   "Swiggy Instamart__Nawada__NOICE High Protein Paneer (50g Protein Per Pack) (200 g)": 49,
-  "Swiggy Instamart__Gurgaon (S1)__NOICE High Protein Paneer (50g Protein Per Pack) (200 g x 2)": 98,
-  "Swiggy Instamart__Gurgaon (S1)__NOICE High Protein Paneer (50g Protein Per Pack) (200 g)": 49,
+  "Swiggy Instamart__Gurgaon (S1)__NOICE High Protein Paneer (50g Protein Per Pack) (200 g x 2)": {
+    "price": 98,
+    "ts": 1798611369972
+  },
+  "Swiggy Instamart__Gurgaon (S1)__NOICE High Protein Paneer (50g Protein Per Pack) (200 g)": {
+    "price": 49,
+    "ts": 1798611369972
+  },
   "Swiggy Instamart__Gurgaon (S1)__NOICE Coconut Almond Whey Protein Bar (10g Protein, 139 Calories, Date Sweetened) (40 g)": 30,
   "Swiggy Instamart__Gurgaon (S2)__NOICE Coconut Almond Whey Protein Bar (10g Protein, 139 Calories, Date Sweetened) (40 g)": 30,
   "Swiggy Instamart__Gurgaon (S1)__NOICE Chocolate Fudge Whey Protein Bar (10g Protein, Zero Added Sugar, 146 Calories) (40 g)": 31,
