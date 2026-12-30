@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 import fs from 'fs';
 
 // ==========================================
-// 1. CONTROL PANEL (9 Targets × 4 Stores)
+// 1. CONTROL PANEL (9 Targets × 3 Stores)
 // ==========================================
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
@@ -12,27 +12,27 @@ const TARGETS = [
   { keyword: "Greek Yogurt", minDiscount: 50 },
   { keyword: "Protein Bar", minDiscount: 50 },
   { keyword: "Whey Protein", minDiscount: 50 },
-  { keyword: "Peanut Butter", minDiscount: 50 },
-  { keyword: "High Protein Eggs", minDiscount: 55 },
+  { keyword: "Peanut Butter", minDiscount: 55 },
+  { keyword: "High Protein Eggs", minDiscount: 50 },
   { keyword: "Protein Chips", minDiscount: 59 },
   { keyword: "Lays", minDiscount: 59 },
   {
     keyword: "Fruits",
-    minDiscount: 60,       // Change to 61 if you want strictly >60%
-    pages: 2,              // Scans page 1 + page 2 so Kiwi/seasonal fruits aren't cut off
-    skipNameFilter: true,  // Matches all fresh fruits even without "fruit" in title
+    minDiscount: 60,
+    pages: 2,
+    skipNameFilter: true,
     excludeWords: [
       "juice", "jam", "cake", "candy", "jelly", "biscuit", "cookie", "rusk",
       "face", "wash", "cream", "soap", "shampoo", "scrub", "serum", "mask", "lotion",
       "drink", "squash", "syrup", "tea", "ice", "curd",
       "milk", "shake", "dry", "nut", "nuts", "almond", "cashew", "raisin", "pistachio",
       "walnut", "muesli", "oats", "cereal", "chocolate", "toffee", "gummy", "gum",
-      "pickle", "chutney", "sauce", "vinegar", "powder", "bar", "chips", "wafer"
+      "pickle", "chutney", "sauce", "vinegar", "powder", "bar", "wafer"
     ],
   },
 ];
 
-// All 4 Instamart stores active 24/7
+// Scanned AND alerted in this exact order — Aya Nagar hits Telegram first!
 const INSTAMART_STORES = [
   { name: "Aya Nagar", storeId: "1404592", secondaryStoreId: "1404592" },
   { name: "Nawada", storeId: "1405027", secondaryStoreId: "1405027" },
@@ -40,8 +40,8 @@ const INSTAMART_STORES = [
 ];
 
 const AYA_NAGAR_GPS = { lat: 28.4795041, lon: 77.1295325 };
-const INSTAMART_COOLDOWN_MS = 22000; // Safe pace under Swiggy's 3-req/min cap
-const ALERT_COOLDOWN_HOURS = 6;      // Re-alerts same deal if still live after 6 hrs
+const INSTAMART_COOLDOWN_MS = 22000;
+const ALERT_COOLDOWN_HOURS = 6;
 const SEEN_FILE = 'seen_deals.json';
 const DEALS_FILE = 'deals.json';
 
@@ -51,7 +51,7 @@ const DEALS_FILE = 'deals.json';
 function normalize(s) {
   return String(s || '')
     .toLowerCase()
-    .replace(/['’]/g, '') // Turns "Lay's" cleanly into "lays"
+    .replace(/['’]/g, '')
     .replace(/yoghurt/g, 'yogurt')
     .replace(/[^a-z0-9\s]/g, ' ')
     .replace(/\s+/g, ' ')
@@ -74,7 +74,6 @@ function matchesTarget(searchableText, displayName, target) {
 
   const tokens = normalize(target.keyword).split(' ').filter(Boolean);
   return tokens.every((t) => {
-    // Strip trailing 's' for plurals (eggs -> egg, chips -> chip) while keeping "lays" intact
     const singular = t.endsWith('s') && t.length > 3 && t !== 'lays' ? t.slice(0, -1) : t;
     return normSearch.includes(t) || normSearch.includes(singular);
   });
@@ -155,11 +154,11 @@ async function sendTelegramAlert(deal) {
 }
 
 // ==========================================
-// 3. SWIGGY INSTAMART SCANNER (24/7)
+// 3. SWIGGY INSTAMART SCANNER (Instant Store-by-Store Alerts)
 // ==========================================
-async function scanInstamart(browser, cleanUA) {
+async function scanInstamart(browser, cleanUA, onStoreComplete) {
   console.log(`\n🟠 === SWIGGY INSTAMART (24/7 — ${INSTAMART_STORES.length} Stores × ${TARGETS.length} Targets) ===`);
-  const deals = [];
+  const allDeals = [];
 
   const context = await browser.newContext({
     viewport: { width: 1366, height: 768 },
@@ -243,10 +242,10 @@ async function scanInstamart(browser, cleanUA) {
 
   for (let sIdx = 0; sIdx < INSTAMART_STORES.length; sIdx++) {
     const store = INSTAMART_STORES[sIdx];
+    const storeDeals = [];
 
-    // Refresh session halfway through so AWS WAF token stays fresh across long runs
     if (sIdx === 2) {
-      console.log("\n   🔄 Refreshing Instamart session token before Gurgaon stores...");
+      console.log("\n   🔄 Refreshing Instamart session token before Gurgaon store...");
       await warmSession();
     }
 
@@ -330,7 +329,7 @@ async function scanInstamart(browser, cleanUA) {
                 if (sell < mrp && disc >= target.minDiscount) {
                   hitCount++;
                   const cleanQ = name.split('(')[0].trim();
-                  deals.push({
+                  storeDeals.push({
                     name,
                     aisle: target.keyword,
                     minDiscount: target.minDiscount,
@@ -355,7 +354,6 @@ async function scanInstamart(browser, cleanUA) {
 
         hunt(res.raw);
 
-        // Read Instamart's next offset for page 2 (only runs for targets with pages: 2)
         const nextOff = res.raw?.data?.searchResultsOffset || res.raw?.data?.pageOffset?.nextOffset;
         if (nextOff && String(nextOff) !== "0" && String(nextOff) !== String(searchOffset)) {
           searchOffset = String(nextOff);
@@ -372,17 +370,68 @@ async function scanInstamart(browser, cleanUA) {
 
       console.log(`      🔎 "${target.keyword}" (≥${target.minDiscount}%) -> [${statusLogs.join(', ')}] | In-Stock: ${matchedCount} (OOS: ${oosCount}) | Hits: ${hitCount}${topSummary ? ` | Top: ${topSummary}` : ''}`);
     }
+
+    // Fire Telegram alerts IMMEDIATELY as soon as this store finishes!
+    if (onStoreComplete) {
+      await onStoreComplete(store.name, storeDeals);
+    }
+    allDeals.push(...storeDeals);
   }
 
   await context.close();
-  return deals;
+  return allDeals;
 }
 
 // ==========================================
 // 4. MASTER RUNNER
 // ==========================================
 async function run() {
-  console.log("🚀 Launching QuickDrop Instamart Sniper...");
+  console.log("🚀 Launching QuickDrop Instamart Sniper (Priority Order: Aya Nagar First)...");
+
+  let seenMemory = {};
+  if (fs.existsSync(SEEN_FILE)) {
+    try {
+      seenMemory = JSON.parse(fs.readFileSync(SEEN_FILE, 'utf8'));
+    } catch (e) {
+      seenMemory = {};
+    }
+  }
+
+  const cooldownMs = ALERT_COOLDOWN_HOURS * 60 * 60 * 1000;
+  let alertsSent = 0;
+
+  const handleStoreAlerts = async (storeName, rawStoreDeals) => {
+    const storeMap = new Map();
+    for (const d of rawStoreDeals) {
+      const key = `${d.platform}__${d.city}__${d.name}`;
+      if (!storeMap.has(key) || d.sell < storeMap.get(key).sell) {
+        storeMap.set(key, d);
+      }
+    }
+    const sortedStoreDeals = Array.from(storeMap.values()).sort((a, b) => b.disc - a.disc);
+    const nowMs = Date.now();
+
+    for (const deal of sortedStoreDeals) {
+      const memKey = `${deal.platform}__${deal.city}__${deal.name}`;
+      const prev = seenMemory[memKey];
+      const prevPrice = typeof prev === 'number' ? prev : prev?.price;
+      const prevTs = typeof prev === 'number' ? 0 : (prev?.ts || 0);
+      const expired = (nowMs - prevTs) >= cooldownMs;
+
+      if (!prevPrice || expired || deal.sell < prevPrice) {
+        console.log(`   📣 Sending INSTANT alert [${storeName}]: ${deal.name} ₹${deal.sell}/${deal.mrp} (${deal.disc}%)`);
+        await sendTelegramAlert(deal);
+        seenMemory[memKey] = { price: deal.sell, ts: nowMs };
+        alertsSent++;
+        await new Promise((r) => setTimeout(r, 600));
+      } else {
+        console.log(`   🔇 Skipped [${storeName}] (already alerted at ₹${prevPrice} within ${ALERT_COOLDOWN_HOURS}h): ${deal.name} ₹${deal.sell}`);
+      }
+    }
+
+    fs.writeFileSync(SEEN_FILE, JSON.stringify(seenMemory, null, 2));
+  };
+
   const browser = await chromium.launch({
     headless: true,
     args: [
@@ -399,7 +448,7 @@ async function run() {
 
   let allLiveDeals = [];
   try {
-    allLiveDeals = await scanInstamart(browser, cleanUA);
+    allLiveDeals = await scanInstamart(browser, cleanUA, handleStoreAlerts);
   } catch (err) {
     console.error("❌ Instamart scan failed:", err.message);
   }
@@ -415,37 +464,6 @@ async function run() {
   }
   const finalDeals = Array.from(uniqueMap.values()).sort((a, b) => b.disc - a.disc);
 
-  let seenMemory = {};
-  if (fs.existsSync(SEEN_FILE)) {
-    try {
-      seenMemory = JSON.parse(fs.readFileSync(SEEN_FILE, 'utf8'));
-    } catch (e) {
-      seenMemory = {};
-    }
-  }
-
-  const nowMs = Date.now();
-  const cooldownMs = ALERT_COOLDOWN_HOURS * 60 * 60 * 1000;
-  let alertsSent = 0;
-
-  for (const deal of finalDeals) {
-    const memKey = `${deal.platform}__${deal.city}__${deal.name}`;
-    const prev = seenMemory[memKey];
-    const prevPrice = typeof prev === 'number' ? prev : prev?.price;
-    const prevTs = typeof prev === 'number' ? 0 : (prev?.ts || 0);
-    const expired = (nowMs - prevTs) >= cooldownMs;
-
-    if (!prevPrice || expired || deal.sell < prevPrice) {
-      console.log(`   📣 Sending Telegram alert: ${deal.city} | ${deal.name} ₹${deal.sell}/${deal.mrp} (${deal.disc}%)`);
-      await sendTelegramAlert(deal);
-      seenMemory[memKey] = { price: deal.sell, ts: nowMs };
-      alertsSent++;
-      await new Promise((r) => setTimeout(r, 600));
-    } else {
-      console.log(`   🔇 Skipped (already alerted at ₹${prevPrice} within last ${ALERT_COOLDOWN_HOURS}h): ${deal.city} | ${deal.name} ₹${deal.sell}`);
-    }
-  }
-
   fs.writeFileSync(SEEN_FILE, JSON.stringify(seenMemory, null, 2));
   fs.writeFileSync(
     DEALS_FILE,
@@ -460,5 +478,4 @@ run().catch((err) => {
   process.exit(1);
 });
 
-// === END OF FILE ===
 // === END OF FILE ===
