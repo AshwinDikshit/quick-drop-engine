@@ -20,8 +20,8 @@
     "ts": 1798589648961
   },
   "Swiggy Instamart__Gurgaon (S1)__Disano Chocolate Creamy Peanut Butter  (350 g)": {
-    "price": 125,
-    "ts": 1798610030151
+    "price": 100,
+    "ts": 1798618863657
   },
   "Swiggy Instamart__Gurgaon (S1)__Disano Chocolate Crunchy Peanut Butter  (350 g)": {
     "price": 125,
@@ -310,5 +310,25 @@
   "Swiggy Instamart__Aya Nagar__Ritebite Max Protein Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)": {
     "price": 191,
     "ts": 1798615759214
+  },
+  "Swiggy Instamart__Gurgaon (S1)__Epigamia Turbo 15 g Protein Yogurt, Greek Yogurt Strawberry (140 g x 2)": {
+    "price": 114,
+    "ts": 1798618863657
+  },
+  "Swiggy Instamart__Gurgaon (S1)__Epigamia Turbo 15 g Protein Yogurt, Greek Yogurt Strawberry (140 g x 3)": {
+    "price": 186,
+    "ts": 1798618863657
+  },
+  "Swiggy Instamart__Gurgaon (S1)__Epigamia Turbo 15 g Protein Yogurt, Greek Yogurt Strawberry (140 g x 4)": {
+    "price": 248,
+    "ts": 1798618863657
+  },
+  "Swiggy Instamart__Gurgaon (S1)__Epigamia Turbo 15 g Protein Yogurt, Greek Yogurt Strawberry (140 g)": {
+    "price": 62,
+    "ts": 1798618863657
+  },
+  "Swiggy Instamart__Gurgaon (S1)__Epigamia Mango Crunch Cup - Greek Yogurt with Granola (115 g)": {
+    "price": 50,
+    "ts": 1798618863657
   }
 }
