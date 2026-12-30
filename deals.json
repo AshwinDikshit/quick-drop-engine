@@ -1,8 +1,53 @@
 {
-  "lastUpdated": "2026-12-30T15:17:42.562Z",
-  "count": 15,
+  "lastUpdated": "2026-12-30T15:32:30.371Z",
+  "count": 18,
   "deals": [
     {
+      "name": "Fruits and Vegetables Baby Banana (Kela) (4 Pieces)",
+      "aisle": "Fruits",
+      "minDiscount": 60,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 54,
+      "sell": 17,
+      "disc": 68.5,
+      "saved": 37,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Baby%20Banana",
+      "updatedAt": "2026-12-30T15:32:04.422Z"
+    },
+    {
+      "name": "Fruits and Vegetables Packham Pear - South Africa (2 Pieces)",
+      "aisle": "Fruits",
+      "minDiscount": 60,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 174,
+      "sell": 55,
+      "disc": 68.4,
+      "saved": 119,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Packham%20Pear%20-%20South%20Africa",
+      "updatedAt": "2026-12-30T15:32:04.423Z"
+    },
+    {
+      "name": "Fruits and Vegetables Robusta Banana (Kela) (4 Pieces)",
+      "aisle": "Fruits",
+      "minDiscount": 60,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 76,
+      "sell": 25,
+      "disc": 67.1,
+      "saved": 51,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Robusta%20Banana",
+      "updatedAt": "2026-12-30T15:32:04.422Z"
+    },
+    {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
       "aisle": "Whey Protein",
       "minDiscount": 50,
@@ -15,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-30T15:11:22.014Z"
+      "updatedAt": "2026-12-30T15:26:12.616Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -30,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-30T15:15:23.951Z"
+      "updatedAt": "2026-12-30T15:30:09.477Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -45,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-30T15:11:44.816Z"
+      "updatedAt": "2026-12-30T15:26:35.545Z"
     },
     {
       "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
@@ -60,7 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-30T15:15:46.900Z"
+      "updatedAt": "2026-12-30T15:30:32.475Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -75,7 +120,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2026-12-30T15:12:31.233Z"
+      "updatedAt": "2026-12-30T15:27:21.628Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -90,7 +135,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2026-12-30T15:16:33.285Z"
+      "updatedAt": "2026-12-30T15:31:18.468Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -105,7 +150,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-30T15:07:06.648Z"
+      "updatedAt": "2026-12-30T15:21:59.526Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -120,7 +165,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-30T15:10:58.435Z"
+      "updatedAt": "2026-12-30T15:25:49.111Z"
     },
     {
       "name": "Disano Peanut Butter Crunchy (924 g)",
@@ -135,7 +180,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-30T15:11:44.816Z"
+      "updatedAt": "2026-12-30T15:26:35.545Z"
     },
     {
       "name": "Ritebite Max Protein Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
@@ -150,7 +195,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Ritebite%20Max%20Protein%20Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
-      "updatedAt": "2026-12-30T15:07:06.648Z"
+      "updatedAt": "2026-12-30T15:21:59.526Z"
     },
     {
       "name": "Epigamia Turbo 15 g Protein Yogurt, Greek Yogurt Strawberry (140 g x 2)",
@@ -165,7 +210,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Turbo%2015%20g%20Protein%20Yogurt%2C%20Greek%20Yogurt%20Strawberry",
-      "updatedAt": "2026-12-30T15:14:38.067Z"
+      "updatedAt": "2026-12-30T15:29:23.608Z"
     },
     {
       "name": "Epigamia Turbo 15 g Protein Yogurt, Greek Yogurt Strawberry (140 g x 3)",
@@ -180,7 +225,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Turbo%2015%20g%20Protein%20Yogurt%2C%20Greek%20Yogurt%20Strawberry",
-      "updatedAt": "2026-12-30T15:14:38.067Z"
+      "updatedAt": "2026-12-30T15:29:23.608Z"
     },
     {
       "name": "Epigamia Turbo 15 g Protein Yogurt, Greek Yogurt Strawberry (140 g x 4)",
@@ -195,7 +240,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Turbo%2015%20g%20Protein%20Yogurt%2C%20Greek%20Yogurt%20Strawberry",
-      "updatedAt": "2026-12-30T15:14:38.067Z"
+      "updatedAt": "2026-12-30T15:29:23.608Z"
     },
     {
       "name": "Epigamia Turbo 15 g Protein Yogurt, Greek Yogurt Strawberry (140 g)",
@@ -210,7 +255,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Turbo%2015%20g%20Protein%20Yogurt%2C%20Greek%20Yogurt%20Strawberry",
-      "updatedAt": "2026-12-30T15:14:38.067Z"
+      "updatedAt": "2026-12-30T15:29:23.608Z"
     },
     {
       "name": "Epigamia Mango Crunch Cup - Greek Yogurt with Granola (115 g)",
@@ -225,7 +270,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Epigamia%20Mango%20Crunch%20Cup%20-%20Greek%20Yogurt%20with%20Granola",
-      "updatedAt": "2026-12-30T15:14:38.067Z"
+      "updatedAt": "2026-12-30T15:29:23.608Z"
     }
   ]
 }
