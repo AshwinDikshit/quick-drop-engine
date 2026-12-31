@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T02:33:01.647Z",
-  "count": 10,
+  "lastUpdated": "2026-12-31T02:57:34.667Z",
+  "count": 11,
   "deals": [
     {
       "name": "Troovy High Protein Mix Veggie Chips - Zesty Masala (39 g)",
@@ -15,7 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Troovy%20High%20Protein%20Mix%20Veggie%20Chips%20-%20Zesty%20Masala",
-      "updatedAt": "2026-12-31T02:27:30.207Z"
+      "updatedAt": "2026-12-31T02:51:05.914Z"
     },
     {
       "name": "nectr Green Chilli (100 g)",
@@ -30,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=nectr%20Green%20Chilli",
-      "updatedAt": "2026-12-31T02:32:38.629Z"
+      "updatedAt": "2026-12-31T02:57:11.412Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -45,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-31T02:26:21.306Z"
+      "updatedAt": "2026-12-31T02:49:04.381Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -60,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-31T02:30:18.558Z"
+      "updatedAt": "2026-12-31T02:54:48.643Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -75,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2026-12-31T02:27:30.207Z"
+      "updatedAt": "2026-12-31T02:51:05.914Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -90,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2026-12-31T02:27:30.207Z"
+      "updatedAt": "2026-12-31T02:51:05.914Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -105,7 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2026-12-31T02:31:27.783Z"
+      "updatedAt": "2026-12-31T02:56:24.561Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -120,7 +120,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2026-12-31T02:31:27.783Z"
+      "updatedAt": "2026-12-31T02:56:24.561Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -135,7 +135,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-31T02:22:08.246Z"
+      "updatedAt": "2026-12-31T02:42:37.065Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -150,7 +150,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-31T02:25:58.420Z"
+      "updatedAt": "2026-12-31T02:48:40.753Z"
+    },
+    {
+      "name": "Ritebite Max Protein Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 50,
+      "city": "Aya Nagar",
+      "platform": "Swiggy Instamart",
+      "mrp": 426,
+      "sell": 184,
+      "disc": 56.8,
+      "saved": 242,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Ritebite%20Max%20Protein%20Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
+      "updatedAt": "2026-12-31T02:42:37.066Z"
     }
   ]
 }
