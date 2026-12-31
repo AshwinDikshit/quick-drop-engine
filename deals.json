@@ -1,12 +1,27 @@
 {
-  "lastUpdated": "2026-12-31T07:55:53.696Z",
-  "count": 3,
+  "lastUpdated": "2026-12-31T08:16:20.901Z",
+  "count": 6,
   "deals": [
+    {
+      "name": "Troovy High Protein Mix Veggie Chips - Zesty Masala (39 g)",
+      "aisle": "Protein Chips",
+      "minDiscount": 59,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 40,
+      "sell": 9,
+      "disc": 77.5,
+      "saved": 31,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Troovy%20High%20Protein%20Mix%20Veggie%20Chips%20-%20Zesty%20Masala",
+      "updatedAt": "2026-12-31T08:07:31.527Z"
+    },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
       "aisle": "Whey Protein",
       "minDiscount": 50,
-      "city": "Gurgaon (S1)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 249,
       "sell": 89,
@@ -15,13 +30,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-31T07:52:21.143Z"
+      "updatedAt": "2026-12-31T08:05:33.525Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
       "aisle": "Protein Chips",
       "minDiscount": 59,
-      "city": "Gurgaon (S1)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 47,
       "sell": 19,
@@ -30,13 +45,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2026-12-31T07:54:18.280Z"
+      "updatedAt": "2026-12-31T08:07:31.525Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
       "aisle": "Protein Chips",
       "minDiscount": 59,
-      "city": "Gurgaon (S1)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 47,
       "sell": 19,
@@ -45,7 +60,37 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2026-12-31T07:54:18.281Z"
+      "updatedAt": "2026-12-31T08:07:31.525Z"
+    },
+    {
+      "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 50,
+      "city": "Aya Nagar",
+      "platform": "Swiggy Instamart",
+      "mrp": 120,
+      "sell": 49,
+      "disc": 59.2,
+      "saved": 71,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
+      "updatedAt": "2026-12-31T07:58:03.165Z"
+    },
+    {
+      "name": "Ritebite Max Protein Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 50,
+      "city": "Aya Nagar",
+      "platform": "Swiggy Instamart",
+      "mrp": 426,
+      "sell": 184,
+      "disc": 56.8,
+      "saved": 242,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Ritebite%20Max%20Protein%20Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
+      "updatedAt": "2026-12-31T07:58:03.166Z"
     }
   ]
 }
