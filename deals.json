@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T17:32:26.464Z",
-  "count": 19,
+  "lastUpdated": "2026-12-31T17:52:33.422Z",
+  "count": 18,
   "deals": [
     {
       "name": "Superplum Premium Pomegranate (2 Pieces)",
@@ -15,7 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Superplum%20Premium%20Pomegranate",
-      "updatedAt": "2026-12-31T17:28:28.428Z"
+      "updatedAt": "2026-12-31T17:48:34.116Z"
     },
     {
       "name": "Fruits and Vegetables Organically Grown Garlic (200 g)",
@@ -30,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Organically%20Grown%20Garlic",
-      "updatedAt": "2026-12-31T17:28:28.429Z"
+      "updatedAt": "2026-12-31T17:48:34.116Z"
     },
     {
       "name": "Fruits and Vegetables Strawberry (180 g)",
@@ -45,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Strawberry",
-      "updatedAt": "2026-12-31T17:28:05.700Z"
+      "updatedAt": "2026-12-31T17:48:11.293Z"
     },
     {
       "name": "Fruits and Vegetables Robusta Banana (Perfectly Ripened) (Kela) (4 Pieces)",
@@ -60,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Robusta%20Banana",
-      "updatedAt": "2026-12-31T17:28:05.700Z"
+      "updatedAt": "2026-12-31T17:48:11.293Z"
     },
     {
       "name": "Fruits and Vegetables White Flesh Dragon Fruit Imported (1 Piece)",
@@ -75,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20White%20Flesh%20Dragon%20Fruit%20Imported",
-      "updatedAt": "2026-12-31T17:28:05.701Z"
+      "updatedAt": "2026-12-31T17:48:11.294Z"
     },
     {
       "name": "Fruits and Vegetables Nagpur Orange (Santra) (500 g)",
@@ -90,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Nagpur%20Orange",
-      "updatedAt": "2026-12-31T17:28:05.700Z"
+      "updatedAt": "2026-12-31T17:48:11.292Z"
     },
     {
       "name": "Fruits and Vegetables Robusta Banana Mini Pack (Kela) (3 Pieces)",
@@ -105,7 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Robusta%20Banana%20Mini%20Pack",
-      "updatedAt": "2026-12-31T17:28:05.701Z"
+      "updatedAt": "2026-12-31T17:48:11.293Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -114,13 +114,13 @@
       "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 249,
-      "sell": 89,
-      "disc": 64.3,
-      "saved": 160,
+      "sell": 96,
+      "disc": 61.4,
+      "saved": 153,
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-31T17:26:10.674Z"
+      "updatedAt": "2026-12-31T17:46:15.916Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -129,43 +129,13 @@
       "city": "Gurgaon (S1)",
       "platform": "Swiggy Instamart",
       "mrp": 249,
-      "sell": 89,
-      "disc": 64.3,
-      "saved": 160,
+      "sell": 96,
+      "disc": 61.4,
+      "saved": 153,
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-31T17:30:08.682Z"
-    },
-    {
-      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 55,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 100,
-      "disc": 60,
-      "saved": 150,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-31T17:26:33.477Z"
-    },
-    {
-      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 55,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 100,
-      "disc": 60,
-      "saved": 150,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-31T17:30:31.552Z"
+      "updatedAt": "2026-12-31T17:50:14.966Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -180,7 +150,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2026-12-31T17:27:19.741Z"
+      "updatedAt": "2026-12-31T17:47:25.284Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -195,7 +165,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2026-12-31T17:27:19.741Z"
+      "updatedAt": "2026-12-31T17:47:25.284Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -210,7 +180,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2026-12-31T17:31:17.382Z"
+      "updatedAt": "2026-12-31T17:51:24.385Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -225,7 +195,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2026-12-31T17:31:17.382Z"
+      "updatedAt": "2026-12-31T17:51:24.386Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -240,7 +210,37 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-31T17:21:58.943Z"
+      "updatedAt": "2026-12-31T17:42:03.199Z"
+    },
+    {
+      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 55,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 250,
+      "sell": 107,
+      "disc": 57.2,
+      "saved": 143,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
+      "updatedAt": "2026-12-31T17:46:38.761Z"
+    },
+    {
+      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
+      "aisle": "Peanut Butter",
+      "minDiscount": 55,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 250,
+      "sell": 107,
+      "disc": 57.2,
+      "saved": 143,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
+      "updatedAt": "2026-12-31T17:50:38.121Z"
     },
     {
       "name": "Ritebite Max Protein Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
@@ -255,22 +255,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Ritebite%20Max%20Protein%20Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
-      "updatedAt": "2026-12-31T17:21:58.944Z"
-    },
-    {
-      "name": "Disano Peanut Butter Crunchy (924 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 55,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 500,
-      "sell": 220,
-      "disc": 56,
-      "saved": 280,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Peanut%20Butter%20Crunchy",
-      "updatedAt": "2026-12-31T17:26:33.477Z"
+      "updatedAt": "2026-12-31T17:42:03.199Z"
     },
     {
       "name": "Heritage Greek Yogurt Plain (500 g)",
@@ -285,7 +270,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-31T17:25:24.569Z"
+      "updatedAt": "2026-12-31T17:45:29.700Z"
     }
   ]
 }
