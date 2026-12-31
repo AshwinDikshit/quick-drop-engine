@@ -1,112 +1,7 @@
 {
-  "lastUpdated": "2026-12-31T18:32:30.264Z",
-  "count": 17,
+  "lastUpdated": "2026-12-31T18:57:51.063Z",
+  "count": 7,
   "deals": [
-    {
-      "name": "Superplum Premium Pomegranate (2 Pieces)",
-      "aisle": "Fruits",
-      "minDiscount": 60,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 183,
-      "sell": 58,
-      "disc": 68.3,
-      "saved": 125,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Superplum%20Premium%20Pomegranate",
-      "updatedAt": "2026-12-31T18:28:31.962Z"
-    },
-    {
-      "name": "Fruits and Vegetables Organically Grown Garlic (200 g)",
-      "aisle": "Fruits",
-      "minDiscount": 60,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 120,
-      "sell": 38,
-      "disc": 68.3,
-      "saved": 82,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Organically%20Grown%20Garlic",
-      "updatedAt": "2026-12-31T18:28:31.962Z"
-    },
-    {
-      "name": "Fruits and Vegetables Strawberry (180 g)",
-      "aisle": "Fruits",
-      "minDiscount": 60,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 151,
-      "sell": 48,
-      "disc": 68.2,
-      "saved": 103,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Strawberry",
-      "updatedAt": "2026-12-31T18:28:08.557Z"
-    },
-    {
-      "name": "Fruits and Vegetables Robusta Banana (Perfectly Ripened) (Kela) (4 Pieces)",
-      "aisle": "Fruits",
-      "minDiscount": 60,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 53,
-      "sell": 17,
-      "disc": 67.9,
-      "saved": 36,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Robusta%20Banana",
-      "updatedAt": "2026-12-31T18:28:08.557Z"
-    },
-    {
-      "name": "Fruits and Vegetables White Flesh Dragon Fruit Imported (1 Piece)",
-      "aisle": "Fruits",
-      "minDiscount": 60,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 180,
-      "sell": 58,
-      "disc": 67.8,
-      "saved": 122,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20White%20Flesh%20Dragon%20Fruit%20Imported",
-      "updatedAt": "2026-12-31T18:28:08.558Z"
-    },
-    {
-      "name": "Fruits and Vegetables Nagpur Orange (Santra) (500 g)",
-      "aisle": "Fruits",
-      "minDiscount": 60,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 96,
-      "sell": 31,
-      "disc": 67.7,
-      "saved": 65,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Nagpur%20Orange",
-      "updatedAt": "2026-12-31T18:28:08.557Z"
-    },
-    {
-      "name": "Fruits and Vegetables Robusta Banana Mini Pack (Kela) (3 Pieces)",
-      "aisle": "Fruits",
-      "minDiscount": 60,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 54,
-      "sell": 18,
-      "disc": 66.7,
-      "saved": 36,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Robusta%20Banana%20Mini%20Pack",
-      "updatedAt": "2026-12-31T18:28:08.558Z"
-    },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
       "aisle": "Whey Protein",
@@ -120,22 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-31T18:30:11.528Z"
-    },
-    {
-      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
-      "aisle": "Whey Protein",
-      "minDiscount": 50,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 249,
-      "sell": 96,
-      "disc": 61.4,
-      "saved": 153,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2026-12-31T18:26:13.263Z"
+      "updatedAt": "2026-12-31T18:55:33.800Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -150,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2026-12-31T18:27:22.845Z"
+      "updatedAt": "2026-12-31T18:51:29.026Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -165,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2026-12-31T18:27:22.845Z"
+      "updatedAt": "2026-12-31T18:51:29.026Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -180,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2026-12-31T18:31:20.238Z"
+      "updatedAt": "2026-12-31T18:56:42.646Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -195,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2026-12-31T18:31:20.239Z"
+      "updatedAt": "2026-12-31T18:56:42.647Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -210,22 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2026-12-31T18:22:00.718Z"
-    },
-    {
-      "name": "Disano Chocolate Creamy Peanut Butter  (350 g)",
-      "aisle": "Peanut Butter",
-      "minDiscount": 55,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 250,
-      "sell": 107,
-      "disc": 57.2,
-      "saved": 143,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Disano%20Chocolate%20Creamy%20Peanut%20Butter",
-      "updatedAt": "2026-12-31T18:26:36.754Z"
+      "updatedAt": "2026-12-31T18:42:20.112Z"
     },
     {
       "name": "Ritebite Max Protein Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
@@ -240,22 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Ritebite%20Max%20Protein%20Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
-      "updatedAt": "2026-12-31T18:22:00.718Z"
-    },
-    {
-      "name": "Heritage Greek Yogurt Plain (500 g)",
-      "aisle": "Greek Yogurt",
-      "minDiscount": 50,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 200,
-      "sell": 100,
-      "disc": 50,
-      "saved": 100,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Heritage%20Greek%20Yogurt%20Plain",
-      "updatedAt": "2026-12-31T18:25:27.279Z"
+      "updatedAt": "2026-12-31T18:42:20.112Z"
     }
   ]
 }
