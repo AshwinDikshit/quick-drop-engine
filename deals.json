@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2027-01-01T04:21:14.326Z",
-  "count": 3,
+  "lastUpdated": "2027-01-01T04:41:10.999Z",
+  "count": 6,
   "deals": [
+    {
+      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
+      "aisle": "Whey Protein",
+      "minDiscount": 50,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 249,
+      "sell": 86,
+      "disc": 65.5,
+      "saved": 163,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
+      "updatedAt": "2027-01-01T04:30:00.223Z"
+    },
     {
       "name": "nectr Green Chilli (100 g)",
       "aisle": "Fruits",
@@ -15,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=nectr%20Green%20Chilli",
-      "updatedAt": "2027-01-01T04:20:27.234Z"
+      "updatedAt": "2027-01-01T04:40:23.383Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -30,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2027-01-01T04:12:28.572Z"
+      "updatedAt": "2027-01-01T04:31:57.937Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -45,7 +60,37 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2027-01-01T04:12:28.573Z"
+      "updatedAt": "2027-01-01T04:31:57.937Z"
+    },
+    {
+      "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
+      "aisle": "Protein Chips",
+      "minDiscount": 59,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 47,
+      "sell": 19,
+      "disc": 59.6,
+      "saved": 28,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
+      "updatedAt": "2027-01-01T04:38:48.229Z"
+    },
+    {
+      "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
+      "aisle": "Protein Chips",
+      "minDiscount": 59,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 47,
+      "sell": 19,
+      "disc": 59.6,
+      "saved": 28,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
+      "updatedAt": "2027-01-01T04:38:48.229Z"
     }
   ]
 }
