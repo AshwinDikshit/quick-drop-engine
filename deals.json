@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2027-01-01T08:04:27.083Z",
-  "count": 2,
+  "lastUpdated": "2027-01-01T08:23:09.410Z",
+  "count": 3,
   "deals": [
+    {
+      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
+      "aisle": "Whey Protein",
+      "minDiscount": 50,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 249,
+      "sell": 86,
+      "disc": 65.5,
+      "saved": 163,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
+      "updatedAt": "2027-01-01T08:13:09.533Z"
+    },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
       "aisle": "Protein Chips",
@@ -15,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2027-01-01T07:55:37.682Z"
+      "updatedAt": "2027-01-01T08:15:07.703Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -30,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2027-01-01T07:55:37.682Z"
+      "updatedAt": "2027-01-01T08:15:07.703Z"
     }
   ]
 }
