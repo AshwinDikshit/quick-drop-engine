@@ -369,8 +369,8 @@
     "ts": 1798645720730
   },
   "Swiggy Instamart__Nawada__Fruits and Vegetables Imported Cherry (100 g)": {
-    "price": 64,
-    "ts": 1798645720730
+    "price": 66,
+    "ts": 1798818515252
   },
   "Swiggy Instamart__Nawada__Fruits and Vegetables Indian Snacky Apple (Seb) (4 Pieces)": {
     "price": 46,
@@ -381,8 +381,8 @@
     "ts": 1798732130040
   },
   "Swiggy Instamart__Nawada__Fruits and Vegetables Strawberry (180 g)": {
-    "price": 48,
-    "ts": 1798732130040
+    "price": 49,
+    "ts": 1798818515252
   },
   "Swiggy Instamart__Gurgaon (S1)__nectr Green Chilli (100 g)": {
     "price": 11,
@@ -455,5 +455,13 @@
   "Swiggy Instamart__Gurgaon (S1)__Fruits and Vegetables Snacky Indian Apple Mini Pack (Seb) (2 Pieces)": {
     "price": 19,
     "ts": 1798817551749
+  },
+  "Swiggy Instamart__Nawada__Fruits and Vegetables Lady Red Papaya (Kappalanga (Omakka) (1 Medium)": {
+    "price": 46,
+    "ts": 1798818515252
+  },
+  "Swiggy Instamart__Nawada__Fruits and Vegetables Bel Patta (Bilva Patra) (1 Pack)": {
+    "price": 9,
+    "ts": 1798818515252
   }
 }
