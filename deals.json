@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T03:58:54.517Z",
-  "count": 1,
+  "lastUpdated": "2027-01-01T04:21:14.326Z",
+  "count": 3,
   "deals": [
     {
       "name": "nectr Green Chilli (100 g)",
@@ -15,7 +15,37 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=nectr%20Green%20Chilli",
-      "updatedAt": "2027-01-01T03:58:07.420Z"
+      "updatedAt": "2027-01-01T04:20:27.234Z"
+    },
+    {
+      "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
+      "aisle": "Protein Chips",
+      "minDiscount": 59,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 47,
+      "sell": 19,
+      "disc": 59.6,
+      "saved": 28,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
+      "updatedAt": "2027-01-01T04:12:28.572Z"
+    },
+    {
+      "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
+      "aisle": "Protein Chips",
+      "minDiscount": 59,
+      "city": "Nawada",
+      "platform": "Swiggy Instamart",
+      "mrp": 47,
+      "sell": 19,
+      "disc": 59.6,
+      "saved": 28,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
+      "updatedAt": "2027-01-01T04:12:28.573Z"
     }
   ]
 }
