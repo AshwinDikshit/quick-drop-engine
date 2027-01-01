@@ -1,8 +1,38 @@
 {
-  "lastUpdated": "2027-01-01T15:13:00.685Z",
-  "count": 14,
+  "lastUpdated": "2027-01-01T15:32:35.753Z",
+  "count": 15,
   "deals": [
     {
+      "name": "Fruits and Vegetables Imported Black Grapes (Angoor) (1 Pack)",
+      "aisle": "Fruits",
+      "minDiscount": 60,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 161,
+      "sell": 9,
+      "disc": 94.4,
+      "saved": 152,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Imported%20Black%20Grapes",
+      "updatedAt": "2027-01-01T15:32:08.310Z"
+    },
+    {
+      "name": "Fruits and Vegetables Snacky Indian Apple Mini Pack (Seb) (2 Pieces)",
+      "aisle": "Fruits",
+      "minDiscount": 60,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 73,
+      "sell": 19,
+      "disc": 74,
+      "saved": 54,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Snacky%20Indian%20Apple%20Mini%20Pack",
+      "updatedAt": "2027-01-01T15:32:08.310Z"
+    },
+    {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
       "aisle": "Whey Protein",
       "minDiscount": 50,
@@ -15,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2027-01-01T15:06:42.481Z"
+      "updatedAt": "2027-01-01T15:26:11.357Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -30,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2027-01-01T15:10:41.360Z"
+      "updatedAt": "2027-01-01T15:30:12.899Z"
     },
     {
       "name": "Fruits and Vegetables Pluckk Peanut Chaat (200 g)",
@@ -45,22 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Pluckk%20Peanut%20Chaat",
-      "updatedAt": "2027-01-01T15:09:01.199Z"
-    },
-    {
-      "name": "Fruits and Vegetables Pluckk Peanut Chaat (200 g)",
-      "aisle": "Fruits",
-      "minDiscount": 60,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 111,
-      "sell": 39,
-      "disc": 64.9,
-      "saved": 72,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Pluckk%20Peanut%20Chaat",
-      "updatedAt": "2027-01-01T15:12:59.499Z"
+      "updatedAt": "2027-01-01T15:28:30.142Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -75,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2027-01-01T15:07:51.506Z"
+      "updatedAt": "2027-01-01T15:27:21.258Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -90,7 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2027-01-01T15:07:51.506Z"
+      "updatedAt": "2027-01-01T15:27:21.258Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -105,7 +120,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2027-01-01T15:11:50.898Z"
+      "updatedAt": "2027-01-01T15:31:22.323Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -120,7 +135,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2027-01-01T15:11:50.899Z"
+      "updatedAt": "2027-01-01T15:31:22.323Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -135,7 +150,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2027-01-01T15:02:27.858Z"
+      "updatedAt": "2027-01-01T15:21:57.567Z"
     },
     {
       "name": "Ritebite Max Protein Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
@@ -150,7 +165,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Ritebite%20Max%20Protein%20Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
-      "updatedAt": "2027-01-01T15:02:27.858Z"
+      "updatedAt": "2027-01-01T15:21:57.568Z"
     },
     {
       "name": "Agapi Mango Protein Greek Yogurt (100 g x 2)",
@@ -165,7 +180,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Mango%20Protein%20Greek%20Yogurt",
-      "updatedAt": "2027-01-01T15:05:56.430Z"
+      "updatedAt": "2027-01-01T15:25:24.769Z"
     },
     {
       "name": "Agapi Mango Protein Greek Yogurt (100 g)",
@@ -180,7 +195,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Mango%20Protein%20Greek%20Yogurt",
-      "updatedAt": "2027-01-01T15:05:56.430Z"
+      "updatedAt": "2027-01-01T15:25:24.769Z"
     },
     {
       "name": "Agapi Strawberry Greek Yogurt (100 g x 3)",
@@ -195,7 +210,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Strawberry%20Greek%20Yogurt",
-      "updatedAt": "2027-01-01T15:09:55.087Z"
+      "updatedAt": "2027-01-01T15:29:26.097Z"
     },
     {
       "name": "Agapi Strawberry Greek Yogurt (100 g)",
@@ -210,7 +225,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Strawberry%20Greek%20Yogurt",
-      "updatedAt": "2027-01-01T15:09:55.087Z"
+      "updatedAt": "2027-01-01T15:29:26.097Z"
     }
   ]
 }
