@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T14:57:20.403Z",
-  "count": 11,
+  "lastUpdated": "2027-01-01T15:13:00.685Z",
+  "count": 14,
   "deals": [
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -15,7 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2027-01-01T14:50:53.701Z"
+      "updatedAt": "2027-01-01T15:06:42.481Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -30,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2027-01-01T14:54:58.529Z"
+      "updatedAt": "2027-01-01T15:10:41.360Z"
     },
     {
       "name": "Fruits and Vegetables Pluckk Peanut Chaat (200 g)",
@@ -45,7 +45,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Pluckk%20Peanut%20Chaat",
-      "updatedAt": "2027-01-01T14:53:13.365Z"
+      "updatedAt": "2027-01-01T15:09:01.199Z"
+    },
+    {
+      "name": "Fruits and Vegetables Pluckk Peanut Chaat (200 g)",
+      "aisle": "Fruits",
+      "minDiscount": 60,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 111,
+      "sell": 39,
+      "disc": 64.9,
+      "saved": 72,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Pluckk%20Peanut%20Chaat",
+      "updatedAt": "2027-01-01T15:12:59.499Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -60,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2027-01-01T14:52:04.017Z"
+      "updatedAt": "2027-01-01T15:07:51.506Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -75,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2027-01-01T14:52:04.017Z"
+      "updatedAt": "2027-01-01T15:07:51.506Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -90,7 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2027-01-01T14:56:08.239Z"
+      "updatedAt": "2027-01-01T15:11:50.898Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -105,7 +120,37 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2027-01-01T14:56:08.239Z"
+      "updatedAt": "2027-01-01T15:11:50.899Z"
+    },
+    {
+      "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 50,
+      "city": "Aya Nagar",
+      "platform": "Swiggy Instamart",
+      "mrp": 120,
+      "sell": 49,
+      "disc": 59.2,
+      "saved": 71,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
+      "updatedAt": "2027-01-01T15:02:27.858Z"
+    },
+    {
+      "name": "Ritebite Max Protein Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 50,
+      "city": "Aya Nagar",
+      "platform": "Swiggy Instamart",
+      "mrp": 426,
+      "sell": 178,
+      "disc": 58.2,
+      "saved": 248,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Ritebite%20Max%20Protein%20Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
+      "updatedAt": "2027-01-01T15:02:27.858Z"
     },
     {
       "name": "Agapi Mango Protein Greek Yogurt (100 g x 2)",
@@ -120,7 +165,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Mango%20Protein%20Greek%20Yogurt",
-      "updatedAt": "2027-01-01T14:50:07.678Z"
+      "updatedAt": "2027-01-01T15:05:56.430Z"
     },
     {
       "name": "Agapi Mango Protein Greek Yogurt (100 g)",
@@ -135,7 +180,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Mango%20Protein%20Greek%20Yogurt",
-      "updatedAt": "2027-01-01T14:50:07.678Z"
+      "updatedAt": "2027-01-01T15:05:56.430Z"
     },
     {
       "name": "Agapi Strawberry Greek Yogurt (100 g x 3)",
@@ -150,7 +195,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Strawberry%20Greek%20Yogurt",
-      "updatedAt": "2027-01-01T14:54:11.784Z"
+      "updatedAt": "2027-01-01T15:09:55.087Z"
     },
     {
       "name": "Agapi Strawberry Greek Yogurt (100 g)",
@@ -165,7 +210,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Agapi%20Strawberry%20Greek%20Yogurt",
-      "updatedAt": "2027-01-01T14:54:11.784Z"
+      "updatedAt": "2027-01-01T15:09:55.087Z"
     }
   ]
 }
