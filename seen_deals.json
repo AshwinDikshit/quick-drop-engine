@@ -5,7 +5,7 @@
   "Swiggy Instamart__Gurgaon (S2)__NOICE Chocolate Chip Whey Protein Bar (10g Protein, 140 Calories, Date Sweetened) (40 g)": 29,
   "Swiggy Instamart__Nawada__Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)": {
     "price": 86,
-    "ts": 1798785348465
+    "ts": 1798815193366
   },
   "Swiggy Instamart__Aya Nagar__Disano Chocolate Crunchy Peanut Butter  (350 g)": {
     "price": 125,
@@ -141,7 +141,7 @@
   "Swiggy Instamart__Nawada__Abbie's Peanut Butter Creamy (S) (340 g)": 130,
   "Swiggy Instamart__Gurgaon (S1)__Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)": {
     "price": 86,
-    "ts": 1798788267612
+    "ts": 1798815437351
   },
   "Swiggy Instamart__Gurgaon (S1)__Epigamia Greek Yogurt - Natural (400 g x 3)": 448,
   "Swiggy Instamart__Gurgaon (S2)__Epigamia Greek Yogurt - Natural (400 g x 3)": 448,
@@ -199,8 +199,14 @@
   "Swiggy Instamart__Gurgaon (S2)__Pride of Cows Greek Yogurt Pineapple Real Fruit (100 g)": 52,
   "Swiggy Instamart__Gurgaon (S2)__Agapi Strawberry Greek Yogurt (100 g x 3)": 108,
   "Swiggy Instamart__Gurgaon (S2)__Agapi Strawberry Greek Yogurt (100 g)": 36,
-  "Swiggy Instamart__Gurgaon (S1)__Agapi Strawberry Greek Yogurt (100 g x 3)": 108,
-  "Swiggy Instamart__Gurgaon (S1)__Agapi Strawberry Greek Yogurt (100 g)": 36,
+  "Swiggy Instamart__Gurgaon (S1)__Agapi Strawberry Greek Yogurt (100 g x 3)": {
+    "price": 90,
+    "ts": 1798815437351
+  },
+  "Swiggy Instamart__Gurgaon (S1)__Agapi Strawberry Greek Yogurt (100 g)": {
+    "price": 30,
+    "ts": 1798815437351
+  },
   "Swiggy Instamart__Nawada__Epigamia Greek Yogurt Alphonso Mango Smoothie (Bottle) (180 ml)": 44,
   "Swiggy Instamart__Nawada__Disano Chocolate Creamy Peanut Butter , Jar (924 g)": {
     "price": 275,
@@ -425,5 +431,17 @@
   "Swiggy Instamart__Nawada__Fruits and Vegetables Robusta Banana Mini Pack (Kela) (3 Pieces)": {
     "price": 18,
     "ts": 1798732130040
+  },
+  "Swiggy Instamart__Nawada__Fruits and Vegetables Pluckk Peanut Chaat (200 g)": {
+    "price": 39,
+    "ts": 1798815193366
+  },
+  "Swiggy Instamart__Nawada__Agapi Mango Protein Greek Yogurt (100 g x 2)": {
+    "price": 60,
+    "ts": 1798815193366
+  },
+  "Swiggy Instamart__Nawada__Agapi Mango Protein Greek Yogurt (100 g)": {
+    "price": 30,
+    "ts": 1798815193366
   }
 }
