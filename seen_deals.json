@@ -130,7 +130,7 @@
   "Swiggy Instamart__Gurgaon (S1)__Foodstrong Next-Gen Whey Protein Isolate + Concentrate Coffee (1 kg)": 2579,
   "Swiggy Instamart__Aya Nagar__GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)": {
     "price": 49,
-    "ts": 1798881634107
+    "ts": 1798903484484
   },
   "Swiggy Instamart__Nawada__NAKPRO NUTRITION Perform Whey Protein Concentrate | Chocolate | 24g Protein | Trustified Certified (1 kg)": 1980,
   "Swiggy Instamart__Nawada__Avolt Mint Chocolate Chip 15g Protein Wafer Bar (50 g)": 49,
@@ -478,7 +478,7 @@
   },
   "Swiggy Instamart__Aya Nagar__GNC Pro Performance 100% Whey Protein Powder Chocolate Supreme + Black Shaker (6 sachets)": {
     "price": 699,
-    "ts": 1798901688204
+    "ts": 1798902398581
   },
   "Swiggy Instamart__Gurgaon (S1)__Veeba Peanut Butter Creamy (900 g)": {
     "price": 107,
@@ -487,9 +487,5 @@
   "Swiggy Instamart__Gurgaon (S1)__GNC Pro Performance 100% Whey Protein Powder Chocolate Supreme + Black Shaker (6 sachets)": {
     "price": 699,
     "ts": 1798901446479
-  },
-  "Swiggy Instamart__Aya Nagar__GNC Pro Performance 100% Whey Protein Powder Chocolate Supreme + Black Shaker (6 sachets)": {
-    "price": 699,
-    "ts": 1798902398581
   }
 }
