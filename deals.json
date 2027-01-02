@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-02T14:50:50.885Z",
-  "count": 10,
+  "lastUpdated": "2027-01-02T15:02:47.309Z",
+  "count": 14,
   "deals": [
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -15,7 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2027-01-02T14:44:23.700Z"
+      "updatedAt": "2027-01-02T14:56:21.187Z"
     },
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -30,7 +30,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2027-01-02T14:48:27.630Z"
+      "updatedAt": "2027-01-02T15:00:23.863Z"
     },
     {
       "name": "Veeba Peanut Butter Creamy (900 g)",
@@ -45,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Veeba%20Peanut%20Butter%20Creamy",
-      "updatedAt": "2027-01-02T14:48:50.949Z"
+      "updatedAt": "2027-01-02T15:00:46.860Z"
     },
     {
       "name": "Fruits and Vegetables Black Grapes Sharad (Seedless) (Angoor) (200 g)",
@@ -60,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Black%20Grapes%20Sharad",
-      "updatedAt": "2027-01-02T14:46:19.134Z"
+      "updatedAt": "2027-01-02T14:58:16.275Z"
     },
     {
       "name": "Fruits and Vegetables Black Grapes Sharad (Seedless) (Angoor) (200 g)",
@@ -75,7 +75,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Black%20Grapes%20Sharad",
-      "updatedAt": "2027-01-02T14:50:23.350Z"
+      "updatedAt": "2027-01-02T15:02:19.131Z"
+    },
+    {
+      "name": "Ritebite Max Protein Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 50,
+      "city": "Aya Nagar",
+      "platform": "Swiggy Instamart",
+      "mrp": 426,
+      "sell": 171,
+      "disc": 59.9,
+      "saved": 255,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Ritebite%20Max%20Protein%20Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
+      "updatedAt": "2027-01-02T14:52:07.591Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -90,7 +105,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2027-01-02T14:45:33.108Z"
+      "updatedAt": "2027-01-02T14:57:30.090Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -105,7 +120,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2027-01-02T14:45:33.108Z"
+      "updatedAt": "2027-01-02T14:57:30.090Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -120,7 +135,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2027-01-02T14:49:37.635Z"
+      "updatedAt": "2027-01-02T15:01:33.006Z"
+    },
+    {
+      "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 50,
+      "city": "Aya Nagar",
+      "platform": "Swiggy Instamart",
+      "mrp": 120,
+      "sell": 49,
+      "disc": 59.2,
+      "saved": 71,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
+      "updatedAt": "2027-01-02T14:52:07.591Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -135,7 +165,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2027-01-02T14:44:00.841Z"
+      "updatedAt": "2027-01-02T14:55:58.377Z"
+    },
+    {
+      "name": "GNC Pro Performance 100% Whey Protein Powder Chocolate Supreme + Black Shaker (6 sachets)",
+      "aisle": "Whey Protein",
+      "minDiscount": 50,
+      "city": "Aya Nagar",
+      "platform": "Swiggy Instamart",
+      "mrp": 1494,
+      "sell": 699,
+      "disc": 53.2,
+      "saved": 795,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=GNC%20Pro%20Performance%20100%25%20Whey%20Protein%20Powder%20Chocolate%20Supreme%20%2B%20Black%20Shaker",
+      "updatedAt": "2027-01-02T14:52:30.607Z"
     },
     {
       "name": "GNC Pro Performance 100% Whey Protein Powder Chocolate Supreme + Black Shaker (6 sachets)",
@@ -150,7 +195,22 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Pro%20Performance%20100%25%20Whey%20Protein%20Powder%20Chocolate%20Supreme%20%2B%20Black%20Shaker",
-      "updatedAt": "2027-01-02T14:48:27.631Z"
+      "updatedAt": "2027-01-02T15:00:23.864Z"
+    },
+    {
+      "name": "Avvatar Cheese wafer protein bar 10g Protein Cheese Flavour (40 g)",
+      "aisle": "Protein Bar",
+      "minDiscount": 50,
+      "city": "Aya Nagar",
+      "platform": "Swiggy Instamart",
+      "mrp": 80,
+      "sell": 39,
+      "disc": 51.3,
+      "saved": 41,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Cheese%20wafer%20protein%20bar%2010g%20Protein%20Cheese%20Flavour",
+      "updatedAt": "2027-01-02T14:52:07.591Z"
     }
   ]
 }
