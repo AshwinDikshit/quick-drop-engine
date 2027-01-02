@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-02T08:54:26.258Z",
-  "count": 9,
+  "lastUpdated": "2027-01-02T09:13:45.979Z",
+  "count": 6,
   "deals": [
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -15,52 +15,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2027-01-02T08:42:53.749Z"
-    },
-    {
-      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
-      "aisle": "Whey Protein",
-      "minDiscount": 50,
-      "city": "Gurgaon (S1)",
-      "platform": "Swiggy Instamart",
-      "mrp": 249,
-      "sell": 86,
-      "disc": 65.5,
-      "saved": 163,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2027-01-02T08:50:05.153Z"
-    },
-    {
-      "name": "Fruits and Vegetables Black Grapes Sharad (Seedless) (Angoor) (200 g)",
-      "aisle": "Fruits",
-      "minDiscount": 60,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 124,
-      "sell": 49,
-      "disc": 60.5,
-      "saved": 75,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Black%20Grapes%20Sharad",
-      "updatedAt": "2027-01-02T08:46:25.401Z"
-    },
-    {
-      "name": "Fruits and Vegetables Black Grapes Sharad (Seedless) (Angoor) (200 g)",
-      "aisle": "Fruits",
-      "minDiscount": 60,
-      "city": "Nawada",
-      "platform": "Swiggy Instamart",
-      "mrp": 124,
-      "sell": 49,
-      "disc": 60.5,
-      "saved": 75,
-      "stock": "Available",
-      "image": "",
-      "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Black%20Grapes%20Sharad",
-      "updatedAt": "2027-01-02T08:53:37.572Z"
+      "updatedAt": "2027-01-02T09:03:18.254Z"
     },
     {
       "name": "Ritebite Max Protein Rite Bite Max Protein Assorted 10g Protein Millet Wafer Bar -(Chocolate, Strawberry, Coffee) (240 g)",
@@ -75,13 +30,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Ritebite%20Max%20Protein%20Rite%20Bite%20Max%20Protein%20Assorted%2010g%20Protein%20Millet%20Wafer%20Bar%20-",
-      "updatedAt": "2027-01-02T08:36:35.023Z"
+      "updatedAt": "2027-01-02T08:56:10.409Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
       "aisle": "Protein Chips",
       "minDiscount": 59,
-      "city": "Gurgaon (S1)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 47,
       "sell": 19,
@@ -90,13 +45,13 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2027-01-02T08:52:02.693Z"
+      "updatedAt": "2027-01-02T09:05:17.596Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
       "aisle": "Protein Chips",
       "minDiscount": 59,
-      "city": "Gurgaon (S1)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 47,
       "sell": 19,
@@ -105,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2027-01-02T08:52:02.693Z"
+      "updatedAt": "2027-01-02T09:05:17.596Z"
     },
     {
       "name": "GNC Protein Wafer Bar- 40g | Coffee | 10g Whey Protein | 0 Trans Fat l 0 Sugar l No Palm Oil (40 g)",
@@ -120,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=GNC%20Protein%20Wafer%20Bar-%2040g%20%7C%20Coffee%20%7C%2010g%20Whey%20Protein%20%7C%200%20Trans%20Fat%20l%200%20Sugar%20l%20No%20Palm%20Oil",
-      "updatedAt": "2027-01-02T08:36:35.022Z"
+      "updatedAt": "2027-01-02T08:56:10.408Z"
     },
     {
       "name": "Avvatar Cheese wafer protein bar 10g Protein Cheese Flavour (40 g)",
@@ -135,7 +90,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Avvatar%20Cheese%20wafer%20protein%20bar%2010g%20Protein%20Cheese%20Flavour",
-      "updatedAt": "2027-01-02T08:36:35.023Z"
+      "updatedAt": "2027-01-02T08:56:10.409Z"
     }
   ]
 }
