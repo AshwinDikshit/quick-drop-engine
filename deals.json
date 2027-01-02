@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-02T08:13:40.328Z",
-  "count": 4,
+  "lastUpdated": "2027-01-02T08:34:05.992Z",
+  "count": 5,
   "deals": [
     {
       "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
@@ -15,13 +15,28 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
-      "updatedAt": "2027-01-02T08:03:41.360Z"
+      "updatedAt": "2027-01-02T08:23:16.781Z"
+    },
+    {
+      "name": "Foodstrong Next-Gen Whey Protein Isolate + Concentrate Chocolate Single Sachet (35 g)",
+      "aisle": "Whey Protein",
+      "minDiscount": 50,
+      "city": "Gurgaon (S1)",
+      "platform": "Swiggy Instamart",
+      "mrp": 249,
+      "sell": 86,
+      "disc": 65.5,
+      "saved": 163,
+      "stock": "Available",
+      "image": "",
+      "url": "https://instamart.in/search?custom_back=true&query=Foodstrong%20Next-Gen%20Whey%20Protein%20Isolate%20%2B%20Concentrate%20Chocolate%20Single%20Sachet",
+      "updatedAt": "2027-01-02T08:30:55.793Z"
     },
     {
       "name": "Fruits and Vegetables Black Grapes Sharad (Seedless) (Angoor) (200 g)",
       "aisle": "Fruits",
       "minDiscount": 60,
-      "city": "Gurgaon (S1)",
+      "city": "Nawada",
       "platform": "Swiggy Instamart",
       "mrp": 124,
       "sell": 49,
@@ -30,7 +45,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Fruits%20and%20Vegetables%20Black%20Grapes%20Sharad",
-      "updatedAt": "2027-01-02T08:13:17.396Z"
+      "updatedAt": "2027-01-02T08:27:14.035Z"
     },
     {
       "name": "Eat Better Co 12g Pizza Party Protein chips (52 g)",
@@ -45,7 +60,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Pizza%20Party%20Protein%20chips",
-      "updatedAt": "2027-01-02T08:11:42.248Z"
+      "updatedAt": "2027-01-02T08:32:54.096Z"
     },
     {
       "name": "Eat Better Co 12g Protein Pudina Punch Chips (52 g)",
@@ -60,7 +75,7 @@
       "stock": "Available",
       "image": "",
       "url": "https://instamart.in/search?custom_back=true&query=Eat%20Better%20Co%2012g%20Protein%20Pudina%20Punch%20Chips",
-      "updatedAt": "2027-01-02T08:11:42.248Z"
+      "updatedAt": "2027-01-02T08:32:54.096Z"
     }
   ]
 }
